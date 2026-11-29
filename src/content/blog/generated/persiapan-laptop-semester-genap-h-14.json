@@ -1,0 +1,68 @@
+{
+  "slug": "persiapan-laptop-semester-genap-h-14",
+  "title": "Laptop Siap Semester Genap: Checklist H-14 sampai Minggu 1",
+  "description": "Checklist persiapan laptop sebelum semester genap: backup, update sistem, tes baterai, akun kampus, dan gladi hari pertama dari H-14 sampai minggu 1.",
+  "category": "Mahasiswa",
+  "date": "2026-11-29",
+  "readMinutes": 6,
+  "intro": "Supaya laptop siap menyambut semester genap, kerjakan persiapan dalam urutan yang jelas selama sekitar dua minggu: catat kalender akademik, bersihkan penyimpanan dan backup, perbarui sistem, uji baterai dan charger, pastikan akun kampus berfungsi, lengkapi perlengkapan, lalu lakukan gladi hari pertama. Urutan ini penting karena masalah termurah dan paling mudah diperbaiki adalah yang ketahuan paling awal. Artikel ini menyusunnya sebagai garis waktu dari H-14 sampai minggu pertama kuliah, lengkap dengan langkah yang bisa dikerjakan di Windows maupun MacBook. Tanggal mulai kuliah berbeda di setiap kampus, jadi patokan hari di sini dihitung mundur dari tanggal yang tercantum di kalender akademikmu sendiri.",
+  "sections": [
+    {
+      "h": "H-14: Catat Kalender Akademik dan Kebutuhan Tiap Mata Kuliah",
+      "p": "Mulai dari informasi, bukan dari perangkat. Buka kalender akademik kampusmu, biasanya terbit sebagai PDF di situs fakultas atau portal akademik, lalu catat tiga tanggal: pengisian KRS atau herregistrasi, hari pertama kuliah, dan batas perubahan rencana studi. Tanggal ini berbeda antarkampus, jadi jangan mengandalkan jadwal teman dari kampus lain. Setelah itu, lihat silabus atau grup angkatan untuk tahu mata kuliah apa yang menuntut perangkat tertentu: statistik dengan SPSS atau R, desain dengan aplikasi grafis, pemrograman dengan lingkungan pengembangan, atau praktikum yang memakai perangkat lunak khusus. Tulis dalam satu daftar pendek berisi aplikasi, kira-kira ukuran instalasinya, dan apakah perlu internet. Daftar inilah patokan untuk semua langkah berikutnya, sehingga kamu tidak menghabiskan waktu memeriksa hal yang tidak dipakai. Dua minggu terdengar lama, tetapi KRS yang bermasalah dan unduhan aplikasi besar biasanya baru ketahuan pada hari terakhir."
+    },
+    {
+      "h": "H-12: Rapikan Penyimpanan dan Backup Sebelum Menambah Apa Pun",
+      "p": "Sebelum memasang aplikasi baru, lihat sisa ruang penyimpanan. Di Windows buka Pengaturan lalu Sistem lalu Penyimpanan, di MacBook buka Pengaturan Sistem lalu Umum lalu Penyimpanan. Sebagai patokan praktis, usahakan masih tersisa belasan persen ruang kosong supaya pembaruan sistem dan file sementara tidak membuat laptop tersendat. Hapus unduhan lama, pindahkan foto dan video ke penyimpanan awan atau hard disk eksternal, lalu jalankan pembersihan bawaan seperti Storage Sense di Windows. Kerjakan backup di tahap ini juga, bukan nanti: salin tugas semester lalu, bahan skripsi, dan dokumen penting ke dua tempat berbeda. Prinsip tiga salinan di dua media dengan satu salinan di luar perangkat, yang dibahas di artikel backup skripsi, berlaku sama untuk berkas kuliah biasa. Laptop yang sudah dibersihkan juga lebih mudah dipantau, karena kamu langsung tahu aplikasi apa yang benar-benar memakan ruang."
+    },
+    {
+      "h": "H-10: Jalankan Pembaruan Sistem Selagi Belum Ada Tenggat",
+      "p": "Pembaruan sistem operasi sering memakan waktu lebih lama dari perkiraan dan kadang meminta restart berkali-kali. Karena itu jalankan sekarang, bukan di pagi hari pertama kuliah. Di Windows buka Pengaturan lalu Windows Update, di MacBook buka Pengaturan Sistem lalu Umum lalu Pembaruan Perangkat Lunak. Colokkan charger, gunakan jaringan yang stabil, dan jangan menutup layar di tengah proses. Setelah sistem selesai, perbarui juga peramban, aplikasi kantor, dan pemutar dokumen PDF, lalu perbarui driver bila ada rekomendasi dari produsen laptop. Hal terakhir ini terutama penting untuk driver Wi-Fi dan audio, dua komponen yang paling sering bermasalah saat kelas daring. Bila sebuah pembaruan besar membuat laptop terasa lebih lambat, kamu masih punya sepuluh hari untuk menyelidikinya atau memutuskan langkah lain, sesuatu yang tidak mungkin dilakukan kalau masalah itu baru muncul di jam kuliah."
+    },
+    {
+      "h": "H-8: Uji Baterai, Charger, Keyboard, dan Layar",
+      "p": "Pada tahap ini kamu menguji perangkat keras. Mulai dari baterai: di Windows buka Command Prompt sebagai administrator dan ketik powercfg /batteryreport untuk membuat laporan kapasitas desain dibandingkan kapasitas penuh saat ini, sedangkan di MacBook informasi kondisi baterai ada di Pengaturan Sistem bagian Baterai. Bila kapasitas penuh sudah jauh di bawah kapasitas desain, ketahanan di ruang kuliah tanpa stopkontak akan terasa. Lanjutkan dengan mencoba charger dan kabelnya, apakah mengisi stabil atau harus ditekuk pada sudut tertentu. Ketik di editor teks untuk menguji semua tombol, termasuk tombol angka dan tanda baca yang sering mati lebih dulu. Terakhir, tampilkan layar penuh berwarna putih dan hitam secara bergantian untuk mencari piksel mati atau bayangan. Catat semua temuan, karena sebagian bisa ditangani sendiri dan sebagian perlu teknisi yang antreannya makin panjang mendekati awal semester."
+    },
+    {
+      "h": "H-6: Pastikan Akun Kampus, Wi-Fi, dan Lisensi Berfungsi",
+      "p": "Banyak masalah hari pertama kuliah bukan berasal dari laptop, melainkan dari akun. Uji login ke portal akademik, email kampus, platform pembelajaran daring, dan layanan penyimpanan awan yang dipakai dosen. Bila ada autentikasi dua langkah, pastikan ponsel yang menerima kodenya sedang kamu pegang dan nomornya aktif. Cek apakah kampusmu menyediakan akses ke aplikasi kantor atau perangkat lunak berlisensi untuk mahasiswa, lalu pasang lewat akun resmi itu, bukan lewat sumber tidak jelas yang berisiko membawa malware. Bila kampus memakai jaringan Wi-Fi dengan login tersendiri, sambungkan sekali saat masih ada waktu dan simpan jaringannya. Jika kamu memerlukan VPN kampus untuk mengakses jurnal atau repositori, uji juga sekarang. Satu lagi yang sering terlewat: ganti kata sandi yang sudah lama dan simpan di pengelola kata sandi, supaya kamu tidak terkunci saat tenggat tugas pertama datang."
+    },
+    {
+      "h": "H-4: Kumpulkan Perlengkapan Pendukung yang Sering Ketinggalan",
+      "p": "Laptop yang sehat tidak banyak membantu bila perlengkapannya tidak lengkap. Siapkan mouse kecil, karena touchpad melelahkan untuk pekerjaan panjang, serta flashdisk untuk membawa berkas ke tempat cetak atau ruang praktikum. Headset atau earphone dengan mikrofon wajib ada untuk kelas daring dan diskusi kelompok. Bila laptopmu tidak punya port HDMI, bawa adaptor yang sesuai, sebab ruang presentasi di kampus hampir selalu memakai proyektor atau layar yang tersambung kabel. Colokan T atau terminal listrik kecil juga sangat berguna di perpustakaan dan kafe yang stopkontaknya terbatas. Untuk menjaga fisik laptop, sediakan sleeve atau tas dengan bantalan, dan baca juga checklist isi tas di artikel nugas di Bandung saat hujan bila rutinitasmu banyak berpindah tempat. Letakkan semua barang itu di satu tempat, sehingga pagi hari pertama kuliah kamu tinggal mengambilnya."
+    },
+    {
+      "h": "H-2: Simulasikan Hari Pertama Selama 15 Menit",
+      "p": "Dua hari sebelum kuliah, lakukan gladi singkat. Nyalakan laptop dari kondisi mati sambil menghitung berapa lama sampai siap dipakai. Buka portal akademik, lalu buka satu berkas PDF dan satu dokumen kantor untuk memastikan aplikasinya jalan lancar. Masuk ke rapat percobaan di aplikasi konferensi video yang dipakai kampusmu, uji kamera, mikrofon, dan pengeras suara, lalu lihat apakah laptop menjadi panas atau kipasnya berisik. Coba cetak satu halaman dari berkas yang sama, baik lewat printer sendiri maupun melalui layanan cetak, supaya format tidak berantakan saat kamu mendesak. Terakhir, tekan Win+P bila memakai Windows untuk mengecek mode tampilan ke layar kedua. Gladi ini hanya memakan seperempat jam, tetapi sering menemukan masalah yang tidak muncul dalam pemeriksaan satu per satu, misalnya kamera yang diblokir pengaturan privasi atau mikrofon yang dipilih ke perangkat yang salah."
+    },
+    {
+      "h": "Minggu Pertama: Bila Laptop Bermasalah, Pilih Servis atau Sementara Sewa",
+      "p": "Meski sudah disiapkan, kadang masalah baru muncul saat kuliah berjalan: layar bergaris, baterai menggembung, atau laptop tidak mau menyala. Jangan memaksa memakainya bila ada tanda fisik seperti bodi yang terangkat atau bau terbakar. Putuskan berdasarkan dua hal: berapa lama perbaikan dan seberapa mendesak tugasmu. Servis di pusat resmi atau toko tepercaya biasanya memerlukan hitungan hari sampai minggu tergantung suku cadang, sementara tugas pertama sering sudah punya tenggat. Dalam situasi itu, meminjam laptop teman atau menyewa laptop selama masa servis adalah pilihan yang layak dipertimbangkan, dan hitungan biayanya dibahas di artikel sewa laptop saat laptop diservis. Di Techpora, HP 14s tersedia mulai Rp79.000 per hari. Apa pun pilihanmu, pindahkan dulu berkas penting dari laptop yang bermasalah bila masih memungkinkan, dan keluar dari akun kampus sebelum menyerahkan perangkat ke siapa pun."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Bermasalah Saat Semester Dimulai?",
+    "body": "Kirim tanggal mulai, perkiraan lama servis, dan pilihan ambil sendiri atau antar lewat WhatsApp 0821-7798-4041. Admin Techpora akan cek ketersediaan unit. Detail syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, semester baru akan dimulai dan saya perlu laptop sementara. Unit: ... Tanggal mulai: ... Perkiraan durasi: ... Ambil sendiri atau diantar: ... Boleh dicek ketersediaannya?",
+    "internalPath": "/sewa-laptop-mahasiswa-jakarta",
+    "internalLabel": "Lihat halaman sewa laptop mahasiswa Jakarta"
+  },
+  "related": [
+    "backup-file-skripsi-aturan-3-2-1",
+    "sewa-laptop-mahasiswa-saat-laptop-diservis",
+    "baterai-laptop-awet-6-mitos-charging"
+  ],
+  "keywords": "persiapan laptop semester baru, checklist laptop kuliah, persiapan semester genap, cara cek baterai laptop, laptop untuk kuliah",
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "menyewa laptop selama masa servis",
+      "to": "/sewa-laptop-mahasiswa-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "HP 14s tersedia mulai Rp79.000 per hari",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ]
+}
