@@ -16,7 +16,8 @@ import CrmPelanggan from "@/components/CrmPelanggan";
 import PemilikBagiHasil from "@/components/PemilikBagiHasil";
 import LaporanKeuangan from "@/components/LaporanKeuangan";
 import AsetUnit from "@/components/AsetUnit";
-import { ModalSerahTerima, ModalPengembalian, ModalPerpanjang, cetakDokumen } from "@/components/AksiPesanan";
+import { ModalSerahTerima, ModalPengembalian, ModalPerpanjang } from "@/components/AksiPesanan";
+import DokumenPesanan from "@/components/DokumenPesanan";
 import BuktiBayar, { unggahBukti, perluBukti } from "@/components/BuktiBayar";
 import TabLaporan from "@/components/TabLaporan";
 import TabWhatsApp from "@/components/TabWhatsApp";
@@ -434,6 +435,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   const [f, setF] = useState<any>(kosong);
   const [sibuk, setSibuk] = useState(false);
   const [bayarUntuk, setBayarUntuk] = useState<Pesanan | null>(null);
+  const [dokUntuk, setDokUntuk] = useState<Pesanan | null>(null);
   const [modal, setModal] = useState<{ jenis: "serah" | "kembali" | "perpanjang"; p: Pesanan } | null>(null);
   const [fileBukti, setFileBukti] = useState<File | null>(null);
   const s = (k: string, v: any) => setF((p: any) => ({ ...p, [k]: v }));
@@ -581,6 +583,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
 
   return (
     <>
+      {dokUntuk && <DokumenPesanan p={dokUntuk} unit={unit} pembayaran={pembayaran} onTutup={() => setDokUntuk(null)} />}
       {bayarUntuk && <BuktiBayar pesanan={bayarUntuk} onTutup={() => setBayarUntuk(null)} onUbah={muat} />}
       {modal?.jenis === "serah" && <ModalSerahTerima p={modal.p} setGalat={setGalat} onTutup={() => setModal(null)} onSelesai={() => { setModal(null); muat(); }} />}
       {modal?.jenis === "kembali" && <ModalPengembalian p={modal.p} unit={unit} setGalat={setGalat} onTutup={() => setModal(null)} onSelesai={() => { setModal(null); muat(); }} />}
@@ -802,8 +805,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                     {p.status === "dipesan" && <Aksi onClick={() => setModal({ jenis: "serah", p })}>Serah terima</Aksi>}
                     {p.status === "berjalan" && <Aksi onClick={() => setModal({ jenis: "kembali", p })}>Unit kembali</Aksi>}
                     {(p.status === "berjalan" || p.status === "dipesan") && <Aksi onClick={() => setModal({ jenis: "perpanjang", p })}>Perpanjang</Aksi>}
-                    {p.status !== "batal" && <Aksi onClick={() => cetakDokumen("invoice", p, unit, pembayaran)}>Invoice</Aksi>}
-                    {p.status !== "batal" && p.status !== "selesai" && <Aksi onClick={() => cetakDokumen("konfirmasi", p, unit, pembayaran)}>Konfirmasi booking</Aksi>}
+                    <Aksi onClick={() => setDokUntuk(p)}>Dokumen</Aksi>
                     {p.status !== "batal" && p.status !== "selesai" && <Aksi onClick={() => ubahStatus(p.id, "batal")}>Batal</Aksi>}
                     <Aksi onClick={() => bukaEdit(p)}>{edit === p.id ? "Tutup edit" : "Edit"}</Aksi>
                     {p.pelanggan?.wa && (
