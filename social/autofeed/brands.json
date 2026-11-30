@@ -360,7 +360,8 @@
     "#SewaLaptopBogor",
     "#RentalLaptopBogor"
    ],
-   "brandNama": "RENTOP"
+   "brandNama": "RENTOP",
+   "wmH": 64
   },
   {
    "username": "sewalaptopjakartaa",
@@ -373,7 +374,8 @@
     "#SewaLaptopJakarta",
     "#RentalLaptopJakarta"
    ],
-   "brandNama": "Techpora"
+   "brandNama": "Techpora",
+   "wmH": 54
   }
  ],
  "threads": [

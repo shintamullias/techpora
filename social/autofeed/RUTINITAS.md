@@ -28,27 +28,31 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 | @sewalaptopjakartaa | Techpora (biru + kuning) | Jakarta | 16:00 |
 TikTok = VIDEO motion graphic (bukan foto), dibuat dengan `video.html` + `render_video.js`, musik orisinal 128 BPM dari `musik.py` (bebas hak cipta). Tanpa voice-over.
 
-**SENIN = video PRICELIST** di kedua akun TikTok (pilar sales, di luar rotasi): `hook` ("PRICE LIST MINGGU INI") → `tabel` (8 unit + harga per hari dari daftar fakta, 12 beat) → `harga` atau `list` (paket mingguan/bulanan) → `cta`; contoh `contoh/vid_pricelist.json`. Hari lain: tiga PILAR, bergiliran per akun (hari ini Bogor & Jakarta harus beda pilar; jangan pilar yang sama 2 hari berturut-turut di satu akun):
+**SENIN = video PRICELIST** di kedua akun TikTok (pilar sales, di luar rotasi), gaya v3: lihat `contoh/v3_price.json`. Hari lain: tiga PILAR, bergiliran per akun (hari ini Bogor & Jakarta harus beda pilar; jangan pilar yang sama 2 hari berturut-turut di satu akun):
 - **seo**: adegan pertama `cari` = animasi mengetik kata kunci di kolom pencarian, lalu jawabannya. Kata kunci yang SAMA dipakai di teks layar, kalimat pertama caption, dan hashtag. Bank kata kunci: sewa laptop <kota> (harian/murah/bulanan/terdekat/tanpa deposit/untuk skripsi/untuk event/untuk kerja), rental laptop <kota>, sewa macbook <kota>, sewa laptop per hari, harga sewa laptop.
 - **sales**: `hook` (pertanyaan/masalah) → `harga` (1 unit + paket) → `list` (keunggulan) → `cta`.
 - **evergreen**: edukasi yang berguna walau penonton tidak menyewa: `hook` → `banding` (beli vs sewa, HP 14s vs ThinkPad, harian vs bulanan) atau `poin`/`list` (tips baterai, spek skripsi, checklist sidang/presentasi, backup file, persiapan event) → `cta`.
 
-GAYA VIDEO (v2, 18 Nov 2026 — pemilik minta lebih fresh): latar pastel terang dengan blob warna brand yang bergerak, teks kalimat biasa (BUKAN huruf kapital semua) yang muncul kata per kata, kata penting diberi *bintang* = efek stabilo, emoji/stiker, chat WhatsApp, pencarian dengan saran, harga yang angkanya berputar, laptop melayang 3D. Tulis teks layar seperti caption TikTok: pendek, santai, relatable (contoh "Laptop ngadat pas *deadline*?"), maks ±8 kata per judul.
+GAYA VIDEO v3 (DEFAULT sejak 30 Nov 2026 — kiblat pemilik: motion graphic ilustrasi @ardio.animasi): ilustrasi flat 2D dengan karakter chibi (kepala besar), latar cerita (kamar, layar HP dengan tangan, jalan + kurir, kampus/sidang, kantor, toko brand), judul hook di atas (label kecil + teks putih tebal + garis aksen), label pil bernomor, stiker komik ("LHO?!", "WOW!", "HEMAT!"), kartu info dengan angka berputar/dicoret, transisi garis kuning diagonal, musik santai + efek suara otomatis. Frame pertama = COVER (judul hook langsung tampil), otomatis diunggah sebagai thumbnail. Spec WAJIB `"versi":3`. Durasi ideal 18–25 detik (40–52 beat).
 
-Adegan (`scenes`, total 32–34 beat ≈ 15–16 detik; tiap adegan 6–10 beat, terakhir selalu `cta` 8 beat). Setiap adegan yang punya ruang kosong di bawah WAJIB diberi `produk` (foto laptop) supaya layar penuh:
-- `hook` {kicker, emoji?, baris[] (1–3 baris), stiker? (emoji besar), produk}
-- `chat` {pesan:[["kamu","..."],["admin","..."],...] (3 pesan ideal, admin otomatis muncul "mengetik…"), nama?, produk?, stiker?} — format UGC paling segar, pakai sering.
-- `cari` {judul?, kata (kata kunci SEO), saran[3]?, jawab, produk}
-- `poin` {nomor (angka/emoji), judul, isi, produk?}
-- `harga` {label, emoji?, unit, produk, harga ("79rb" → animasi Rp79.000; "1,4jt" tampil statis), satuan? ("/hari"|"/bulan"), paket[[nama,nilai]]}
-- `list` {judul, item[] (3), jeda?, produk}
-- `banding` {judul, kiri{judul,item[]}, kanan{judul,item[]} (kanan = pemenang), produk}
-- `tabel` {kicker?, judul?, baris[[gambar,nama,harga]] (5–8), jeda?} — untuk Senin pricelist.
-- `cta` {atas?, bawah?} — logo, "Sewa laptop <kota>", harga berputar ke Rp79.000, tombol WA ditekan.
-Ganti `seed` (1–16) tiap video supaya musiknya bervariasi.
-Contoh lengkap gaya v2: `contoh/v2_sales.json` (hook→chat→harga→list→cta), `contoh/v2_seo.json` (cari→banding→tabel→cta), `contoh/vid_pricelist.json`.
+Struktur cerita (wajib): HOOK masalah/pertanyaan relatable (adegan 1, judul + stiker) → SOLUSI (chat/cari di HP) → BUKTI/MANFAAT (kurir + pil keunggulan, kampus/kantor berhasil, kartu harga) → CTA (`cta`, 8 beat).
+- sales: kamar/kantor (masalah) → hp chat → jalan kurir + pil → kampus/kantor (berhasil) → info harga → cta. Contoh `contoh/v3_sales.json`.
+- seo: judul = kata kunci ("Sewa laptop Jakarta harian?") → hp `cari` dengan kata kunci yang sama → info harga → jalan kurir + pil area → cta. Contoh `contoh/v3_seo.json`.
+- evergreen: pertanyaan edukatif → kalender/info pembanding (nilai1 dicoret vs nilai2) → rumus/tips (judul + pil) → cta. Contoh `contoh/v3_ever.json`.
+- Senin pricelist: kamar (hook "Price list minggu ini") → `daftar` (8 unit, 14 beat) → info bulanan → cta. Contoh `contoh/v3_price.json`.
 
-Langkah: tulis `out/<tgl>/vid_<akun>.json` → `node render_video.js out/<tgl>/vid_<akun>.json` (±1 menit) → BUKA `vid_<akun>_cek.jpg` (1 frame per adegan) dan cek teks tidak terpotong/tumpang tindih, harga & WA benar → caption `out/<tgl>/tt_<akun>.txt` (200–450 karakter, kalimat pertama memuat kata kunci, harga dari daftar fakta, "Chat WA 0821-7798-4041", 4–5 hashtag huruf kecil termasuk #sewalaptop<kota> + #fyp) → `python3 tiktok.py --akun <akun> --video out/<tgl>/vid_<akun>.mp4 --caption out/<tgl>/tt_<akun>.txt --tanggal <besok> --tag <pilar>:<topik-singkat> --go` (tag dipakai riwayat.py untuk rotasi pilar).
+Adegan v3 (`tipe`):
+- `kamar` / `kantor` {judul{label,teks}, karakter[], laptop?(default true), pil[]?, pilTop?, stiker{teks,x,y,b,warna?}?, tag[{teks,x,y,b}]?}
+- `hp` {layar:"chat"|"cari", chat[["kamu"|"admin","teks"]] (3 pesan), kata, hasil, produk?, judul{label,teks:""}?, stiker?}
+- `jalan` {kurir:true?, karakter[]?, pil[]?, pilTop?, judul?, stiker?, tag?}
+- `kampus` {judul?, karakter[]? (default mahasiswa presentasi + dosen mengangguk), stiker?}
+- `info` {latar:"jalan"|"kamar", header, nilai1? (teks yang dicoret), nilai2 (angka: "79000"), satuan?, sub, produk?, karakter[]}
+- `kalender` {label, atas, dari, sampai, teks}
+- `daftar` {header, baris[[gambar,nama,harga]], jeda?, catatan?}
+- `cta` {atas?, bawah?, pelanggan?}
+Karakter: {peran: mahasiswa|mahasiswi|pekerja|dosen|admin|kurir|bapak, ekspresi: senyum|senang|kaget|sedih|datar, pose: diam|dadah|hore|pegang|tunjuk, x?, s?, flip?, angguk?, nangis?}. Judul maks ±6 kata (kapital otomatis), teks pil maks ±5 kata. Ganti `seed` tiap video. Gaya lama v2 (pastel) hanya jika `"versi":2`.
+
+Langkah: tulis `out/<tgl>/vid_<akun>.json` → `node render_video.js out/<tgl>/vid_<akun>.json` (±2 menit) → BUKA `vid_<akun>_cover.jpg` (cover: judul terbaca, tidak terpotong) dan `vid_<akun>_cek.jpg` (1 frame per adegan: lengan/stiker tidak menutup wajah, teks tidak menabrak) dan cek teks tidak terpotong/tumpang tindih, harga & WA benar → caption `out/<tgl>/tt_<akun>.txt` (200–450 karakter, kalimat pertama memuat kata kunci, harga dari daftar fakta, "Chat WA 0821-7798-4041", 4–5 hashtag huruf kecil termasuk #sewalaptop<kota> + #fyp) → `python3 tiktok.py --akun <akun> --video out/<tgl>/vid_<akun>.mp4 --caption out/<tgl>/tt_<akun>.txt --tanggal <besok> --tag <pilar>:<topik-singkat> --go` (tag dipakai riwayat.py untuk rotasi pilar).
 Jika render video gagal total, cadangannya foto: `--png out/<tgl>/<akunIG>.png` (laporkan ke pemilik).
 
 ## Threads (percakapan) — brands.json > threads

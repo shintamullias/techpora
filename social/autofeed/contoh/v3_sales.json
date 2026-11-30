@@ -1,0 +1,8 @@
+{"akun":"sewalaptopbogorr","versi":3,"pilar":"sales","seed":4,"scenes":[
+ {"tipe":"kamar","beats":8,"judul":{"label":"BAYANGKAN","teks":"Laptop mati H-1 sidang?"},"karakter":[{"peran":"mahasiswa","ekspresi":"kaget"}],"stiker":{"teks":"LHO?!","x":660,"y":820,"b":3}},
+ {"tipe":"hp","beats":10,"layar":"chat","chat":[["kamu","Kak, butuh laptop buat sidang besok, bisa? 🙏"],["admin","Bisa kak! HP 14s mulai Rp79rb/hari, unit dicek & siap pakai"],["kamu","Gas! Antar ke Bogor ya 🔥"]],"judul":{"label":"SOLUSINYA","teks":""}},
+ {"tipe":"jalan","beats":8,"kurir":true,"pil":["Tanpa deposit","Unit dicek & siap pakai","Antar atau ambil di Bogor"],"pilTop":300},
+ {"tipe":"kampus","beats":8,"judul":{"label":"HASILNYA","teks":"Sidang lancar!"},"stiker":{"teks":"WOW!","x":680,"y":700,"b":2}},
+ {"tipe":"info","beats":8,"header":"Sewa laptop di Bogor","nilai2":"79000","sub":"Mingguan Rp450rb · Bulanan Rp1,4jt","produk":"hp-14s.png","karakter":[{"peran":"mahasiswa","pose":"hore","ekspresi":"senang"}]},
+ {"tipe":"cta","beats":8}
+]}

@@ -1,0 +1,6 @@
+{"akun":"sewalaptopbogorr","versi":3,"pilar":"sales","seed":8,"scenes":[
+ {"tipe":"kamar","beats":6,"judul":{"label":"PRICE LIST MINGGU INI","teks":"Sewa laptop Bogor mulai 79rb!"},"karakter":[{"peran":"mahasiswa","ekspresi":"senang"}],"stiker":{"teks":"MURAH!","x":650,"y":860,"b":2.5}},
+ {"tipe":"daftar","beats":14,"header":"Harga sewa per hari","baris":[["hp-14s.png","HP 14s","79rb"],["thinkpad.png","Lenovo ThinkPad","100rb"],["vivobook.png","ASUS VivoBook","135rb"],["redmibook.png","RedmiBook 15","135rb"],["acer.png","Acer Aspire 5","175rb"],["macbook.png","MacBook Air M1","250rb"],["macbook-pro-m1.png","MacBook Pro M1","250rb"],["macbook-neo.png","MacBook Neo","250rb"]],"jeda":0.6},
+ {"tipe":"info","beats":8,"header":"Paling hemat: sewa bulanan","nilai2":"1400000","satuan":"/bulan","sub":"HP 14s · ThinkPad mulai Rp1,5jt","karakter":[{"peran":"mahasiswa","pose":"hore","ekspresi":"senang"}]},
+ {"tipe":"cta","beats":8}
+]}

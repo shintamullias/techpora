@@ -40,7 +40,7 @@ def ke_916(png: Path) -> Path:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--akun", required=True); ap.add_argument("--png"); ap.add_argument("--video"); ap.add_argument("--caption", required=True)
+    ap.add_argument("--akun", required=True); ap.add_argument("--png"); ap.add_argument("--video"); ap.add_argument("--cover"); ap.add_argument("--caption", required=True)
     ap.add_argument("--tanggal", required=True); ap.add_argument("--jam"); ap.add_argument("--tag", default="")
     ap.add_argument("--go", action="store_true"); ap.add_argument("--paksa", action="store_true")
     a = ap.parse_args()
@@ -60,10 +60,20 @@ def main():
     print(f"Rencana TikTok ({jenis}): @{a.akun} {t:%Y-%m-%d %H:%M} WIB | {f.name} {f.stat().st_size//1024}KB")
     if not a.go: print("(simulasi, tambahkan --go)"); return
     url = upload(f, mime)
-    body = {"title": f"autofeed:{a.tag}"[:100] if a.tag else "", "description": cap, "type": jenis, "medias": [{"type": jenis, "url": url}],
+    media = {"type": jenis, "url": url}
+    cover = Path(a.cover) if a.cover else (f.with_name(f.stem + "_cover.jpg") if jenis == "video" else None)
+    if cover and cover.exists():
+        media.update({"thumbnail": upload(cover, "image/jpeg"), "customThumbnail": True})
+    body = {"title": f"autofeed:{a.tag}"[:100] if a.tag else "", "description": cap, "type": jenis, "medias": [media],
             "additionalInfo": {"isDraft": False, "isAiGenerated": False}, "accountId": akun["accountId"], "scheduleAt": utc(t)}
-    r = call("POST", "/public/schedule", body)
-    print("✅ TikTok dijadwalkan:", a.akun, t.isoformat(), r.get("_id") or r)
+    try:
+        r = call("POST", "/public/schedule", body)
+    except SystemExit as e:  # Repliz menolak thumbnail kustom -> ulangi tanpa cover
+        if "thumbnail" not in media: raise
+        print("⚠️  cover ditolak, dijadwalkan tanpa cover:", e)
+        media.pop("thumbnail", None); media.pop("customThumbnail", None)
+        r = call("POST", "/public/schedule", body)
+    print("✅ TikTok dijadwalkan:", a.akun, t.isoformat(), r.get("_id") or r, "| cover:", "ya" if "thumbnail" in media else "tidak")
 
 
 if __name__ == "__main__":

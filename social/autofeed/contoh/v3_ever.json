@@ -1,0 +1,84 @@
+{
+ "akun": "sewalaptopjakartaa",
+ "versi": 3,
+ "pilar": "evergreen",
+ "seed": 10,
+ "scenes": [
+  {
+   "tipe": "kantor",
+   "beats": 8,
+   "judul": {
+    "label": "PROYEK 3 BULAN",
+    "teks": "Beli laptop atau sewa?"
+   },
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "ekspresi": "kaget"
+    }
+   ],
+   "stiker": {
+    "teks": "HAH?",
+    "x": 660,
+    "y": 820,
+    "b": 3
+   }
+  },
+  {
+   "tipe": "kalender",
+   "beats": 8,
+   "label": "PROYEK BERJALAN",
+   "atas": "HARI KE",
+   "dari": 1,
+   "sampai": 90,
+   "teks": "Selesai proyek, laptop baru nganggur di lemari..."
+  },
+  {
+   "tipe": "info",
+   "beats": 10,
+   "header": "Laptop buat proyek 3 bulan",
+   "nilai1": "Beli: modal besar",
+   "nilai2": "1400000",
+   "satuan": "/bulan",
+   "sub": "Sewa bulanan · balikin kalau selesai",
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "pose": "hore",
+     "ekspresi": "senang"
+    }
+   ]
+  },
+  {
+   "tipe": "kantor",
+   "beats": 8,
+   "judul": {
+    "label": "RUMUSNYA",
+    "teks": "Cuma sementara? Sewa aja."
+   },
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "ekspresi": "senang",
+     "pose": "dadah"
+    }
+   ],
+   "pil": [
+    "Tanpa deposit",
+    "Unit dicek & siap pakai"
+   ],
+   "pilTop": 780,
+   "stiker": {
+    "teks": "HEMAT!",
+    "x": 660,
+    "y": 980,
+    "b": 3
+   }
+  },
+  {
+   "tipe": "cta",
+   "beats": 8,
+   "pelanggan": "pekerja"
+  }
+ ]
+}

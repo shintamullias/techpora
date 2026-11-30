@@ -1,0 +1,7 @@
+{"akun":"sewalaptopjakartaa","versi":3,"pilar":"seo","seed":6,"scenes":[
+ {"tipe":"kamar","beats":8,"judul":{"label":"LAGI NYARI","teks":"Sewa laptop Jakarta harian?"},"karakter":[{"peran":"mahasiswi","ekspresi":"datar"}],"stiker":{"teks":"HMM...","x":650,"y":840,"b":3,"warna":"#ffffff"}},
+ {"tipe":"hp","beats":10,"layar":"cari","kata":"sewa laptop jakarta harian","hasil":"Techpora: sewa laptop Jakarta mulai Rp79rb/hari, tanpa deposit","produk":"macbook.png","judul":{"label":"KETIK AJA","teks":""}},
+ {"tipe":"info","beats":8,"latar":"kamar","header":"Sewa laptop Jakarta harian","nilai2":"79000","sub":"HP 14s · unit dicek & siap pakai","produk":"hp-14s.png","karakter":[{"peran":"mahasiswi","pose":"hore","ekspresi":"senang"}]},
+ {"tipe":"jalan","beats":8,"kurir":true,"pil":["Antar ke Jakarta, Bekasi, Depok, Tangerang","Gratis ongkir Jakarta*","Harian, mingguan, bulanan"],"pilTop":300,"tag":[{"teks":"*min. sewa mingguan","x":70,"y":540,"b":3}]},
+ {"tipe":"cta","beats":8,"pelanggan":"mahasiswi"}
+]}
