@@ -98,7 +98,9 @@ export function ModalPengembalian({ p, unit, onTutup, onSelesai, setGalat }: { p
   const telatMenit = Math.max(0, (Date.parse(kini + ":00Z") - Date.parse(rencana + ":00Z")) / 60000);
   const hariTelat = telatMenit > 60 ? Math.ceil((telatMenit - 60) / 1440) : 0; // toleransi 1 jam
   const lebihAwal = kini < rencana;
-  const [denda, setDenda] = useState(String(hariTelat * (u?.harian || 0)));
+  // Denda TIDAK diisi otomatis (jam kembali sering tidak dicatat persis); admin memilih sendiri.
+  const saranDenda = hariTelat * (u?.harian || 0);
+  const [denda, setDenda] = useState("");
   const [rusak, setRusak] = useState("");
   const [catatan, setCatatan] = useState("");
   const [potongAwal, setPotongAwal] = useState("");
@@ -134,9 +136,12 @@ export function ModalPengembalian({ p, unit, onTutup, onSelesai, setGalat }: { p
         {lebihAwal && <span className="block font-semibold text-sky-700">Kembali lebih awal — tanggal selesai disesuaikan ke hari ini.</span>}
       </div>
       <FotoKondisi p={p} tahap="kembali" />
-      {(hariTelat > 0 || angka(denda) > 0) && (
-        <label className="block text-xs font-semibold text-muted-foreground">Denda keterlambatan (Rp)
-          <input className={inp + " mt-1"} inputMode="numeric" value={denda} onChange={(e) => setDenda(e.target.value)} />
+      {hariTelat > 0 && (
+        <label className="block text-xs font-semibold text-muted-foreground">Denda keterlambatan (Rp) — kosongkan bila tidak ada denda
+          <div className="mt-1 flex gap-2">
+            <input className={inp} inputMode="numeric" value={denda} placeholder="0" onChange={(e) => setDenda(e.target.value)} />
+            <button type="button" onClick={() => setDenda(String(saranDenda))} className="shrink-0 rounded-lg border border-rose-200 px-2.5 text-xs font-semibold text-rose-700">Pakai saran {rp(saranDenda)}</button>
+          </div>
         </label>
       )}
       <label className="block text-xs font-semibold text-muted-foreground">Biaya kerusakan / kehilangan (Rp)
