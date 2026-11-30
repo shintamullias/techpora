@@ -269,6 +269,27 @@
     "#SewaLaptopJakarta",
     "#RentalLaptopJakarta"
    ]
+  },
+  {
+   "username": "techpora.id",
+   "accountId": "6b03f3d4fc43f81b78bca7e5",
+   "brand": "techpora",
+   "kota": "Jakarta",
+   "landmark": "monas",
+   "landmarkX": 300,
+   "jam": "19:00",
+   "logo": "techpora.png",
+   "logoDark": "techpora-white.png",
+   "topText": [
+    "SEWA LAPTOP,",
+    "PRINTER &",
+    "PROYEKTOR"
+   ],
+   "web": "techpora.id",
+   "hashtag": [
+    "#Techpora",
+    "#SewaLaptopJakarta"
+   ]
   }
  ],
  "wa": "0821-7798-4041",
@@ -414,5 +435,35 @@
    "kota": "Jakarta",
    "jam": "17:30"
   }
- ]
+ ],
+ "harga_lain": {
+  "Epson L3210 (printer)": [
+   "epson-l3210.png",
+   "Print · Scan · Copy",
+   "100.000",
+   "500.000",
+   "1.500.000"
+  ],
+  "HP Smart Tank 215 (printer)": [
+   null,
+   "Print · Scan · Copy",
+   "125.000",
+   "650.000",
+   "2.000.000"
+  ],
+  "ViewSonic SP3 (proyektor)": [
+   null,
+   "Portable · HD",
+   "150.000",
+   "850.000",
+   "2.500.000"
+  ],
+  "Epson EB-E600 (proyektor)": [
+   "epson-eb-e600.png",
+   "3LCD · 3500 lumens",
+   "200.000",
+   "1.200.000",
+   "3.500.000"
+  ]
+ }
 }

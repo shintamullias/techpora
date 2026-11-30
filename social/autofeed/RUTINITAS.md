@@ -1,4 +1,4 @@
-# Autofeed harian: 6 Instagram + 2 video TikTok + 5 Threads sewa laptop
+# Autofeed harian: 7 Instagram + 2 video TikTok + 5 Threads sewa laptop
 
 Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profesional dengan kiblat feeds **@transgo.id**: produk besar di tengah, judul tebal miring dua warna, logo kiri atas, baris 4 ikon keunggulan, tombol WhatsApp di bawah. Satu sesi menyiapkan feeds untuk **BESOK** (6 akun).
 
@@ -11,6 +11,9 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 | @sewalaptopbekasii | RENTOP | Bekasi | 11:00 |
 | @sewalaptopbandungg | RENTOP | Bandung | 12:00 |
 | @sewalaptopjakarta.co | Techpora (biru-navy) | Jakarta | 17:00 |
+| @techpora.id | Techpora (biru-navy) — akun brand utama | Jakarta | 19:00 |
+
+**@techpora.id (ditambahkan 30 Nov 2026):** akun brand utama Techpora. Setiap hari layout, unit, dan topiknya WAJIB beda dari @sewalaptopjakarta.co. 1–2 kali per minggu boleh menampilkan printer/proyektor (harga di brands.json > harga_lain; foto ada untuk Epson L3210 & Epson EB-E600). Senin tetap pricelist laptop.
 
 ## Fakta yang BOLEH dipakai (keputusan pemilik 14 Nov 2026)
 - WhatsApp semua akun: **0821-7798-4041** (https://wa.me/6282177984041). Wajib ada di caption (jadwal.py menolak jika tidak ada).
