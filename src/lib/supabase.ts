@@ -389,3 +389,18 @@ export const kelompokkanBayar = (pembayaran: { pesanan_id: string; jumlah: numbe
   pembayaran.forEach((b) => { m[b.pesanan_id] = (m[b.pesanan_id] || 0) + (b.jenis === "refund" ? -1 : 1) * (b.jumlah || 0); });
   return m;
 };
+
+/** Kebijakan keterlambatan: per jam yang dimulai 15% harga harian, maksimal 3 jam;
+ *  lebih dari 3 jam dihitung 1 hari sewa penuh, kelipatan untuk tiap 24 jam berikutnya. */
+export const KEBIJAKAN_TELAT =
+  "Keterlambatan dikenakan denda 15% dari harga sewa harian untuk setiap jam keterlambatan (dihitung per jam yang dimulai), maksimal 3 jam. Keterlambatan lebih dari 3 jam dihitung sebagai tambahan 1 hari sewa penuh, dan berlaku kelipatan untuk setiap 24 jam keterlambatan berikutnya.";
+export function hitungDendaTelat(menitTelat: number, harian: number) {
+  if (menitTelat <= 0) return { denda: 0, ket: "" };
+  const hari = Math.floor(menitTelat / 1440);
+  const sisa = menitTelat - hari * 1440;
+  const jam = Math.ceil(sisa / 60);
+  if (sisa === 0) return { denda: hari * harian, ket: `${hari} hari` };
+  if (jam <= 3) return { denda: hari * harian + Math.round(harian * 0.15 * jam), ket: `${hari ? `${hari} hari + ` : ""}${jam} jam × 15%` };
+  return { denda: (hari + 1) * harian, ket: `${hari + 1} hari (lewat 3 jam)` };
+}
+

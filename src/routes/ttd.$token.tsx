@@ -1,6 +1,6 @@
 import { createFileRoute, useParams } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { supabase, rp, tglIndo } from "@/lib/supabase";
+import { supabase, rp, tglIndo, KEBIJAKAN_TELAT } from "@/lib/supabase";
 
 export const Route = createFileRoute("/ttd/$token")({
   head: () => ({
@@ -168,23 +168,23 @@ function Ttd() {
             {sepatu ? (
               <>
                 <Li n="1">Penyewa menerima sepatu dalam kondisi bersih dan layak pakai sesuai ukuran yang dipesan, dan wajib mengembalikannya dalam kondisi yang sama.</Li>
-                <Li n="2">Masa sewa dihitung per 24 jam sejak sepatu diterima. Tersedia toleransi keterlambatan 3 jam. Pengembalian yang melewati batas toleransi dihitung sebagai tambahan 1 hari sewa penuh, dan berlaku kelipatan untuk setiap hari keterlambatan berikutnya.</Li>
+                <Li n="2">Masa sewa dihitung per 24 jam sejak sepatu diterima. {KEBIJAKAN_TELAT}</Li>
                 <Li n="3">Sepatu hanya boleh dipakai oleh penyewa yang namanya tercantum di perjanjian ini, dan dilarang dipindahtangankan atau disewakan ulang kepada pihak lain.</Li>
                 <Li n="4">Sepatu wajib dikembalikan dalam keadaan sudah dibersihkan dari tanah, lumpur, dan rumput. Bila dikembalikan kotor, dikenakan biaya pencucian.</Li>
                 <Li n="5">Sepatu hanya boleh dipakai sesuai peruntukannya. Pemakaian di permukaan yang tidak sesuai — misalnya sepatu FG di lapangan berbatu atau aspal — mempercepat keausan sol dan menjadi tanggung jawab penyewa.</Li>
                 <Li n="6">Kerusakan akibat kelalaian seperti sol terlepas, jahitan atau bagian atas sobek, serta noda permanen yang tidak dapat dihilangkan, menjadi tanggung jawab penyewa sesuai biaya perbaikan yang berlaku.</Li>
-                <Li n="7">Apabila sepatu hilang atau tidak dikembalikan, penyewa wajib mengganti sebesar {rp(data.nilai_ganti)} dan hal ini dapat diproses secara hukum.</Li>
+                <Li n="7">Apabila sepatu hilang atau tidak dikembalikan, penyewa wajib mengganti sebesar {data.nilai_ganti ? rp(data.nilai_ganti) : "harga pasar unit yang setara"} dan hal ini dapat diproses secara hukum.</Li>
                 <Li n="8">Data pribadi dan dokumen yang diserahkan hanya digunakan untuk keperluan verifikasi sewa dan tidak dibagikan kepada pihak lain.</Li>
               </>
             ) : (
               <>
                 <Li n="1">Penyewa menerima unit dalam kondisi baik dan berfungsi, lengkap dengan charger, dan wajib mengembalikannya dalam kondisi yang sama.</Li>
-                <Li n="2">Masa sewa dihitung per 24 jam sejak unit diterima. Tersedia toleransi keterlambatan 3 jam. Pengembalian yang melewati batas toleransi dihitung sebagai tambahan 1 hari sewa penuh, dan berlaku kelipatan untuk setiap hari keterlambatan berikutnya.</Li>
+                <Li n="2">Masa sewa dihitung per 24 jam sejak unit diterima. {KEBIJAKAN_TELAT}</Li>
                 <Li n="3">Unit hanya boleh dipakai oleh penyewa yang namanya tercantum di perjanjian ini, dan dilarang dipindahtangankan, disewakan ulang, atau dijaminkan kepada pihak lain.</Li>
                 <Li n="4">Penyewa dilarang membongkar, mengganti komponen, menghapus sistem operasi, atau mengubah pengaturan keamanan pada unit.</Li>
                 <Li n="5">Unit dilengkapi perangkat lunak pelacak. Penyewa mengetahui dan menyetujui bahwa posisi unit dapat dipantau selama masa sewa, semata-mata untuk pengamanan aset.</Li>
                 <Li n="6">Kerusakan akibat kelalaian menjadi tanggung jawab penyewa sesuai biaya perbaikan yang berlaku.</Li>
-                <Li n="7">Apabila unit hilang, dicuri, atau tidak dikembalikan, penyewa wajib mengganti sebesar {rp(data.nilai_ganti)} dan hal ini dapat diproses secara hukum.</Li>
+                <Li n="7">Apabila unit hilang, dicuri, atau tidak dikembalikan, penyewa wajib mengganti sebesar {data.nilai_ganti ? rp(data.nilai_ganti) : "harga pasar unit yang setara"} dan hal ini dapat diproses secara hukum.</Li>
                 <Li n="8">Data pribadi dan dokumen yang diserahkan hanya digunakan untuk keperluan verifikasi sewa dan tidak dibagikan kepada pihak lain.</Li>
               </>
             )}

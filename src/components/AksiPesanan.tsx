@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { supabase, rp, tglIndo, waktuPesanan, pesanGalat, type Pesanan, type Unit, type Pembayaran, type ItemPesanan } from "@/lib/supabase";
+import { supabase, rp, tglIndo, hitungDendaTelat, waktuPesanan, pesanGalat, type Pesanan, type Unit, type Pembayaran, type ItemPesanan } from "@/lib/supabase";
 
 const inp = "w-full min-w-0 rounded-lg border border-border bg-white px-3 py-2.5 text-foreground outline-none focus:border-primary";
 const kiniWIB = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 16);
@@ -96,10 +96,11 @@ export function ModalPengembalian({ p, unit, onTutup, onSelesai, setGalat }: { p
   const kini = kiniWIB();
   const rencana = waktuPesanan(p).sampai;
   const telatMenit = Math.max(0, (Date.parse(kini + ":00Z") - Date.parse(rencana + ":00Z")) / 60000);
-  const hariTelat = telatMenit > 60 ? Math.ceil((telatMenit - 60) / 1440) : 0; // toleransi 1 jam
+  const kebijakan = hitungDendaTelat(telatMenit, u?.harian || 0);
+  const hariTelat = telatMenit > 0 ? 1 : 0; // penanda ada keterlambatan
   const lebihAwal = kini < rencana;
   // Denda TIDAK diisi otomatis (jam kembali sering tidak dicatat persis); admin memilih sendiri.
-  const saranDenda = hariTelat * (u?.harian || 0);
+  const saranDenda = kebijakan.denda;
   const [denda, setDenda] = useState("");
   const [rusak, setRusak] = useState("");
   const [catatan, setCatatan] = useState("");
@@ -109,7 +110,7 @@ export function ModalPengembalian({ p, unit, onTutup, onSelesai, setGalat }: { p
 
   const simpan = async () => {
     const tambah: ItemPesanan[] = [];
-    if (angka(denda)) tambah.push({ nama: `Denda keterlambatan (${hariTelat || "?"} hari)`, jumlah: angka(denda) });
+    if (angka(denda)) tambah.push({ nama: `Denda keterlambatan (${kebijakan.ket || "manual"})`, jumlah: angka(denda) });
     if (angka(rusak)) tambah.push({ nama: `Biaya kerusakan/kehilangan${catatan ? `: ${catatan}` : ""}`, jumlah: angka(rusak) });
     if (lebihAwal && angka(potongAwal)) tambah.push({ nama: "Potongan kembali lebih awal", jumlah: -angka(potongAwal) });
     const item = [...(p.item || []), ...tambah];
@@ -132,7 +133,7 @@ export function ModalPengembalian({ p, unit, onTutup, onSelesai, setGalat }: { p
     <Modal judul="Pengembalian unit" sub={`${p.unit_id} ${u?.nama || ""} · ${p.pelanggan?.nama}`} onTutup={onTutup}>
       <div className="rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-700">
         Jadwal kembali <b>{tglIndo(rencana.slice(0, 10))} {rencana.slice(11)}</b> · sekarang <b>{tglIndo(kini.slice(0, 10))} {kini.slice(11)}</b>
-        {hariTelat > 0 && <span className="block font-semibold text-rose-700">Terlambat {hariTelat} hari (toleransi 1 jam) · {rp(u?.harian || 0)}/hari</span>}
+        {telatMenit > 0 && <span className="block font-semibold text-rose-700">Terlambat {Math.floor(telatMenit / 60)} jam {Math.round(telatMenit % 60)} menit · sesuai kebijakan: {kebijakan.ket} = {rp(kebijakan.denda)}</span>}
         {lebihAwal && <span className="block font-semibold text-sky-700">Kembali lebih awal — tanggal selesai disesuaikan ke hari ini.</span>}
       </div>
       <FotoKondisi p={p} tahap="kembali" />
