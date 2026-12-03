@@ -7,6 +7,7 @@ import argparse, numpy as np, soundfile as sf
 ap = argparse.ArgumentParser(); ap.add_argument("--beats", type=float, required=True); ap.add_argument("--drop", type=float, default=4)
 ap.add_argument("--seed", type=int, default=1); ap.add_argument("--out", required=True)
 ap.add_argument("--gaya", default="dj", choices=["dj", "santai"]); ap.add_argument("--sfx", help="json [[detik, jenis], ...]")
+ap.add_argument("--vo", help="json [[file_mp3, detik_mulai], ...] voice over; musik otomatis mengecil saat ada suara")
 a = ap.parse_args()
 SR = 44100; B = 0.46875; NB = a.beats; N = int(SR * (NB * B + 1.5))
 rng = np.random.default_rng(a.seed); L = np.zeros(N); R = np.zeros(N)
@@ -101,6 +102,20 @@ if a.sfx:
     SFXF = {"pop": pop, "whoosh": whoosh, "ding": ding, "boom": boom, "type": typ}
     for ts, jenis in _j.load(open(a.sfx)):
         if jenis in SFXF and ts < NB*B: add(SFXF[jenis](), ts, 1.0)
+# ---- voice over + ducking ----
+if a.vo:
+    import subprocess as _sp
+    VO = np.zeros(N)
+    for fn, ts in _j.load(open(a.vo)):
+        raw = _sp.run(["ffmpeg", "-v", "error", "-i", fn, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout
+        v = np.frombuffer(raw, dtype=np.float32).astype(float)
+        i0 = int(ts * SR); j0 = min(N, i0 + len(v)); VO[i0:j0] += v[:j0 - i0]
+    VO = VO / (np.abs(VO).max() + 1e-9) * 0.95
+    env = np.convolve(np.abs(VO), np.ones(4410) / 4410, mode="same"); env = np.clip(env / (env.max() + 1e-9) * 3, 0, 1)
+    duck = 1 - 0.80 * env
+    m = max(np.abs(L).max(), np.abs(R).max(), 1e-9)
+    L = L / m * 0.26 * duck; R = R / m * 0.26 * duck
+    L += VO; R += VO
 mix = np.stack([L, R], 1); mix /= np.abs(mix).max() + 1e-9; mix = np.tanh(mix * 1.6) / np.tanh(1.6)
 n = int(SR * NB * B); mix = mix[:n]; f = int(SR * .8); mix[-f:] *= np.linspace(1, 0, f)[:, None]
 sf.write(a.out, mix * .9, SR); print("ok", a.out, n / SR)

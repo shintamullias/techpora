@@ -29,7 +29,15 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 |---|---|---|---|
 | @sewalaptopbogorr | RENTOP (gelap + oranye) | Bogor | 15:00 |
 | @sewalaptopjakartaa | Techpora (biru + kuning) | Jakarta | 16:00 |
-TikTok = VIDEO motion graphic (bukan foto), dibuat dengan `video.html` + `render_video.js`, musik orisinal 128 BPM dari `musik.py` (bebas hak cipta). Tanpa voice-over.
+TikTok = VIDEO motion graphic (bukan foto), dibuat dengan `video.html` + `render_video.js`, musik orisinal 128 BPM dari `musik.py` (bebas hak cipta).
+
+**VOICE OVER WAJIB (sejak 4 Des 2026)**: setiap adegan diberi `"vo"` (naskah yang diucapkan), dan spec diberi `"suara":"gadis"` (default, ceria) atau `"ardi"` (pria) dengan `"vo_rate":"+4%"`. `render_video.js` otomatis memanggil `tts.py` (suara neural Microsoft id-ID), memanjangkan adegan sesuai narasi, mengecilkan musik saat narasi, dan menampilkan subtitle kata per kata. Contoh lengkap: `contoh/v3_sales_vo.json`. Aturan naskah supaya pelafalan JELAS:
+- Kalimat pendek (5–12 kata per adegan), bahasa lisan santai, satu ide per adegan; adegan pertama = hook pertanyaan (≤ 2 detik pertama sudah bicara).
+- Angka ditulis dengan kata di `vo` ("tujuh puluh sembilan ribu"), lalu `"vo_teks"` versi tulisan untuk subtitle: token `Rp79rb{4}` = menggantikan 4 kata ucapan.
+- JANGAN "H-1/H-3" di narasi (terdengar "hamil satu"): pakai "sehari sebelum", "tiga hari sebelum".
+- Kata asing/merek: `tts.py` punya KAMUS pelafalan (chat→chet, RENTOP→Rentop). Kata baru yang terdengar aneh → tambahkan ke KAMUS.
+- CTA penutup: "Yuk, chat WhatsApp sekarang!" (nomor tampil di layar, tidak dibacakan).
+- WAJIB cek pelafalan: `pip install -q edge-tts faster-whisper`, lalu transkripsi audio video (model Whisper "small", bahasa id; decode audio dulu ke float32 16 kHz dengan ffmpeg, jangan kirim path mp4 langsung). Kalau ada kata yang salah dengar, ubah ejaan/kalimat dan render ulang.
 
 **SENIN = video PRICELIST** di kedua akun TikTok (pilar sales, di luar rotasi), gaya v3: lihat `contoh/v3_price.json`. Hari lain: tiga PILAR, bergiliran per akun (hari ini Bogor & Jakarta harus beda pilar; jangan pilar yang sama 2 hari berturut-turut di satu akun):
 - **seo**: adegan pertama `cari` = animasi mengetik kata kunci di kolom pencarian, lalu jawabannya. Kata kunci yang SAMA dipakai di teks layar, kalimat pertama caption, dan hashtag. Bank kata kunci: sewa laptop <kota> (harian/murah/bulanan/terdekat/tanpa deposit/untuk skripsi/untuk event/untuk kerja), rental laptop <kota>, sewa macbook <kota>, sewa laptop per hari, harga sewa laptop.
@@ -84,7 +92,7 @@ Rotasi: setiap akun jangan memakai layout yang sama dengan 4 postingan autofeed 
 0. **PENINGKATAN HARIAN (WAJIB, baca PERBAIKAN.md):** sebelum membuat konten besok, kerjakan 1 peningkatan VISUAL + 1 peningkatan MATERI di repo clone (`~/techpora-src/social/autofeed/`), uji dengan render contoh, catat di Log PERBAIKAN.md, lalu salin ke `~/autofeed/` dan pakai untuk konten besok. Simpan: `cd ~/techpora-src && git add social/autofeed && git commit -m "Autofeed: <ringkas perbaikan>" && git push origin HEAD:claude/techpora-reels-video-concept-j3m9ht` (hanya folder social/autofeed, jangan ke main). Kalau push gagal, tetap lanjutkan konten dan laporkan.
 1. Siapkan alat (sekali per sesi):
    `mkdir -p ~/autofeed && cd ~/autofeed && curl -sfL <URL_TOOLKIT> | tar -xz`
-   Pastikan `node -e "require('playwright')"` jalan (Chromium sudah terpasang di container). `pip install -q pillow numpy soundfile` (untuk musik video TikTok).
+   Pastikan `node -e "require('playwright')"` jalan (Chromium sudah terpasang di container). `pip install -q pillow numpy soundfile edge-tts faster-whisper` (musik, voice over, dan cek pelafalan video TikTok).
 2. `python3 riwayat.py` → lihat layout terakhir & hari kosong. Target = BESOK (WIB). Akun yang besok sudah terisi: lewati.
 3. Untuk tiap akun yang kosong, tulis `out/<tanggal>/<username>.json` (spec) dan `out/<tanggal>/<username>.txt` (caption).
 4. Render: `node render.js out/<tanggal>/*.json` lalu BUKA setiap PNG (Read) dan cek: teks tidak terpotong/tumpang tindih, logo jelas, harga sesuai daftar, tidak ada typo, kota benar. Perbaiki spec & render ulang bila perlu.

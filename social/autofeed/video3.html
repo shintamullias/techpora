@@ -53,6 +53,9 @@ g,rect,circle,path,ellipse,polygon{transform-box:fill-box}
 @keyframes cloud{from{transform:translateX(0)}to{transform:translateX(80px)}}
 @keyframes press{0%,100%{transform:scale(1)}50%{transform:scale(.94)}}
 .a{animation-fill-mode:both!important}
+.sub{position:absolute;left:60px;right:60px;top:var(--subY,1400px);z-index:95;text-align:center;pointer-events:none}
+.sub span{display:inline-block;background:rgba(15,18,28,.82);color:#fff;font-weight:800;font-size:54px;line-height:1.25;padding:12px 26px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sub i{font-style:normal;transition:none}.sub i.on{color:var(--subHi,#ffd93b)}
 </style></head>
 <body><div id="v"></div>
 <script>
@@ -191,7 +194,13 @@ window.render=function(spec,B){
     html+=`<div class="sc a" data-bs="${b}" data-be="${b+n}" style="z-index:${10+i};${i>0?A('wipe',.5,b,'cubic-bezier(.7,0,.25,1)'):''}"><div style="position:absolute;inset:0;animation:push ${n*Bs}s calc(${b}*var(--B)) linear both">${S[s.tipe]({...s,diam:i===0},b,n,B)}</div></div>`;
     if(i>0) html+=`<div class="a" data-bs="${b}" data-be="${b+1.2}" style="position:absolute;left:0;top:-200px;width:26px;height:2400px;background:#ffd93b;z-index:${40+i};box-shadow:0 0 0 6px rgba(255,255,255,.5);${A('line',.5,b,'cubic-bezier(.7,0,.25,1)')}"></div>`;
     b+=n;});
-  v.innerHTML=html+`<img src="assets/${B.logoDark}" style="position:absolute;right:50px;top:60px;height:${B.wmH||56}px;opacity:.9;z-index:90;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))">`;
+  // subtitle kata per kata (voice over)
+  const W=spec.subtitle||[]; const chunks=[]; let cur=[];
+  W.forEach((w,i)=>{cur.push(i); const end=/[.,!?…]$/.test(w[2]); if(cur.length>=4||end||i===W.length-1){chunks.push(cur);cur=[];}});
+  if(W.length) hooks.push(t=>{const e=document.getElementById('sub'); if(!e) return; let k=-1;
+    for(let c=0;c<chunks.length;c++){const a0=W[chunks[c][0]][0], l=chunks[c][chunks[c].length-1], a1=W[l][0]+W[l][1]+.25; if(t>=a0-.05&&t<=a1){k=c;break;}}
+    if(k<0){e.innerHTML='';return;} e.innerHTML='<span>'+chunks[k].map(i=>`<i class="${t>=W[i][0]-.02&&t<W[i][0]+W[i][1]+.05?'on':''}">${W[i][2]}</i>`).join(' ')+'</span>';});
+  v.innerHTML=html+(W.length?`<div class="sub" id="sub"></div>`:'')+`<img src="assets/${B.logoDark}" style="position:absolute;right:50px;top:60px;height:${B.wmH||56}px;opacity:.9;z-index:90;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))">`;
   window.TOTAL=b*Bs; return document.fonts.ready.then(()=>b*Bs);
 };
 window.seek=function(t){

@@ -11,13 +11,26 @@ const path = require('path'); const fs = require('fs');
   const B = { ...ig, ...a, wa: conf.wa, tema: conf.tema[a.brand], logo: ig.logo, logoDark: ig.logoDark };
   const v3 = (spec.versi || 3) >= 3;
   const base = f.replace(/\.json$/, ''); const wav = base + '_musik.wav'; const sfxf = base + '_sfx.json';
+  // ---- voice over (opsional): adegan dengan "vo" -> TTS neural, durasi adegan menyesuaikan narasi
+  let vo = null; const voPlan = [];
+  if (v3 && spec.scenes.some(x => x.vo)) {
+    const t = spawnSync('python3', [path.join(__dirname, 'tts.py'), f], { stdio: 'inherit' }); if (t.status) process.exit(1);
+    vo = JSON.parse(fs.readFileSync(base + '_vo.json', 'utf8'));
+    const B_ = 0.46875, LEAD = 0.35; let b = 0; const tl = [];
+    spec.scenes.forEach((sc, i) => { const v = vo[i];
+      if (v) { const need = Math.ceil((LEAD + v.dur + 0.55) / B_); sc.beats = Math.max(sc.beats || 8, need);
+        const t0 = b * B_ + LEAD; voPlan.push([v.file, +t0.toFixed(3)]); tl.push(...v.words.map(w => [+(t0 + w[0]).toFixed(3), +w[1].toFixed(3), w[2]])); }
+      b += sc.beats || 8; });
+    spec.subtitle = spec.subtitle === false ? [] : tl;
+  }
   const br = await chromium.launch(); const p = await br.newPage({ viewport: { width: 1080, height: 1920 } });
   await p.goto('file://' + path.join(__dirname, v3 ? 'video3.html' : 'video.html'));
   const dur = await p.evaluate(([s, b]) => window.render(s, b), [spec, B]);
   const beats = Math.round(dur / 0.46875);
   fs.writeFileSync(sfxf, JSON.stringify(await p.evaluate(() => window.SFX || [])));
+  if (voPlan.length) fs.writeFileSync(base + '_voplan.json', JSON.stringify(voPlan));
   const m = spawnSync('python3', [path.join(__dirname, 'musik.py'), '--beats', String(beats), '--drop', String(spec.dropBeat || 4), '--seed', String(spec.seed || 1),
-    '--gaya', spec.musik || (v3 ? 'santai' : 'dj'), '--sfx', sfxf, '--out', wav], { stdio: 'inherit' });
+    '--gaya', spec.musik || (v3 ? 'santai' : 'dj'), '--sfx', sfxf, ...(voPlan.length ? ['--vo', base + '_voplan.json'] : []), '--out', wav], { stdio: 'inherit' });
   if (m.status) process.exit(1);
   const FPS = 30, frames = Math.round(dur * FPS);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', wav,
