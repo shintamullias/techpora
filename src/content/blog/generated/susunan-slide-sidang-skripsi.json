@@ -1,0 +1,63 @@
+{
+  "slug": "susunan-slide-sidang-skripsi",
+  "title": "Menyusun PPT Sidang Skripsi 15 Menit dalam 12 Slide",
+  "description": "Susunan PPT sidang skripsi dalam 12 slide dengan jatah waktu per bagian, cara menyajikan tabel, slide cadangan untuk tanya jawab, dan latihan berwaktu.",
+  "category": "Mahasiswa",
+  "date": "2026-12-04",
+  "readMinutes": 7,
+  "intro": "PPT sidang skripsi yang enak diikuti bukan ringkasan seluruh naskah, melainkan alur jawaban: apa masalahnya, bagaimana kamu menelitinya, apa temuannya, dan apa artinya. Sebagai contoh rancangan, 12 slide utama cukup untuk presentasi 15 menit dengan sisa napas setengah menit. Durasi dan format setiap program studi bisa berbeda, jadi cocokkan dulu dengan panduan kampusmu, lalu sesuaikan jatah waktu di bawah ini.",
+  "sections": [
+    {
+      "h": "Kumpulkan Aturan Main Sebelum Membuka Template",
+      "p": "Sebelum memilih warna atau tema, cari jawaban untuk lima hal. Berapa menit jatah presentasi, dan apakah tanya jawab dihitung terpisah? Apakah program studi punya templat, logo, atau urutan slide wajib? Dalam format apa berkas dikumpulkan, dan kapan batasnya? Perangkat siapa yang dipakai di ruang sidang atau aplikasi apa yang dipakai bila daring? Bagian mana yang biasanya paling ingin didengar dosen penguji? Sumbernya buku pedoman, pengumuman prodi, dosen pembimbing, serta kakak tingkat, dengan pedoman resmi sebagai pegangan bila jawabannya berbeda. Tulis hasilnya di satu catatan. Kalau jatahmu hanya 10 menit, kerangka 12 slide ini perlu dipadatkan, misalnya latar belakang dan rumusan masalah digabung. Kalau jatahnya 20 menit, tambahan waktu sebaiknya diberikan kepada hasil dan pembahasan, bukan kepada daftar teori yang makin panjang. Aturan ini menentukan semua keputusan berikutnya."
+    },
+    {
+      "h": "Peta 12 Slide dan Jatah Waktunya",
+      "p": "Gunakan pembagian berikut sebagai titik awal. Slide 1, judul dan identitas, 30 detik. Slide 2, latar belakang, 90 detik. Slide 3, rumusan masalah dan tujuan, 60 detik. Slide 4, landasan teori atau kerangka pikir, 90 detik. Slide 5, desain penelitian, subjek, dan data, 75 detik. Slide 6, instrumen serta teknik analisis, 75 detik. Slide 7 sampai 9, tiga temuan utama, masing-masing 90 detik. Slide 10, pembahasan, 90 detik. Slide 11, keterbatasan, 30 detik. Slide 12, kesimpulan dan saran, 60 detik. Totalnya 14 menit 30 detik, sehingga tersisa 30 detik untuk jeda atau pergantian layar. Porsi hasil dan pembahasan mencapai 6 menit, bagian terbesar, karena di situlah kontribusimu terlihat. Penelitian kualitatif, perancangan produk, atau studi pustaka boleh mengubah nama slide, misalnya hasil diganti tema temuan atau tahapan pengujian."
+    },
+    {
+      "h": "Judul Slide Berupa Kalimat Temuan",
+      "p": "Judul seperti Hasil Uji atau Pembahasan tidak memberi tahu apa pun. Coba ganti dengan kalimat pendek yang menyatakan isi slide. Contoh rekaan: daripada Hasil Regresi, tulis Frekuensi Latihan Berhubungan Positif dengan Nilai Praktik. Penguji langsung tahu apa yang harus dicari pada tabel atau grafik di bawahnya. Pastikan klaim di judul tidak lebih kuat daripada metode yang dipakai; hubungan korelasional jangan ditulis sebagai sebab akibat. Setelah semua judul jadi, baca berurutan tanpa melihat isi slide. Bila rangkaiannya sudah bercerita dari masalah sampai kesimpulan, alurmu bekerja. Bila ada lompatan, di situlah perlu kalimat penghubung atau urutan yang diubah. Untuk isi, pilih poin singkat sebagai pengingat, bukan paragraf yang disalin dari naskah. Penjelasan lengkapnya kamu sampaikan lisan, sehingga mata penguji tidak berebut perhatian dengan suaramu."
+    },
+    {
+      "h": "Menyajikan Tabel dan Grafik agar Terbaca",
+      "p": "Tangkapan layar keluaran perangkat lunak statistik sering memuat belasan angka berukuran kecil. Untuk slide utama, ketik ulang menjadi tabel ringkas berisi angka yang benar-benar kamu bicarakan, lalu simpan keluaran lengkapnya di slide cadangan. Cocokkan setiap angka dengan naskah, termasuk jumlah desimal dan satuan, karena satu perbedaan bisa memancing pertanyaan panjang. Pilih grafik batang untuk membandingkan kelompok, grafik garis untuk perubahan antarwaktu, dan diagram sebar untuk hubungan dua variabel numerik. Beri label sumbu dan keterangan sumber. Tandai angka penting dengan tebal atau satu warna aksen, jangan hanya mengandalkan warna merah dan hijau yang sulit dibedakan sebagian orang. Gunakan latar polos dengan kontras kuat, serta huruf yang masih terbaca ketika slide ditampilkan kecil di layar. Uji sederhana: mundur dua atau tiga meter dari laptop, lalu lihat apakah angka utamanya masih jelas."
+    },
+    {
+      "h": "Slide Cadangan dan Cara Melompat ke Sana",
+      "p": "Taruh materi pendukung setelah slide penutup: butir instrumen, hasil uji asumsi, tabel lengkap, kutipan wawancara yang sudah dianonimkan, definisi operasional, dan alasan memilih metode. Beri nomor pada setiap slide, lalu buat daftar kecil di kertas, misalnya 15 untuk uji validitas dan 18 untuk profil responden. Di PowerPoint untuk Windows, saat tayangan berjalan kamu bisa mengetik nomor slide lalu menekan Enter untuk langsung berpindah, tanpa keluar dari mode presentasi. Tombol B menggelapkan layar ketika penguji ingin kamu menjelaskan tanpa gangguan visual, dan tombol yang sama mengembalikannya. F5 memulai dari awal, sedangkan Shift+F5 memulai dari slide yang sedang dibuka, berguna untuk kembali setelah demo aplikasi. Latih perpindahan ini beberapa kali. Aplikasi presentasi lain atau Mac bisa memakai pintasan berbeda, jadi coba dulu di perangkat yang akan digunakan."
+    },
+    {
+      "h": "Latihan Berwaktu Tiga Putaran",
+      "p": "Putaran pertama, bicara lengkap tanpa berhenti sambil merekam waktu. PowerPoint desktop menyediakan Rehearse Timings pada tab Slide Show; waktu per slide bisa dilihat kembali lewat tampilan Slide Sorter. Bandingkan dengan peta jatah waktu dan tandai slide yang paling melar. Putaran kedua, pangkas isi pada slide tersebut, bukan mempercepat bicara. Sebelum tampil, buka Set Up Slide Show dan pilih perpindahan manual agar slide tidak berganti sendiri mengikuti rekaman latihan. Putaran ketiga, minta teman menyela dengan pertanyaan dan berperan sebagai penguji. Latih pola jawaban: ulangi inti pertanyaan, jawab langsung, tunjukkan bukti di naskah atau slide cadangan, dan akui batas penelitian bila memang di luar cakupan. Bila memakai Presenter View, Alt+F5 membukanya di Windows, bahkan pada satu layar, sehingga kamu bisa membiasakan diri dengan catatan pembicara."
+    },
+    {
+      "h": "Uji Berkas di Layar Lain",
+      "p": "Slide yang rapi di laptop sendiri bisa bergeser di komputer ruang sidang, terutama karena huruf yang tidak tersedia. PowerPoint menyediakan opsi menyematkan huruf melalui File, Options, lalu Save; tidak semua huruf mengizinkannya, sehingga huruf bawaan sistem tetap pilihan paling aman. Simpan tiga bentuk berkas: PPTX asli, PDF sebagai cadangan tampilan, dan salinan video demo secara terpisah bila ada. Letakkan salinannya di laptop, flashdisk, dan penyimpanan daring. Buka ketiganya di perangkat kedua, putar setiap video, serta periksa apakah suara keluar. PDF tidak membawa animasi, jadi pastikan alurmu tetap bisa dipahami tanpa efek tersebut. Untuk sidang daring, lakukan percobaan berbagi layar dengan teman, lalu tanyakan apa yang ia lihat: slide penuh atau justru catatanmu. Matikan notifikasi pesan sebelum berbagi layar agar percakapan pribadi tidak ikut tampil."
+    },
+    {
+      "h": "Kalau Laptopmu Tidak Bisa Diandalkan",
+      "p": "Periksa laptop beberapa hari sebelum jadwal: apakah sering mati mendadak, baterainya cepat habis, atau port keluaran gambarnya longgar. Pilihannya meminjam dari teman, memakai komputer kampus, memperbaiki, atau menyewa untuk beberapa hari. Bila menyewa di Techpora, tarif harian resmi HP 14s Rp79.000 dan Lenovo ThinkPad Rp100.000. Ambil unit cukup awal untuk membuka berkasmu, mencoba sambungan layar, dan memastikan aplikasi presentasi tersedia dengan lisensi yang sah; jangan berasumsi sudah terpasang. Tanyakan juga port yang ada pada unit agar cocok dengan kabel proyektor ruang sidang. Techpora berbasis di Rawamangun, Jakarta Timur, dan melayani antar ke Jakarta, Bekasi, Depok, serta Tangerang dengan biaya sesuai jarak. Detail syarat dikonfirmasi lewat WhatsApp. Setelah selesai, keluar dari semua akun dan hapus berkas penelitian sebelum unit dikembalikan, sesudah salinannya dipastikan aman."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh Laptop untuk Latihan dan Hari Sidang?",
+    "body": "Kirim tanggal sidang, lama pemakaian, aplikasi yang dibutuhkan, dan jenis kabel di ruangan ke WhatsApp 0821-7798-4041. Ketersediaan unit dan detail syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa laptop untuk sidang skripsi. Tanggal sidang: ... Lama sewa: ... Aplikasi: ... Ambil/antar: ...",
+    "internalPath": "/sewa-laptop-mahasiswa-jakarta",
+    "internalLabel": "Lihat sewa laptop mahasiswa Jakarta"
+  },
+  "related": [
+    "rencana-b-presentasi-8-kegagalan-teknis",
+    "format-skripsi-word-daftar-isi-nomor-halaman",
+    "cara-menyambung-proyektor-ke-laptop"
+  ],
+  "keywords": "ppt sidang skripsi, susunan slide sidang skripsi, presentasi sidang skripsi 15 menit, slide cadangan sidang, latihan presentasi skripsi",
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "sewa laptop harian di Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ]
+}
