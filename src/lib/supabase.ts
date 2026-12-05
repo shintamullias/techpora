@@ -113,6 +113,7 @@ export const totalItem = (item?: ItemPesanan[] | null) =>
 
 export type Pesanan = {
   id: string;
+  no_invoice?: string | null;
   pelanggan_id: string;
   unit_id: string;
   durasi_tipe: "harian" | "mingguan" | "bulanan";
@@ -390,17 +391,31 @@ export const kelompokkanBayar = (pembayaran: { pesanan_id: string; jumlah: numbe
   return m;
 };
 
-/** Kebijakan keterlambatan: per jam yang dimulai 15% harga harian, maksimal 3 jam;
- *  lebih dari 3 jam dihitung 1 hari sewa penuh, kelipatan untuk tiap 24 jam berikutnya. */
-export const KEBIJAKAN_TELAT =
-  "Keterlambatan dikenakan denda 15% dari harga sewa harian untuk setiap jam keterlambatan (dihitung per jam yang dimulai), maksimal 3 jam. Keterlambatan lebih dari 3 jam dihitung sebagai tambahan 1 hari sewa penuh, dan berlaku kelipatan untuk setiap 24 jam keterlambatan berikutnya.";
-export function hitungDendaTelat(menitTelat: number, harian: number) {
+/** Kebijakan keterlambatan (default 15%/jam, maks 3 jam; diatur di Pengaturan → Aturan sewa). */
+export const teksKebijakanTelat = (persen = 15, maksJam = 3) =>
+  `Keterlambatan dikenakan denda ${persen}% dari harga sewa harian untuk setiap jam keterlambatan (dihitung per jam yang dimulai), maksimal ${maksJam} jam. Keterlambatan lebih dari ${maksJam} jam dihitung sebagai tambahan 1 hari sewa penuh, dan berlaku kelipatan untuk setiap 24 jam keterlambatan berikutnya.`;
+export const KEBIJAKAN_TELAT = teksKebijakanTelat();
+export function hitungDendaTelat(menitTelat: number, harian: number, persen = 15, maksJam = 3) {
   if (menitTelat <= 0) return { denda: 0, ket: "" };
   const hari = Math.floor(menitTelat / 1440);
   const sisa = menitTelat - hari * 1440;
   const jam = Math.ceil(sisa / 60);
   if (sisa === 0) return { denda: hari * harian, ket: `${hari} hari` };
-  if (jam <= 3) return { denda: hari * harian + Math.round(harian * 0.15 * jam), ket: `${hari ? `${hari} hari + ` : ""}${jam} jam × 15%` };
-  return { denda: (hari + 1) * harian, ket: `${hari + 1} hari (lewat 3 jam)` };
+  if (jam <= maksJam) return { denda: hari * harian + Math.round((harian * persen * jam) / 100), ket: `${hari ? `${hari} hari + ` : ""}${jam} jam × ${persen}%` };
+  return { denda: (hari + 1) * harian, ket: `${hari + 1} hari (lewat ${maksJam} jam)` };
 }
 
+/** Kompres foto sebelum diunggah (maks 1600px, JPEG ~80%). File non-gambar/HEIC/PDF dikembalikan apa adanya. */
+export async function kompresGambar(file: File, maks = 1600, mutu = 0.8): Promise<File> {
+  if (!/^image\/(jpeg|png|webp)$/.test(file.type) || file.size < 300_000) return file;
+  try {
+    const bmp = await createImageBitmap(file);
+    const s = Math.min(1, maks / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(bmp.width * s); c.height = Math.round(bmp.height * s);
+    c.getContext("2d")!.drawImage(bmp, 0, 0, c.width, c.height);
+    const blob: Blob | null = await new Promise((r) => c.toBlob(r, "image/jpeg", mutu));
+    if (!blob || blob.size >= file.size) return file;
+    return new File([blob], file.name.replace(/\.\w+$/, "") + ".jpg", { type: "image/jpeg" });
+  } catch { return file; }
+}

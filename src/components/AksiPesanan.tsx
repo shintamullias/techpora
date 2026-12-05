@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { supabase, rp, tglIndo, hitungDendaTelat, waktuPesanan, pesanGalat, type Pesanan, type Unit, type Pembayaran, type ItemPesanan } from "@/lib/supabase";
+import { useKonfigurasi } from "@/lib/konfigurasi";
+import { supabase, rp, tglIndo, hitungDendaTelat, waktuPesanan, pesanGalat, type Pesanan, type Unit, type Pembayaran, type ItemPesanan, kompresGambar } from "@/lib/supabase";
 
 const inp = "w-full min-w-0 rounded-lg border border-border bg-white px-3 py-2.5 text-foreground outline-none focus:border-primary";
 const kiniWIB = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 16);
@@ -41,8 +42,9 @@ function FotoKondisi({ p, tahap }: { p: Pesanan; tahap: "serah" | "kembali" }) {
   const unggah = async (files: FileList | null) => {
     if (!files?.length) return;
     setSibuk(true);
-    for (const file of Array.from(files)) {
+    for (let file of Array.from(files)) {
       const path = `kondisi/${p.id}/${tahap}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}.${(file.name.split(".").pop() || "jpg").toLowerCase()}`;
+      file = await kompresGambar(file);
       const { error } = await supabase.storage.from("dokumen").upload(path, file, { contentType: file.type || undefined });
       if (!error) await supabase.from("foto_kondisi").insert({ pesanan_id: p.id, tahap, path });
     }
@@ -95,8 +97,9 @@ export function ModalPengembalian({ p, unit, onTutup, onSelesai, setGalat }: { p
   const u = unit.find((x) => x.id === p.unit_id);
   const kini = kiniWIB();
   const rencana = waktuPesanan(p).sampai;
+  const konfig = useKonfigurasi();
   const telatMenit = Math.max(0, (Date.parse(kini + ":00Z") - Date.parse(rencana + ":00Z")) / 60000);
-  const kebijakan = hitungDendaTelat(telatMenit, u?.harian || 0);
+  const kebijakan = hitungDendaTelat(telatMenit, u?.harian || 0, konfig?.denda_telat_persen ?? 15, konfig?.denda_telat_maks_jam ?? 3);
   const hariTelat = telatMenit > 0 ? 1 : 0; // penanda ada keterlambatan
   const lebihAwal = kini < rencana;
   // Denda TIDAK diisi otomatis (jam kembali sering tidak dicatat persis); admin memilih sendiri.

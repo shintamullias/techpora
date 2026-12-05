@@ -1,8 +1,7 @@
 import { Fragment, useEffect, useMemo, useState } from "react";
 import {
   supabase, tglHariIndo, waLink, gcalLinkTugas, JENIS_TUGAS,
-  type Tugas, type Pic, type Pesanan, type StatusTugas, type JenisTugas,
-} from "@/lib/supabase";
+  type Tugas, type Pic, type Pesanan, type StatusTugas, type JenisTugas, kompresGambar } from "@/lib/supabase";
 
 const inp =
   "w-full min-w-0 rounded-lg border border-border bg-white px-3 py-2.5 text-foreground outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20";
@@ -92,8 +91,9 @@ export default function TabTugas({
     if (!files?.length) return;
     setSibuk(t.id);
     const baru: string[] = [];
-    for (const file of Array.from(files)) {
+    for (let file of Array.from(files)) {
       const path = `tugas/${t.id}/${Date.now()}-${Math.random().toString(36).slice(2, 6)}.${(file.name.split(".").pop() || "jpg").toLowerCase()}`;
+      file = await kompresGambar(file);
       const { error } = await supabase.storage.from("dokumen").upload(path, file, { contentType: file.type || undefined });
       if (error) { setGalat(error.message); break; }
       baru.push(path);

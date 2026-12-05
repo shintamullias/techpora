@@ -4,7 +4,7 @@ import { supabase, rp, tglIndo, waLink, waktuPesanan, pesanGalat, type Pesanan, 
 /* Kalender sewa: satu baris per unit. Tampilan harian (per jam), mingguan, bulanan.
    Blok bisa digeser (drag) untuk memindah jadwal atau unit; database menolak bila bentrok/maintenance. */
 
-export type Maintenance = { id: string; unit_id: string; mulai: string; selesai: string; catatan: string | null };
+export type Maintenance = { id: string; unit_id: string; mulai: string; selesai: string; catatan: string | null; status?: string; judul?: string | null; jenis?: string; interval?: number };
 type Mode = "hari" | "minggu" | "bulan";
 
 const TINGGI_LAJUR = 46;

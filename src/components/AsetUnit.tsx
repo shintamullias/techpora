@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { supabase, rp, tglIndo, type Unit, type Pesanan, type Pembayaran, type Pengeluaran } from "@/lib/supabase";
+import { supabase, rp, tglIndo, type Unit, type Pesanan, type Pembayaran, type Pengeluaran, kompresGambar } from "@/lib/supabase";
 import { hitungPerUnitBulan, jumlahkan, penyusutan } from "@/lib/keuangan";
 
 type Riwayat = { id: string; tanggal: string; jenis: string; judul: string; biaya: number; foto: string[] };
@@ -47,8 +47,9 @@ export default function AsetUnit({ u, pesanan, pembayaran, biaya, onTutup, muat,
   const tambahRiwayat = async () => {
     if (!baru.judul.trim() && !file?.length) return setGalat("Isi keterangan atau pilih foto.");
     const foto: string[] = [];
-    for (const fl of Array.from(file || [])) {
+    for (let fl of Array.from(file || [])) {
       const path = `unit/${u.id}/${Date.now()}-${Math.random().toString(36).slice(2, 6)}.${(fl.name.split(".").pop() || "jpg").toLowerCase()}`;
+      fl = await kompresGambar(fl);
       const { error } = await supabase.storage.from("dokumen").upload(path, fl, { contentType: fl.type || undefined });
       if (error) return setGalat(error.message);
       foto.push(path);

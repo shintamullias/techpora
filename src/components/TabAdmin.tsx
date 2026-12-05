@@ -1,6 +1,12 @@
 import { useEffect, useState } from "react";
 import { supabase, tglIndo } from "@/lib/supabase";
 
+const PERAN: Record<string, string> = {
+  super: "Super Admin — semua akses", operasional: "Operasional — pesanan, pelanggan, kalender, tugas", keuangan: "Keuangan — pembayaran, biaya, laporan",
+  inventaris: "Inventaris — unit & maintenance", pic: "PIC — tugas & kalender sendiri", viewer: "Hanya lihat",
+};
+type Profil = { id: string; peran: string; aktif: boolean; lihat_keuangan: boolean | null };
+type Log = { id: number; waktu: string; tabel: string; aksi: string; oleh_email: string | null; baris_id: string | null };
 type Admin = { id: string; nama: string | null; email: string; terakhir_masuk: string | null; dibuat_pada: string };
 
 const inp =
@@ -29,7 +35,10 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
   const [saya, setSaya] = useState("");
   const [memuat, setMemuat] = useState(true);
   const [buka, setBuka] = useState(false);
-  const [f, setF] = useState({ nama: "", email: "", sandi: buatSandi() });
+  const [f, setF] = useState({ nama: "", email: "", sandi: buatSandi(), peran: "operasional" });
+  const [profil, setProfil] = useState<Record<string, Profil>>({});
+  const [log, setLog] = useState<Log[]>([]);
+  const [fLog, setFLog] = useState("");
   const [menyimpan, setMenyimpan] = useState(false);
   const [info, setInfo] = useState<{ email: string; sandi: string; sudahAda: boolean } | null>(null);
   const [gantiId, setGantiId] = useState("");
@@ -40,6 +49,12 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
     try {
       const r = await panggil<{ saya: string; admin: Admin[] }>({ aksi: "daftar" });
       setSaya(r.saya); setAdmin(r.admin);
+      const [pr, lg] = await Promise.all([
+        supabase.from("profil").select("id, peran, aktif, lihat_keuangan").in("id", r.admin.map((a) => a.id)),
+        supabase.from("audit_log").select("id, waktu, tabel, aksi, oleh_email, baris_id").order("waktu", { ascending: false }).limit(150),
+      ]);
+      setProfil(Object.fromEntries(((pr.data as Profil[]) || []).map((x) => [x.id, x])));
+      setLog((lg.data as Log[]) || []);
     } catch (e) { setGalat((e as Error).message); }
     setMemuat(false);
   };
@@ -49,9 +64,11 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
     if (!f.email.trim()) return setGalat("Email wajib diisi.");
     setGalat(""); setMenyimpan(true);
     try {
-      const r = await panggil<{ sudahAda: boolean }>({ aksi: "tambah", ...f });
+      const r = await panggil<{ sudahAda: boolean; id?: string }>({ aksi: "tambah", nama: f.nama, email: f.email, sandi: f.sandi });
+      const id = r.id || (await panggil<{ admin: Admin[] }>({ aksi: "daftar" })).admin.find((a) => a.email.toLowerCase() === f.email.trim().toLowerCase())?.id;
+      if (id) await supabase.from("profil").update({ peran: f.peran, aktif: true }).eq("id", id);
       setInfo({ email: f.email.trim(), sandi: r.sudahAda ? "" : f.sandi, sudahAda: r.sudahAda });
-      setF({ nama: "", email: "", sandi: buatSandi() }); setBuka(false);
+      setF({ nama: "", email: "", sandi: buatSandi(), peran: "operasional" }); setBuka(false);
       muat();
     } catch (e) { setGalat((e as Error).message); }
     setMenyimpan(false);
@@ -70,6 +87,12 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
   const cabut = async (a: Admin) => {
     if (!confirm(`Cabut akses admin ${a.nama || a.email}? Ia tidak bisa membuka dashboard lagi.`)) return;
     try { await panggil({ aksi: "cabut", id: a.id }); muat(); } catch (e) { setGalat((e as Error).message); }
+  };
+
+  const ubahProfil = async (id: string, isi: Partial<Profil>) => {
+    const { error } = await supabase.from("profil").update(isi).eq("id", id);
+    if (error) return setGalat(error.message);
+    setProfil((p) => ({ ...p, [id]: { ...p[id], ...isi } }));
   };
 
   const pesanWA = info
@@ -126,6 +149,12 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
                 <input type="email" className={inp} value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} placeholder="nama@gmail.com" />
               </label>
               <label className="block sm:col-span-2">
+                <span className="mb-1.5 block text-xs font-medium text-muted-foreground">Peran</span>
+                <select className={inp} value={f.peran} onChange={(e) => setF({ ...f, peran: e.target.value })}>
+                  {Object.entries(PERAN).map(([k, l]) => <option key={k} value={k}>{l}</option>)}
+                </select>
+              </label>
+              <label className="block sm:col-span-2">
                 <span className="mb-1.5 block text-xs font-medium text-muted-foreground">Kata sandi awal</span>
                 <div className="flex gap-2">
                   <input className={inp} value={f.sandi} onChange={(e) => setF({ ...f, sandi: e.target.value })} />
@@ -170,6 +199,24 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
                     )}
                   </div>
                 </div>
+                {profil[a.id] && (
+                  <div className="mt-2 flex flex-wrap items-center gap-2 pl-12">
+                    <select disabled={a.id === saya} className="rounded-lg border border-border bg-white px-2 py-1 text-xs" value={profil[a.id].peran}
+                      onChange={(e) => ubahProfil(a.id, { peran: e.target.value })}>
+                      {Object.entries(PERAN).map(([k, l]) => <option key={k} value={k}>{l.split(" —")[0]}</option>)}
+                    </select>
+                    <label className="flex items-center gap-1 text-xs text-slate-600">
+                      <input type="checkbox" checked={profil[a.id].lihat_keuangan ?? ["super", "keuangan"].includes(profil[a.id].peran)}
+                        onChange={(e) => ubahProfil(a.id, { lihat_keuangan: e.target.checked })} />Lihat data keuangan
+                    </label>
+                    {a.id !== saya && (
+                      <label className="flex items-center gap-1 text-xs text-slate-600">
+                        <input type="checkbox" checked={profil[a.id].aktif} onChange={(e) => ubahProfil(a.id, { aktif: e.target.checked })} />Aktif
+                      </label>
+                    )}
+                    {!profil[a.id].aktif && <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] text-slate-500">dinonaktifkan</span>}
+                  </div>
+                )}
                 {gantiId === a.id && (
                   <div className="mt-2.5 flex gap-2">
                     <input className={inp} value={sandiBaru} onChange={(e) => setSandiBaru(e.target.value)} />
@@ -180,6 +227,24 @@ export default function TabAdmin({ setGalat }: { setGalat: (s: string) => void }
             ))}
           </ul>
         )}
+      </section>
+
+      <section className="overflow-hidden rounded-xl border border-border bg-white shadow-sm">
+        <div className="flex items-center justify-between gap-2 border-b border-border px-5 py-3">
+          <h3 className="text-sm font-semibold text-slate-900">Log aktivitas admin</h3>
+          <select className="rounded-lg border border-border px-2 py-1 text-xs" value={fLog} onChange={(e) => setFLog(e.target.value)}>
+            <option value="">Semua admin</option>{[...new Set(log.map((l) => l.oleh_email).filter(Boolean))].map((e) => <option key={e!} value={e!}>{e}</option>)}
+          </select>
+        </div>
+        <div className="max-h-80 overflow-y-auto">
+          {log.filter((l) => !fLog || l.oleh_email === fLog).map((l) => (
+            <div key={l.id} className="flex justify-between gap-2 border-b border-border px-5 py-1.5 text-xs last:border-0">
+              <span className="truncate"><b className={l.aksi === "DELETE" ? "text-rose-600" : l.aksi === "INSERT" ? "text-emerald-700" : "text-sky-700"}>{({ INSERT: "Tambah", UPDATE: "Ubah", DELETE: "Hapus" } as Record<string, string>)[l.aksi] || l.aksi}</b> {l.tabel}<span className="text-muted-foreground"> · {l.oleh_email || "sistem"}</span></span>
+              <span className="shrink-0 text-muted-foreground">{new Date(l.waktu).toLocaleString("id-ID", { dateStyle: "short", timeStyle: "short" })}</span>
+            </div>
+          ))}
+        </div>
+        <p className="border-t border-border px-5 py-2 text-[11px] text-muted-foreground">150 perubahan terakhir. Pemulihan data ada di Pengaturan → Riwayat & cadangan.</p>
       </section>
     </div>
   );

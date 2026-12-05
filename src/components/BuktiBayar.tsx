@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { supabase, rp, tglIndo, type Pesanan, type Pembayaran } from "@/lib/supabase";
+import { supabase, kompresGambar, rp, tglIndo, type Pesanan, type Pembayaran } from "@/lib/supabase";
 
 const inp = "w-full min-w-0 rounded-lg border border-border bg-white px-3 py-2.5 text-foreground outline-none focus:border-primary";
 
@@ -7,6 +7,7 @@ const inp = "w-full min-w-0 rounded-lg border border-border bg-white px-3 py-2.5
 export async function unggahBukti(pesananId: string, file: File) {
   const ext = (file.name.split(".").pop() || "jpg").toLowerCase();
   const path = `bukti-bayar/${pesananId}/${Date.now()}.${ext}`;
+  file = await kompresGambar(file);
   const { error } = await supabase.storage.from("dokumen").upload(path, file, { contentType: file.type || undefined });
   if (error) throw error;
   return path;

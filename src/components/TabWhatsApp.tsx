@@ -28,7 +28,7 @@ export default function TabWhatsApp({ pesanan }: { pesanan: Pesanan[]; pembayara
     const [a, b, c, u] = await Promise.all([
       supabase.from("pesan_wa").select("*").order("jadwal", { ascending: false }).limit(300),
       supabase.from("wa_template").select("*").order("urutan"),
-      supabase.from("pengaturan").select("wa_provider, wa_token, cron_token").maybeSingle(),
+      supabase.rpc("pengaturan_rahasia"),
       supabase.auth.getUser(),
     ]);
     setPesan((a.data as Pesan[]) || []); setTpl((b.data as Template[]) || []);

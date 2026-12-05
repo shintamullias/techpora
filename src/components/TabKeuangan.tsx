@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { useKonfigurasi } from "@/lib/konfigurasi";
 import {
   supabase, rp, tglIndo, bulanDari, namaBulan, KATEGORI_BIAYA,
   type Unit, type Pesanan, type Pengeluaran, type Pembayaran,
@@ -25,6 +26,7 @@ export default function TabKeuangan({
 }: {
   pesanan: Pesanan[]; pembayaran: Pembayaran[]; unit: Unit[]; biaya: Pengeluaran[]; muat: () => void; setGalat: (s: string) => void;
 }) {
+  const konfig = useKonfigurasi();
   const kini = new Date().toISOString().slice(0, 7);
   const [bulan, setBulan] = useState(kini);
   const [buka, setBuka] = useState(false);
@@ -178,6 +180,7 @@ export default function TabKeuangan({
             <Kol label="Kategori">
               <select value={f.kategori} onChange={(e) => s("kategori", e.target.value)} className={inp}>
                 {KATEGORI_BIAYA.map((k) => <option key={k.key} value={k.key}>{k.label}</option>)}
+                {(konfig?.kategori_biaya || []).filter((x) => !KATEGORI_BIAYA.some((k) => k.key === x)).map((x) => <option key={x} value={x}>{x}</option>)}
               </select>
             </Kol>
             <Kol label="Untuk bisnis">

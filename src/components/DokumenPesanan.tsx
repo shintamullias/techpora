@@ -1,3 +1,4 @@
+import { konfigSekarang, muatUlangKonfigurasi } from "@/lib/konfigurasi";
 import { useEffect, useState } from "react";
 import { supabase, rp, tglIndo, waktuPesanan, type Pesanan, type Unit, type Pembayaran } from "@/lib/supabase";
 
@@ -23,7 +24,7 @@ async function susun(jenis: Jenis, p: Pesanan, u: Unit | undefined, bayar: Pemba
   const w = waktuPesanan(p);
   const milik = bayar.filter((b) => b.pesanan_id === p.id);
   const diterima = milik.reduce((s, b) => s + (b.jenis === "refund" ? -1 : 1) * b.jumlah, 0);
-  const no = `${{ konfirmasi: "BK", invoice: "INV", kwitansi: "KW", perjanjian: "PJ", serah: "BAST", kembali: "BAP", kerusakan: "LK", telat: "LT" }[jenis]}-${p.mulai.replaceAll("-", "").slice(2)}-${p.id.slice(0, 4).toUpperCase()}`;
+  const no = (jenis === "invoice" || jenis === "kwitansi") && p.no_invoice ? (jenis === "kwitansi" ? p.no_invoice.replace(/^INV/, "KW") : p.no_invoice) : `${{ konfirmasi: "BK", invoice: "INV", kwitansi: "KW", perjanjian: "PJ", serah: "BAST", kembali: "BAP", kerusakan: "LK", telat: "LT" }[jenis]}-${p.mulai.replaceAll("-", "").slice(2)}-${p.id.slice(0, 4).toUpperCase()}`;
   const baris = [
     [`Sewa ${u?.nama || p.unit_id} · ${p.durasi_jumlah} ${p.durasi_tipe}`, p.harga_sewa],
     ...(p.diskon ? [[`Voucher ${p.voucher_kode || ""}`, -p.diskon]] : []),
@@ -38,7 +39,7 @@ async function susun(jenis: Jenis, p: Pesanan, u: Unit | undefined, bayar: Pemba
   const CEK = u?.kategori === "sepatu" ? ["Sol & jahitan", "Upper / bahan", "Tali & insole", "Kebersihan", "Dus / tas"] : ["Layar", "Keyboard & touchpad", "Baterai & charger", "Port & engsel", "Body / goresan", "Tas & aksesoris"];
   let isi = "";
   if (jenis === "konfirmasi") isi = tabel(baris) + (p.deposit ? `<p>Deposit: <b>${rp(p.deposit)}</b> (dikembalikan setelah unit kembali)</p>` : "") + `<p class="k">Perjanjian sewa: techpora.id/ttd/${esc(p.token)} · Mohon bawa KTP asli saat pengambilan.</p>`;
-  if (jenis === "invoice") isi = tabel(baris) + `<table><tr><td>Sudah dibayar</td><td>${rp(diterima)}</td></tr><tr class="tot"><td>Sisa tagihan</td><td>${rp(Math.max(0, p.total - diterima))}</td></tr></table><p class="k">Jatuh tempo: ${tglIndo(p.jatuh_tempo_bayar || p.mulai)}</p>`;
+  if (jenis === "invoice") isi = tabel(baris) + `<table><tr><td>Sudah dibayar</td><td>${rp(diterima)}</td></tr><tr class="tot"><td>Sisa tagihan</td><td>${rp(Math.max(0, p.total - diterima))}</td></tr></table><p class="k">Jatuh tempo: ${tglIndo(p.jatuh_tempo_bayar || p.mulai)}</p>` + (konfigSekarang()?.catatan_invoice ? `<p class="k" style="white-space:pre-wrap">${konfigSekarang()!.catatan_invoice!.replace(/</g, "&lt;")}</p>` : "");
   if (jenis === "kwitansi") isi = `<p>Telah diterima dari <b>${esc(p.pelanggan?.nama)}</b> uang sejumlah <b>${rp(diterima)}</b> untuk pembayaran sewa ${esc(u?.nama || p.unit_id)} periode ${tglIndo(p.mulai)} – ${tglIndo(p.selesai)}.</p>
     <table><tr><th>Tanggal</th><th>Metode</th><th>Jumlah</th></tr>${milik.map((b) => `<tr><td>${tglIndo(b.tanggal)}</td><td>${esc(b.jenis === "refund" ? "Refund" : b.metode)}</td><td>${rp((b.jenis === "refund" ? -1 : 1) * b.jumlah)}</td></tr>`).join("")}</table>
     <p>Status: <b>${p.status_bayar === "lunas" ? "LUNAS" : `Sisa ${rp(Math.max(0, p.total - diterima))}`}</b></p>` + ttd("Penerima,", "");
@@ -75,7 +76,7 @@ export default function DokumenPesanan({ p, unit, pembayaran, onTutup }: { p: Pe
     setArsip((a.data as Arsip[]) || []);
     setKtp(((d.data as Record<string, string>[]) || []).map((x) => ({ nama: x.jenis || x.nama_file || "Dokumen", path: x.path })).filter((x) => x.path));
   };
-  useEffect(() => { muat(); }, [p.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { muat(); if (!konfigSekarang()) muatUlangKonfigurasi(); }, [p.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const buka = async (path: string) => {
     const { data } = await supabase.storage.from("dokumen").createSignedUrl(path, 900);

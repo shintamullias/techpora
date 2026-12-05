@@ -5,8 +5,7 @@ import {
   kelompokkanBayar, sisaTagihan, sudahJatuhTempo,
   type Pelanggan, type Unit, type Pesanan, type Pengaturan, type StatusPesanan, type Dokumen, type Pengeluaran,
   type Kategori, type Saring, type ItemPesanan,
-  type Pic, type Tugas, type Voucher, type Pembayaran,
-} from "@/lib/supabase";
+  type Pic, type Tugas, type Voucher, type Pembayaran, kompresGambar } from "@/lib/supabase";
 import TabKeuangan from "@/components/TabKeuangan";
 import TabTugas from "@/components/TabTugas";
 import TabPiutang from "@/components/TabPiutang";
@@ -23,6 +22,10 @@ import TabLaporan from "@/components/TabLaporan";
 import TabWhatsApp from "@/components/TabWhatsApp";
 import TabAdmin from "@/components/TabAdmin";
 import TabPengaturan from "@/components/TabPengaturan";
+import TabMaintenance from "@/components/TabMaintenance";
+import TabAI from "@/components/TabAI";
+import PusatNotifikasi from "@/components/PusatNotifikasi";
+import { MfaTantangan, catatMasuk, pasangPencatatGalat } from "@/components/Keamanan";
 import TabKalender, { type Maintenance } from "@/components/TabKalender";
 
 export const Route = createFileRoute("/admin")({
@@ -32,13 +35,16 @@ export const Route = createFileRoute("/admin")({
   component: Dashboard,
 });
 
-type Tab = "beranda" | "kalender" | "pesanan" | "tugas" | "pelanggan" | "unit" | "keuangan" | "piutang" | "voucher" | "laporan" | "whatsapp" | "admin" | "pengaturan";
+type Tab = "beranda" | "kalender" | "pesanan" | "tugas" | "pelanggan" | "unit" | "keuangan" | "piutang" | "voucher" | "laporan" | "whatsapp" | "admin" | "pengaturan" | "maintenance" | "ai";
 
 function Dashboard() {
   const nav = useNavigate();
   const [siap, setSiap] = useState(false);
   const [boleh, setBoleh] = useState(false);
   const [tab, setTab] = useState<Tab>("beranda");
+  const [peran, setPeran] = useState("super");
+  const [lihatUang, setLihatUang] = useState(true);
+  const [mfaPerlu, setMfaPerlu] = useState(false);
   const [namaku, setNamaku] = useState("");
   const [menuBuka, setMenuBuka] = useState(false);
   // Isian awal formulir pesanan saat sel kalender diketuk.
@@ -61,15 +67,23 @@ function Dashboard() {
   const muat = async () => {
     const { data: sesi } = await supabase.auth.getSession();
     if (!sesi.session) return nav({ to: "/masuk" });
-    const { data: me } = await supabase.from("profil").select("is_admin, nama").eq("id", sesi.session.user.id).maybeSingle();
-    if (!me?.is_admin) { setBoleh(false); setSiap(true); return; }
+    const { data: me } = await supabase.from("profil").select("is_admin, nama, peran, aktif, lihat_keuangan").eq("id", sesi.session.user.id).maybeSingle();
+    if (!me?.is_admin || me.aktif === false) { setBoleh(false); setSiap(true); return; }
+    // 2FA: bila akun punya authenticator, wajib verifikasi kode dulu (aal2) sebelum data dimuat
+    const { data: aal } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
+    if (aal && aal.nextLevel === "aal2" && aal.currentLevel !== "aal2") { setMfaPerlu(true); setSiap(true); return; }
+    setMfaPerlu(false);
+    setPeran(me.peran || "super");
+    setLihatUang(me.lihat_keuangan ?? ["super", "keuangan"].includes(me.peran || "super"));
+    catatMasuk(sesi.session.user.id, sesi.session.user.email || "", aal?.currentLevel || "aal1");
     setNamaku((me.nama || "").split(" ")[0]);
     setBoleh(true);
-    const [p, u, o, s, b, tg, pc, vc, by, mt] = await Promise.all([
+    const [p, u, o, s, rh, b, tg, pc, vc, by, mt] = await Promise.all([
       supabase.from("pelanggan").select("*").order("dibuat_pada", { ascending: false }),
       supabase.from("unit").select("*").order("urutan"),
-      supabase.from("pesanan").select("id, pelanggan_id, unit_id, durasi_tipe, durasi_jumlah, mulai, jam, jam_selesai, voucher_id, voucher_kode, diskon, selesai, total_hari, antar, alamat, jarak_km, harga_sewa, harga_antar, item, total, status, status_bayar, deposit, deposit_status, deposit_potong, kembali_pada, kembali_catatan, jatuh_tempo_bayar, batal_pada, batal_alasan, batal_oleh, catatan, dibuat_pada, token, ttd_nama, ttd_pada, ttd_setuju, pelanggan(nama, wa), unit(nama, kategori)").order("mulai", { ascending: false }),
-      supabase.from("pengaturan").select("ongkir_per_km, ongkir_minimum, ics_token").maybeSingle(),
+      supabase.from("pesanan").select("id, no_invoice, pelanggan_id, unit_id, durasi_tipe, durasi_jumlah, mulai, jam, jam_selesai, voucher_id, voucher_kode, diskon, selesai, total_hari, antar, alamat, jarak_km, harga_sewa, harga_antar, item, total, status, status_bayar, deposit, deposit_status, deposit_potong, kembali_pada, kembali_catatan, jatuh_tempo_bayar, batal_pada, batal_alasan, batal_oleh, catatan, dibuat_pada, token, ttd_nama, ttd_pada, ttd_setuju, pelanggan(nama, wa), unit(nama, kategori)").order("mulai", { ascending: false }),
+      supabase.from("pengaturan").select("ongkir_per_km, ongkir_minimum").maybeSingle(),
+      supabase.rpc("pengaturan_rahasia"),
       supabase.from("pengeluaran").select("*").order("tanggal", { ascending: false }),
       supabase.from("tugas").select("*, pic(nama, email), pelanggan(nama, wa)").order("jatuh_tempo", { ascending: false }),
       supabase.from("pic").select("*").order("nama"),
@@ -77,8 +91,8 @@ function Dashboard() {
       supabase.from("pembayaran").select("*").order("tanggal", { ascending: false }),
       supabase.from("maintenance").select("*").order("mulai"),
     ]);
-    setMaintenance((mt.data as Maintenance[]) || []);
-    setIcsToken((s.data as { ics_token?: string } | null)?.ics_token || "");
+    setMaintenance(((mt.data as Maintenance[]) || []).filter((m) => m.status !== "batal"));
+    setIcsToken((rh.data as { ics_token?: string } | null)?.ics_token || "");
     setTugas((tg.data as unknown as Tugas[]) || []);
     setPic((pc.data as Pic[]) || []);
     setVoucher((vc.data as Voucher[]) || []);
@@ -94,7 +108,7 @@ function Dashboard() {
     setSiap(true);
   };
 
-  useEffect(() => { muat(); }, []);
+  useEffect(() => { muat(); return pasangPencatatGalat(); }, []);
 
   // Auto-refresh saat kembali ke halaman (mis. habis input dari perangkat lain)
   // supaya data keuangan & pesanan selalu sinkron tanpa reload manual.
@@ -151,6 +165,7 @@ function Dashboard() {
   }, [biaya, kat]);
 
   if (!siap) return <Pusat>Memuat…</Pusat>;
+  if (mfaPerlu) return <Pusat><MfaTantangan selesai={() => { setSiap(false); muat(); }} /></Pusat>;
   if (!boleh)
     return (
       <Pusat>
@@ -169,9 +184,27 @@ function Dashboard() {
     return j < 11 ? "Selamat pagi" : j < 15 ? "Selamat siang" : j < 19 ? "Selamat sore" : "Selamat malam";
   })();
 
+  // Hak akses menu per peran (penjagaan tulis juga ditegakkan di database).
+  const AKSES: Record<string, Tab[]> = {
+    operasional: ["beranda", "kalender", "pesanan", "tugas", "pelanggan", "unit", "maintenance", "piutang", "whatsapp", "ai", "pengaturan"],
+    keuangan: ["beranda", "pesanan", "pelanggan", "keuangan", "piutang", "voucher", "laporan", "ai", "pengaturan"],
+    inventaris: ["beranda", "kalender", "unit", "maintenance", "tugas", "pengaturan"],
+    pic: ["kalender", "tugas", "pengaturan"],
+  };
+  const UANG: Tab[] = ["keuangan", "piutang", "voucher", "laporan"];
+  function bolehTab(k: Tab) {
+    if (k === "admin") return peran === "super";
+    if (UANG.includes(k) && !lihatUang) return false;
+    if (peran === "super" || peran === "viewer") return true;
+    return (AKSES[peran] || []).includes(k);
+  }
+  if (!bolehTab(tab)) setTimeout(() => setTab(peran === "pic" ? "tugas" : "beranda"), 0);
+
   // Menu mengikuti susunan aplikasi operasional: dikelompokkan Harian / Data / Uang.
   const IKON: Record<string, string> = {
     beranda: "M3 9.5 10 3l7 6.5M5 8.5V17h10V8.5",
+    maintenance: "M12.5 3.5a3.5 3.5 0 0 0-4.3 4.3L3 13l2 2 5.2-5.2a3.5 3.5 0 0 0 4.3-4.3l-2 2-2-2 2-2Z",
+    ai: "M10 2l1.6 4.4L16 8l-4.4 1.6L10 14l-1.6-4.4L4 8l4.4-1.6L10 2Zm5 10 .8 2.2 2.2.8-2.2.8L15 18l-.8-2.2-2.2-.8 2.2-.8.8-2.2Z",
     kalender: "M3 4h14v13H3V4Zm0 4h14M7 2v4m6-4v4",
     pesanan: "M4 4h10l1 3v9H4V4Zm0 4h11M7 12h5",
     tugas: "M3 3h14v14H3V3Zm3.5 7 2.5 2.5L14 7.5",
@@ -187,17 +220,18 @@ function Dashboard() {
   };
   const NAV_GRUP: [string, [Tab, string][]][] = [
     ["Harian", [["beranda", "Ringkasan"], ["kalender", "Kalender Sewa"], ["pesanan", "Pemesanan"], ["tugas", "Tugas & PIC"]]],
-    ["Data", [["pelanggan", "Pelanggan"], ["unit", "Inventaris"]]],
+    ["Data", [["pelanggan", "Pelanggan"], ["unit", "Inventaris"], ["maintenance", "Maintenance"]]],
     ["Uang", [["keuangan", "Keuangan"], ["piutang", "Piutang"], ["voucher", "Voucher"], ["laporan", "Laporan"]]],
-    ["Lainnya", [["whatsapp", "Pusat WhatsApp"], ["admin", "Manajemen Admin"], ["pengaturan", "Pengaturan"]]],
-  ];
+    ["Lainnya", [["ai", "Asisten AI"], ["whatsapp", "Pusat WhatsApp"], ["admin", "Manajemen Admin"], ["pengaturan", "Pengaturan"]]],
+  ].map(([g, items]) => [g, (items as [Tab, string][]).filter(([k]) => bolehTab(k))] as [string, [Tab, string][]]).filter(([, items]) => items.length > 0);
   const JUDUL_TAB: Record<Tab, string> = {
     beranda: "Ringkasan", kalender: "Kalender Sewa", pesanan: "Pemesanan", tugas: "Tugas & PIC",
     pelanggan: "Pelanggan", unit: "Inventaris", keuangan: "Keuangan", piutang: "Piutang", voucher: "Voucher",
     laporan: "Laporan & Analitik", whatsapp: "Pusat WhatsApp", admin: "Manajemen Admin", pengaturan: "Pengaturan",
+    maintenance: "Maintenance", ai: "Asisten AI",
   };
   const grupUang = tab === "keuangan" || tab === "piutang" || tab === "voucher" || tab === "laporan";
-  const grupData = tab === "pelanggan" || tab === "unit";
+  const grupData = tab === "pelanggan" || tab === "unit" || tab === "maintenance";
   const NAV_HP: [Tab, string, string][] = [
     ["beranda", "Beranda", IKON.beranda],
     ["kalender", "Kalender", IKON.kalender],
@@ -205,7 +239,7 @@ function Dashboard() {
     ["tugas", "Tugas", IKON.tugas],
     ["keuangan", "Uang", IKON.keuangan],
     ["pelanggan", "Data", IKON.pelanggan],
-  ];
+  ].filter(([k]) => bolehTab(k as Tab)) as [Tab, string, string][];
   const navAktif = (k: Tab) => tab === k || (k === "pelanggan" && grupData) || (k === "keuangan" && grupUang);
   const keluar = async () => { await supabase.auth.signOut(); nav({ to: "/masuk" }); };
 
@@ -268,6 +302,7 @@ function Dashboard() {
                 </div>
                 <p className="text-sm font-medium">{namaku || "Admin"}</p>
               </div>
+              <PusatNotifikasi pesanan={pesanan} pembayaran={pembayaran} tugas={tugas} unit={unit} maintenance={maintenance} keTab={(k) => setTab(k as Tab)} lihatUang={lihatUang} />
               <button onClick={keluar}
                 className="rounded-lg border border-border px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50"
               >Keluar</button>
@@ -347,7 +382,9 @@ function Dashboard() {
         {tab === "laporan" && <TabLaporan pesanan={pesananTampil} pembayaran={pembayaran} biaya={biayaTampil} unit={unitTampil} pelanggan={pelanggan} />}
         {tab === "whatsapp" && <TabWhatsApp pesanan={pesananTampil} pembayaran={pembayaran} tugas={tugas} pic={pic} muat={muat} />}
         {tab === "admin" && <TabAdmin setGalat={setGalat} />}
-        {tab === "pengaturan" && <TabPengaturan set={set} muat={muat} setGalat={setGalat} />}
+        {tab === "pengaturan" && <TabPengaturan set={set} muat={muat} setGalat={setGalat} peran={peran} />}
+        {tab === "maintenance" && <TabMaintenance unit={unit} muat={muat} setGalat={setGalat} />}
+        {tab === "ai" && <TabAI pesanan={pesanan} pembayaran={pembayaran} unit={unit} pelanggan={pelanggan} biaya={biaya} maintenance={maintenance} tugas={tugas} lihatUang={lihatUang} />}
         </main>
       </div>
 
@@ -429,6 +466,9 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   pesanan: Pesanan[]; pembayaran: Pembayaran[]; pelanggan: Pelanggan[]; unit: Unit[]; voucher: Voucher[]; set: Pengaturan; muat: () => void; setGalat: (s: string) => void;
   isiBaru?: { unit_id?: string; mulai?: string } | null; habisPakai?: () => void;
 }) {
+  const [cariP, setCariP] = useState("");
+  const [fStat, setFStat] = useState("semua");
+  const [batas, setBatas] = useState(30);
   const [buka, setBuka] = useState(false);
   const [edit, setEdit] = useState<string | null>(null);
   const kosong = { pelanggan_id: "", unit_id: "", durasi_tipe: "harian" as const, durasi_jumlah: 1, mulai: "", jam: "08:00", jam_selesai: "", voucher_id: "", antar: "tidak" as const, alamat: "", jarak: "", catatan: "", item: [] as ItemPesanan[], status_bayar: "belum" as "belum" | "sebagian" | "lunas", dp: "", konfirmasi: true, deposit: "" };
@@ -750,9 +790,25 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
           </div>
         )}
 
-        {pesanan.length === 0 ? <p className="py-6 text-center text-sm text-slate-400">Belum ada pesanan.</p> : (
+        {pesanan.length > 0 && (
+          <div className="mb-3 flex gap-2">
+            <input value={cariP} onChange={(e) => { setCariP(e.target.value); setBatas(30); }} placeholder="Cari nama, unit, no. invoice…" className={inp} />
+            <select value={fStat} onChange={(e) => { setFStat(e.target.value); setBatas(30); }} className={inp + " w-auto"}>
+              <option value="semua">Semua status</option><option value="aktif">Aktif (menunggu/dipesan/berjalan)</option>
+              <option value="menunggu">Menunggu</option><option value="dipesan">Dipesan</option><option value="berjalan">Berjalan</option>
+              <option value="selesai">Selesai</option><option value="batal">Batal</option><option value="belum">Belum lunas</option>
+            </select>
+          </div>
+        )}
+        {(() => {
+          const q = cariP.trim().toLowerCase();
+          const hasil = pesanan.filter((p) =>
+            (fStat === "semua" || (fStat === "aktif" ? ["menunggu", "dipesan", "berjalan"].includes(p.status) : fStat === "belum" ? p.status !== "batal" && p.status_bayar !== "lunas" && p.status_bayar !== "refund" : p.status === fStat)) &&
+            (!q || `${p.pelanggan?.nama || ""} ${p.unit_id} ${p.unit?.nama || ""} ${p.no_invoice || ""} ${p.pelanggan?.wa || ""}`.toLowerCase().includes(q)));
+          return (<>
+        {hasil.length === 0 ? <p className="py-6 text-center text-sm text-slate-400">{pesanan.length ? "Tidak ada pesanan yang cocok dengan pencarian/filter." : "Belum ada pesanan."}</p> : (
           <ul className="space-y-2.5 md:grid md:grid-cols-2 md:gap-3 md:space-y-0">
-            {pesanan.map((p) => (
+            {hasil.slice(0, batas).map((p) => (
               <li key={p.id} className="overflow-hidden rounded-xl border border-border bg-white shadow-sm">
                 <div className="h-1" style={{ background: warnaBar[p.status] }} />
                 <div className="p-3.5">
@@ -832,6 +888,9 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
             ))}
           </ul>
         )}
+        {hasil.length > batas && <button onClick={() => setBatas(batas + 30)} className="mt-3 w-full rounded-lg border border-border bg-white py-2.5 text-sm font-semibold text-slate-600">Tampilkan lebih banyak ({hasil.length - batas} lagi)</button>}
+          </>);
+        })()}
       </Kartu>
     </>
   );
@@ -959,6 +1018,7 @@ function KartuPelanggan({ p, jml, riwayat, muat, hapus, setGalat, bukaEdit, seda
     try {
       const ext = file.name.split(".").pop() || "jpg";
       const path = `${p.id}/${jenis}-${Date.now()}.${ext}`;
+      file = await kompresGambar(file);
       const { error: e1 } = await supabase.storage.from("dokumen").upload(path, file);
       if (e1) throw e1;
       const { error: e2 } = await supabase.from("dokumen").insert({ pelanggan_id: p.id, jenis, path, nama_file: file.name });
