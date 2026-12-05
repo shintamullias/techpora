@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /masuk
+Disallow: /ttd/
+Disallow: /api/
 
 Sitemap: https://techpora.id/sitemap.xml

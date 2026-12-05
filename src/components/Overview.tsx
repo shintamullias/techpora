@@ -74,6 +74,9 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
     const kembali = hidup.filter((p) => p.status === "berjalan" && p.selesai >= hariIni && p.selesai <= sampai7)
       .sort((a, b) => waktuPesanan(a).sampai.localeCompare(waktuPesanan(b).sampai));
     const telat = hidup.filter((p) => p.status === "berjalan" && waktuPesanan(p).sampai < kini);
+    // status tertinggal: masih "dipesan/menunggu" padahal jam mulai sudah lewat (belum diserahterimakan / lupa update)
+    const basi = hidup.filter((p) => (p.status === "dipesan" || p.status === "menunggu") && waktuPesanan(p).dari < kini)
+      .sort((a, b) => a.mulai.localeCompare(b.mulai));
 
     // utilisasi bulan ini: hari-unit tersewa / (unit aktif × hari berjalan)
     const hariBln = Number(hariIni.slice(8, 10));
@@ -114,7 +117,7 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
       total: aktif.length, tersedia: tersedia.length, disewa: disewa.size, akan: akan.size, maint, rusak,
       bookingHari: pesanan.filter((p) => (p.dibuat_pada || "").slice(0, 10) === hariIni || p.mulai === hariIni).filter((p) => p.status !== "batal").length,
       bookingBln: hidup.filter((p) => p.mulai.startsWith(bulanIni)).length,
-      masukBln, keluarBln, outstanding, utang, pickup, kembali, telat, utilisasi, grafik,
+      masukBln, keluarBln, outstanding, utang, pickup, kembali, telat, basi, utilisasi, grafik,
       kategori: Object.entries(kat).sort((a, b) => b[1] - a[1]),
       tugasHari: tugas.filter((t) => t.jatuh_tempo === hariIni && t.status !== "selesai" && t.status !== "batal").length,
     };
@@ -148,6 +151,16 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
             {d.telat.map((p) => <li key={p.id}>{p.unit_id} · {p.pelanggan?.nama} — harusnya kembali {tglIndo(p.selesai)} {waktuPesanan(p).sampai.slice(11)}</li>)}
           </ul>
         </div>
+      )}
+
+      {d.basi.length > 0 && (
+        <button onClick={() => keTab("pesanan")} className="block w-full rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-left">
+          <p className="text-sm font-semibold text-amber-800">⚠ {d.basi.length} pesanan belum diperbarui statusnya (jadwal mulai sudah lewat, masih "dipesan")</p>
+          <ul className="mt-1.5 space-y-0.5 text-xs text-amber-700">
+            {d.basi.slice(0, 8).map((p) => <li key={p.id}>{p.unit_id} · {p.pelanggan?.nama} — {tglIndo(p.mulai)} s/d {tglIndo(p.selesai)}</li>)}
+          </ul>
+          <p className="mt-1 text-[11px] text-amber-700">Buka Pesanan → Serah terima / Pengembalian / Batal sesuai kenyataan.</p>
+        </button>
       )}
 
       {/* Unit */}
