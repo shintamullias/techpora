@@ -3,11 +3,13 @@ import { useEffect, useState } from "react";
 import { supabase, rp, KATEGORI_BIAYA, teksKebijakanTelat, hitungDendaTelat, type Pengaturan } from "@/lib/supabase";
 import { KOLOM_KONFIG, muatUlangKonfigurasi, type Konfigurasi } from "@/lib/konfigurasi";
 import { PanelKeamanan } from "./Keamanan";
+import TtdPemilik from "./TtdPemilik";
 
 const inp = "w-full rounded-lg border border-border bg-white px-3 py-2.5 text-sm text-foreground outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20";
 
 const BAGIAN = [
   { key: "bisnis", label: "Profil bisnis" },
+  { key: "ttd", label: "Tanda tangan" },
   { key: "sewa", label: "Aturan sewa & harga" },
   { key: "denda", label: "Denda & pembatalan" },
   { key: "keuangan", label: "Keuangan & invoice" },
@@ -110,7 +112,7 @@ export default function TabPengaturan({ muat, setGalat, peran = "super" }: { set
       </div>
 
       <div className="space-y-4">
-        {!superAdmin && aktif !== "keamanan" && <p className="rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800">Hanya Super Admin yang bisa mengubah pengaturan bisnis. Kamu tetap bisa melihatnya.</p>}
+        {!superAdmin && aktif !== "keamanan" && aktif !== "ttd" && <p className="rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800">Hanya Super Admin yang bisa mengubah pengaturan bisnis. Kamu tetap bisa melihatnya.</p>}
 
         {aktif === "bisnis" && (
           <Kartu judul="Profil & kontak bisnis" ket="Dipakai di dokumen (invoice, kwitansi, perjanjian) dan pesan WhatsApp" simpan={() => simpan(["nama_bisnis", "alamat_bisnis", "wa_bisnis", "email_bisnis", "mata_uang"])} tersimpan={tersimpan}>
@@ -222,6 +224,7 @@ export default function TabPengaturan({ muat, setGalat, peran = "super" }: { set
           </Kartu>
         )}
 
+        {aktif === "ttd" && <TtdPemilik setGalat={setGalat} superAdmin={superAdmin} />}
         {aktif === "keamanan" && <PanelKeamanan setGalat={setGalat} superAdmin={superAdmin} />}
 
         {aktif === "sistem" && (

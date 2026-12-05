@@ -191,6 +191,23 @@ function Ttd() {
           </ol>
         </div>
 
+        <div className="grid grid-cols-2 gap-4 rounded-2xl border border-border bg-background p-5 text-center text-sm">
+          <div>
+            <p className="text-xs text-muted-foreground">Pihak Pertama</p>
+            <p className="font-semibold text-foreground">{data.pemilik_bisnis || "Techpora.id"}</p>
+            <div className="flex h-20 items-center justify-center">{data.pemilik_ttd && <img src={data.pemilik_ttd} alt="Tanda tangan pemilik" className="max-h-20 max-w-full" />}</div>
+            <p className="inline-block min-w-[9rem] border-t border-foreground pt-1 font-semibold text-foreground">{data.pemilik_nama}</p>
+            <p className="text-xs text-muted-foreground">{data.pemilik_jabatan}</p>
+          </div>
+          <div>
+            <p className="text-xs text-muted-foreground">Pihak Kedua</p>
+            <p className="font-semibold text-foreground">Penyewa</p>
+            <div className="flex h-20 items-center justify-center">{data.ttd_gambar && <img src={data.ttd_gambar} alt="Tanda tangan penyewa" className="max-h-20 max-w-full" />}</div>
+            <p className="inline-block min-w-[9rem] border-t border-foreground pt-1 font-semibold text-foreground">{data.ttd_nama || data.nama}</p>
+            <p className="text-xs text-muted-foreground">{data.ttd_pada ? new Date(data.ttd_pada).toLocaleDateString("id-ID", { dateStyle: "long" }) : "Belum ditandatangani"}</p>
+          </div>
+        </div>
+
         {!data.ttd_setuju ? (
           <div className="rounded-2xl border border-border bg-background p-5">
             <h2 className="font-serif text-lg text-foreground">Tanda tangan</h2>
