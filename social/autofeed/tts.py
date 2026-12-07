@@ -33,6 +33,15 @@ async def satu(text, voice, rate, out):
 
 # ---- ElevenLabs (utama bila tersedia): kunci disuntik otomatis oleh proxy environment untuk api.elevenlabs.io
 EL_SUARA = {"jessica": "cgSgspJ2msm6clMCkdW9", "sarah": "EXAVITQu4vr4xnSDxMaL", "liam": "TX3LPaxmHKxFdv7VOQHJ"}
+EL_MODEL = "eleven_flash_v2_5"  # setengah kredit multilingual_v2, pelafalan Indonesia lolos Whisper (7 Des 2026)
+HEMAT = {"batas_harian": 1200, "maks_per_video": 380}  # karakter; lewat batas -> otomatis suara Microsoft (gratis)
+CACHE = Path(__file__).resolve().parent / "vo_cache"
+import hashlib, datetime
+def _kredit(n=0):
+    """Catat karakter ElevenLabs yang terpakai hari ini (vo_cache/kredit.json). n>0 = tambah. Kembalikan total hari ini."""
+    CACHE.mkdir(exist_ok=True); f = CACHE / "kredit.json"; hari = datetime.date.today().isoformat()
+    d = json.loads(f.read_text()) if f.exists() else {}
+    d[hari] = d.get(hari, 0) + n; f.write_text(json.dumps(d)); return d[hari]
 EL_SET = {"stability": 0.62, "similarity_boost": 0.75, "style": 0.12, "use_speaker_boost": True, "speed": 0.98}
 ANGKA = ["nol", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan"]
 def lafal_el(tok):  # ejaan khusus ElevenLabs (dicek Whisper): "M1" terdengar "MCU" -> "M satu"
@@ -42,10 +51,19 @@ def eleven(text, voice, out):
     # ucapkan versi lafal, lalu gabungkan kembali kata ucapan -> token asli supaya subtitle tetap "M1"
     asli = text.split(); ucap = [lafal_el(t) for t in asli]; text = " ".join(ucap)
     import urllib.request, base64
-    body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": EL_SET}).encode()
-    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
-                                 data=body, headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy"), "Content-Type": "application/json"})
-    d = json.loads(urllib.request.urlopen(req, timeout=180).read())
+    # CACHE: teks + suara + model sama -> pakai file lama, 0 kredit (render ulang tidak bayar lagi)
+    kunci = hashlib.sha1(json.dumps([text, voice, EL_MODEL, EL_SET]).encode()).hexdigest()[:16]
+    cf = CACHE / f"{kunci}.json"
+    if cf.exists():
+        d = json.loads(cf.read_text())
+    else:
+        if _kredit() + len(text) > HEMAT["batas_harian"]:
+            raise RuntimeError(f"batas hemat harian {HEMAT['batas_harian']} karakter tercapai")
+        body = json.dumps({"text": text, "model_id": EL_MODEL, "language_code": "id", "voice_settings": EL_SET}).encode()
+        req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
+                                     data=body, headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy"), "Content-Type": "application/json"})
+        d = json.loads(urllib.request.urlopen(req, timeout=180).read())
+        _kredit(len(text)); CACHE.mkdir(exist_ok=True); cf.write_text(json.dumps(d))
     Path(out).write_bytes(base64.b64decode(d["audio_base64"]))
     al = d["alignment"]; ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
     words, cur = [], None
@@ -66,7 +84,11 @@ def eleven(text, voice, out):
 
 async def main(path):
     spec = json.loads(Path(path).read_text()); base = path[:-5]
-    mesin = spec.get("mesin", "elevenlabs")  # "elevenlabs" (utama) | "edge" (Microsoft, cadangan gratis)
+    mesin = spec.get("mesin", "elevenlabs")
+    if os.environ.get("VO_DRAF"): mesin = "edge"  # draf: suara Microsoft gratis selama naskah/visual masih diubah
+    total = sum(len(s.get("vo", "")) for s in spec["scenes"])
+    if mesin == "elevenlabs" and total > HEMAT["maks_per_video"]:
+        sys.exit(f"Naskah VO {total} karakter > {HEMAT['maks_per_video']} (hemat kredit ElevenLabs). Ringkas naskahnya.")  # "elevenlabs" (utama) | "edge" (Microsoft, cadangan gratis)
     el_voice = EL_SUARA.get(spec.get("suara_el", "jessica"), spec.get("suara_el"))
     voice = SUARA.get(spec.get("suara", "gadis"), spec.get("suara")); rate = spec.get("vo_rate", "+6%")
     hasil = []
@@ -79,7 +101,8 @@ async def main(path):
                 try:
                     words = eleven(s["vo"], el_voice, out); break
                 except Exception as e:
-                    print(f"  ! ElevenLabs gagal ({e}); " + ("coba lagi" if coba == 0 else "pakai suara Microsoft"), file=sys.stderr)
+                    print(f"  ! ElevenLabs gagal ({e}); " + ("coba lagi" if coba == 0 and "batas hemat" not in str(e) else "pakai suara Microsoft"), file=sys.stderr)
+                    if "batas hemat" in str(e): break
             if words is None: mesin = "edge"
         if words is None:
             for coba in range(3):
@@ -104,6 +127,6 @@ async def main(path):
             print(f"  ! adegan {i}: jumlah kata subtitle ({sum(n for _, n in toks)}) != ucapan ({len(words)}), pakai teks ucapan", file=sys.stderr)
         hasil.append({"file": out, "dur": dur, "words": words})
     Path(base + "_vo.json").write_text(json.dumps(hasil, ensure_ascii=False))
-    print("VO ok:", mesin, [round(h["dur"], 2) if h else None for h in hasil])
+    print("VO ok:", mesin, f"| kredit ElevenLabs hari ini: {_kredit()} karakter", [round(h["dur"], 2) if h else None for h in hasil])
 
 asyncio.run(main(sys.argv[1]))

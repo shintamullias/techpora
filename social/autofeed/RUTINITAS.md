@@ -34,7 +34,14 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 | @sewalaptopjakartaa | Techpora (biru + kuning) | Jakarta | 16:00 |
 TikTok = VIDEO motion graphic (bukan foto), dibuat dengan `video.html` + `render_video.js`, musik orisinal 128 BPM dari `musik.py` (bebas hak cipta).
 
-**VOICE OVER WAJIB (sejak 4 Des 2026)**: setiap adegan diberi `"vo"` (naskah yang diucapkan), dan spec diberi `"suara":"gadis"` + `"vo_rate":"+4%"` (dipakai bila ElevenLabs gagal). `render_video.js` otomatis memanggil `tts.py` (mesin utama ElevenLabs suara "jessica", sejak 7 Des 2026; cadangan otomatis Microsoft id-ID), memanjangkan adegan sesuai narasi, mengecilkan musik saat narasi, dan menampilkan subtitle kata per kata. Contoh lengkap: `contoh/v3_sales_vo.json`. Aturan naskah supaya pelafalan JELAS:
+**VOICE OVER WAJIB (sejak 4 Des 2026)**: setiap adegan diberi `"vo"` (naskah yang diucapkan), dan spec diberi `"suara":"gadis"` + `"vo_rate":"+4%"` (dipakai bila ElevenLabs gagal). `render_video.js` otomatis memanggil `tts.py` (mesin utama ElevenLabs suara "jessica", sejak 7 Des 2026; cadangan otomatis Microsoft id-ID), memanjangkan adegan sesuai narasi, mengecilkan musik saat narasi, dan menampilkan subtitle kata per kata. Contoh lengkap: `contoh/v3_sales_vo.json`. **HEMAT KREDIT ELEVENLABS (WAJIB, permintaan pemilik 7 Des 2026: "super irit kredit"):**
+- Model `eleven_flash_v2_5` (setengah kredit). Naskah VO maks 380 karakter per video (tts.py menolak bila lebih). Batas harian 1.200 karakter; lewat batas, otomatis memakai suara Microsoft gratis.
+- Selama naskah/visual masih diubah, render DRAF gratis: `VO_DRAF=1 node render_video.js <spec>` (suara Microsoft). Kunci naskah dulu (cek frame + baca ulang naskah), baru render FINAL sekali tanpa `VO_DRAF`.
+- Render ulang dengan teks yang sama = 0 kredit (cache `vo_cache/`). Kalau Whisper menemukan kata salah, ubah HANYA kalimat adegan itu; adegan lain tetap dari cache.
+- Dilarang: tes suara/eksperimen dengan ElevenLabs, generate ulang tanpa perubahan teks, atau naskah panjang bertele-tele.
+- Laporkan total "kredit ElevenLabs hari ini" (dicetak tts.py) di laporan harian.
+
+Aturan naskah supaya pelafalan JELAS:
 - Kalimat pendek (5–12 kata per adegan), bahasa lisan santai, satu ide per adegan; adegan pertama = hook pertanyaan (≤ 2 detik pertama sudah bicara).
 - Angka ditulis dengan kata di `vo` ("tujuh puluh sembilan ribu"), lalu `"vo_teks"` versi tulisan untuk subtitle: token `Rp79rb{4}` = menggantikan 4 kata ucapan.
 - JANGAN "H-1/H-3" di narasi (terdengar "hamil satu"): pakai "sehari sebelum", "tiga hari sebelum".

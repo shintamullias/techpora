@@ -72,7 +72,7 @@ Video editor/konten kreator · desainer grafis · developer/coding · mahasiswa 
 - Reels: `video3.html` v3 (`"versi":3`), 25–40 detik, akun `techpora.macbook` (brands.json > reels; kartu CTA otomatis "Sewa MacBook Jakarta Rp250rb"). Info harga dan kartu chip harus sesuai tabel.
 
 ## Suara (Reels)
-- Mesin utama ElevenLabs, suara "jessica" (default `tts.py`, kunci disuntik environment). Cadangan otomatis: Microsoft (`"suara":"gadis"`).
+- Mesin utama ElevenLabs flash v2.5, suara "jessica" (default `tts.py`, kunci disuntik environment), dengan aturan HEMAT KREDIT di RUTINITAS.md (draf `VO_DRAF=1`, maks 380 karakter, cache). Cadangan otomatis: Microsoft (`"suara":"gadis"`).
 - Nama chip ditulis biasa ("M1", "M5"). tts.py mengejanya "M satu" agar jelas, dan subtitle tetap "M1".
 - Penutup: "Langsung hubungi WhatsApp kami sekarang!" Hindari "di feed" dan "chat" di akhir kalimat (sering salah dengar).
 - Wajib cek Whisper (lihat RUTINITAS.md). Abaikan "Terima kasih telah menonton" di bagian akhir yang isinya musik (halusinasi Whisper).

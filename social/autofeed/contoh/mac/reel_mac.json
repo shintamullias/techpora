@@ -65,7 +65,7 @@
     "Antar Jakarta, Bekasi, Depok, Tangerang"
    ],
    "pilTop": 300,
-   "vo": "Unitnya dicek dan dibersihkan dulu, lalu diantar ke Jakarta, Bekasi, Depok, atau Tangerang."
+   "vo": "Unit dicek dan dibersihkan, lalu diantar ke Jakarta, Bekasi, Depok, atau Tangerang."
   },
   {
    "tipe": "kantor",
@@ -110,8 +110,8 @@
    "tipe": "cta",
    "beats": 8,
    "pelanggan": "pekerja",
-   "vo": "Harga lengkap M1 sampai M5 ada di profil. Langsung hubungi WhatsApp kami sekarang!",
-   "vo_teks": "Harga lengkap M1–M5{3} ada di profil. Langsung hubungi WhatsApp kami sekarang!"
+   "vo": "Harga lengkap M1 sampai M5 di profil. Hubungi WhatsApp kami sekarang!",
+   "vo_teks": "Harga lengkap M1–M5{3} di profil. Hubungi WhatsApp kami sekarang!"
   }
  ]
 }
