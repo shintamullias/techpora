@@ -141,6 +141,53 @@
     "ink": "#111111",
     "logoPillH": "78px"
    }
+  },
+  "mac": {
+   "hl": false,
+   "vars": {
+    "ink": "#111318",
+    "acc": "#2f7bff",
+    "accOn": "#ffffff",
+    "accTxt": "#2f7bff",
+    "accDark": "#8fb8ff",
+    "sky1": "#dfe3ea",
+    "sky2": "#f3f4f7",
+    "floor1": "#ffffff",
+    "floor2": "#e6e8ee",
+    "line": "#d5d9e2",
+    "icBg": "linear-gradient(160deg,#2b2f38,#111318)",
+    "icFg": "#ffffff",
+    "icShadow": "rgba(17,19,24,.35)",
+    "ctaBg": "linear-gradient(90deg,#111318,#2b2f38)",
+    "ctaFg": "#ffffff",
+    "priceC": "#2f7bff",
+    "scriptC": "#111318",
+    "panel": "linear-gradient(180deg,#1b1e25,#0b0c10)",
+    "panelFg": "#ffffff",
+    "rowAlt": "#f5f6f9",
+    "darkGrad": "radial-gradient(circle at 50% 30%,#3a3f4b 0%,#1b1e25 45%,#0b0c10 100%)",
+    "dark": "#0b0c10",
+    "logoH": "96px"
+   },
+   "sky1": "#dfe3ea",
+   "sky2": "#f3f4f7",
+   "bFar": "#d9dde5",
+   "bMid1": "#c9ced8",
+   "bMid2": "#b7bdc9",
+   "bNear1": "#c3c8d2",
+   "bNear2": "#e4e7ed",
+   "lm": "#aab1be",
+   "vid": {
+    "bgA": "#eef0f4",
+    "bgB": "#fafbfc",
+    "blob1": "#bcd3ff",
+    "blob2": "#e3e6ec",
+    "mark": "#ffd84a",
+    "pop": "#2f7bff",
+    "popOn": "#ffffff",
+    "ink": "#111318",
+    "logoPillH": "58px"
+   }
   }
  },
  "akun": [
@@ -289,6 +336,29 @@
    "hashtag": [
     "#Techpora",
     "#SewaLaptopJakarta"
+   ]
+  },
+  {
+   "username": "techpora.macbook",
+   "accountId": "6b16d517bef40366752721a9",
+   "brand": "mac",
+   "kota": "Jakarta",
+   "landmark": "monas",
+   "landmarkX": 300,
+   "jam": "18:00",
+   "logo": "techpora.png",
+   "logoDark": "techpora-white.png",
+   "topText": [
+    "SEWA",
+    "MACBOOK",
+    "JAKARTA"
+   ],
+   "web": "techpora.id",
+   "harga": "harga_mac",
+   "hashtag": [
+    "#SewaMacbook",
+    "#SewaMacbookJakarta",
+    "#RentalMacbook"
    ]
   }
  ],
@@ -464,6 +534,94 @@
    "200.000",
    "1.200.000",
    "3.500.000"
+  ]
+ },
+ "reels": [
+  {
+   "username": "techpora.macbook",
+   "accountId": "6b16d517bef40366752721a9",
+   "brand": "mac",
+   "kota": "Jakarta",
+   "jam": "20:00",
+   "sumberIG": "techpora.macbook",
+   "brandNama": "Techpora",
+   "wmH": 54,
+   "platform": "instagram",
+   "ctaAtas": "Sewa MacBook Jakarta",
+   "ctaHarga": "Rp250rb",
+   "ctaBawah": "Tanpa deposit · Air & Pro M1–M5"
+  }
+ ],
+ "harga_mac": {
+  "MacBook Air M1": [
+   "macbook.png",
+   "Chip M1 · Ringan · tanpa kipas",
+   "250.000",
+   "1.500.000",
+   "4.500.000"
+  ],
+  "MacBook Air M2": [
+   "macbook.png",
+   "Chip M2 · Ringan · tanpa kipas",
+   "300.000",
+   "1.800.000",
+   "5.400.000"
+  ],
+  "MacBook Air M3": [
+   "macbook.png",
+   "Chip M3 · Ringan · tanpa kipas",
+   "350.000",
+   "2.100.000",
+   "6.300.000"
+  ],
+  "MacBook Air M4": [
+   "macbook.png",
+   "Chip M4 · Ringan · tanpa kipas",
+   "400.000",
+   "2.400.000",
+   "7.200.000"
+  ],
+  "MacBook Air M5": [
+   "macbook.png",
+   "Chip M5 · Ringan · tanpa kipas",
+   "450.000",
+   "2.700.000",
+   "8.100.000"
+  ],
+  "MacBook Pro M1": [
+   "macbook-pro-m1.png",
+   "Chip M1 · Kencang · untuk editing",
+   "250.000",
+   "1.500.000",
+   "4.500.000"
+  ],
+  "MacBook Pro M2": [
+   "macbook-pro-m1.png",
+   "Chip M2 · Kencang · untuk editing",
+   "325.000",
+   "1.950.000",
+   "5.850.000"
+  ],
+  "MacBook Pro M3": [
+   "macbook-pro-m1.png",
+   "Chip M3 · Kencang · untuk editing",
+   "400.000",
+   "2.400.000",
+   "7.200.000"
+  ],
+  "MacBook Pro M4": [
+   "macbook-pro-m1.png",
+   "Chip M4 · Kencang · untuk editing",
+   "475.000",
+   "2.850.000",
+   "8.550.000"
+  ],
+  "MacBook Pro M5": [
+   "macbook-pro-m1.png",
+   "Chip M5 · Kencang · untuk editing",
+   "550.000",
+   "3.300.000",
+   "9.900.000"
   ]
  }
 }

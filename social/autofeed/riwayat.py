@@ -6,10 +6,12 @@ import datetime, json
 from jadwal import semua_jadwal, WIB, ROOT
 conf = json.loads((ROOT / "brands.json").read_text())
 S = semua_jadwal(); now = datetime.datetime.now(WIB)
-for platform, daftar in (("INSTAGRAM", conf["akun"]), ("TIKTOK", conf.get("tiktok", [])), ("THREADS", conf.get("threads", []))):
+for platform, daftar in (("INSTAGRAM", conf["akun"]), ("TIKTOK", conf.get("tiktok", [])), ("REELS", conf.get("reels", [])), ("THREADS", conf.get("threads", []))):
     print(f"===== {platform}")
     for a in daftar:
         mine = sorted([s for s in S if s.get("accountId") == a["accountId"]], key=lambda s: s["scheduleAt"])
+        if a.get("platform") == "instagram" or platform == "INSTAGRAM":  # akun IG yang juga punya reels: pisahkan feed vs video
+            mine = [s for s in mine if (s.get("type") == "video") == (platform == "REELS")]
         hari = {datetime.datetime.fromisoformat(s["scheduleAt"].replace("Z", "+00:00")).astimezone(WIB).date() for s in mine if s.get("status") not in ("failed", "error")}
         kosong = [(now.date() + datetime.timedelta(days=i)).isoformat() for i in range(1, 8) if now.date() + datetime.timedelta(days=i) not in hari]
         print(f"@{a['username']} ({a['brand']}, {a['kota']}, jam {a['jam']}) | kosong: {kosong}")

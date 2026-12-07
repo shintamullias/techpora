@@ -1,4 +1,4 @@
-# Autofeed harian: 7 Instagram + 2 video TikTok + 5 Threads sewa laptop
+# Autofeed harian: 8 Instagram (+1 Reels MacBook) + 2 video TikTok + 5 Threads sewa laptop
 
 Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profesional dengan kiblat feeds **@transgo.id**: produk besar di tengah, judul tebal miring dua warna, logo kiri atas, baris 4 ikon keunggulan, tombol WhatsApp di bawah. Satu sesi menyiapkan feeds untuk **BESOK** (6 akun).
 
@@ -12,6 +12,9 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 | @sewalaptopbandungg | RENTOP | Bandung | 12:00 |
 | @sewalaptopjakarta.co | Techpora (biru-navy) | Jakarta | 17:00 |
 | @techpora.id | Techpora (biru-navy) — akun brand utama | Jakarta | 19:00 |
+| @techpora.macbook | MAC (graphite-silver + biru Techpora) — khusus MacBook | Jakarta | feed 18:00 + REELS 20:00 |
+
+**@techpora.macbook (ditambahkan 7 Des 2026): WAJIB baca `MACBOOK.md`.** Setiap hari 1 feed (18:00) + 1 Reels (20:00), semua tentang MacBook M1–M5, fokus sales. Harga dari `brands.json > harga_mac`. Senin: carousel pricelist (`contoh/mac/mac_1..3.json`, jadwal dengan `--png` 3 file) + reels pricelist. Reels dirender dengan `render_video.js` (akun ada di brands.json > reels) dan dijadwalkan dengan `tiktok.py --akun techpora.macbook ...` (otomatis jadi Reels IG). Contoh: `contoh/mac/`.
 
 **@techpora.id (ditambahkan 30 Nov 2026):** akun brand utama Techpora. Setiap hari layout, unit, dan topiknya WAJIB beda dari @sewalaptopjakarta.co. 1–2 kali per minggu boleh menampilkan printer/proyektor (harga di brands.json > harga_lain; foto ada untuk Epson L3210 & Epson EB-E600). Senin tetap pricelist laptop.
 
@@ -31,7 +34,7 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 | @sewalaptopjakartaa | Techpora (biru + kuning) | Jakarta | 16:00 |
 TikTok = VIDEO motion graphic (bukan foto), dibuat dengan `video.html` + `render_video.js`, musik orisinal 128 BPM dari `musik.py` (bebas hak cipta).
 
-**VOICE OVER WAJIB (sejak 4 Des 2026)**: setiap adegan diberi `"vo"` (naskah yang diucapkan), dan spec diberi `"suara":"gadis"` (default, ceria) atau `"ardi"` (pria) dengan `"vo_rate":"+4%"`. `render_video.js` otomatis memanggil `tts.py` (suara neural Microsoft id-ID), memanjangkan adegan sesuai narasi, mengecilkan musik saat narasi, dan menampilkan subtitle kata per kata. Contoh lengkap: `contoh/v3_sales_vo.json`. Aturan naskah supaya pelafalan JELAS:
+**VOICE OVER WAJIB (sejak 4 Des 2026)**: setiap adegan diberi `"vo"` (naskah yang diucapkan), dan spec diberi `"suara":"gadis"` + `"vo_rate":"+4%"` (dipakai bila ElevenLabs gagal). `render_video.js` otomatis memanggil `tts.py` (mesin utama ElevenLabs suara "jessica", sejak 7 Des 2026; cadangan otomatis Microsoft id-ID), memanjangkan adegan sesuai narasi, mengecilkan musik saat narasi, dan menampilkan subtitle kata per kata. Contoh lengkap: `contoh/v3_sales_vo.json`. Aturan naskah supaya pelafalan JELAS:
 - Kalimat pendek (5–12 kata per adegan), bahasa lisan santai, satu ide per adegan; adegan pertama = hook pertanyaan (≤ 2 detik pertama sudah bicara).
 - Angka ditulis dengan kata di `vo` ("tujuh puluh sembilan ribu"), lalu `"vo_teks"` versi tulisan untuk subtitle: token `Rp79rb{4}` = menggantikan 4 kata ucapan.
 - JANGAN "H-1/H-3" di narasi (terdengar "hamil satu"): pakai "sehari sebelum", "tiga hari sebelum".

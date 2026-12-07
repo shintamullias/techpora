@@ -41,11 +41,13 @@ def semua_jadwal():
         page += 1
 
 
-def cek_slot(account_id, t, paksa=False):
-    """Keluar bila akun sudah punya jadwal (selain failed/error) di tanggal WIB yang sama."""
+def cek_slot(account_id, t, paksa=False, jenis=None):
+    """Keluar bila akun sudah punya jadwal (selain failed/error) di tanggal WIB yang sama.
+    jenis="feed"/"video": hanya bentrok dengan jadwal sejenis (akun MacBook = 1 feed + 1 reels per hari)."""
     if t <= datetime.datetime.now(WIB) + datetime.timedelta(minutes=10): sys.exit(f"Waktu {t} sudah lewat / terlalu dekat")
     for s in semua_jadwal():
         if s.get("accountId") != account_id: continue
+        if jenis and ((s.get("type") == "video") != (jenis == "video")): continue
         st = datetime.datetime.fromisoformat(s["scheduleAt"].replace("Z", "+00:00")).astimezone(WIB)
         if st.date() == t.date() and s.get("status") not in ("failed", "error") and not paksa:
             sys.exit(f"Dilewati: akun {account_id} sudah punya jadwal {st:%Y-%m-%d %H:%M} WIB ({s.get('status')})")
@@ -69,7 +71,7 @@ def upload(path: Path, mime: str = "image/jpeg") -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--akun", required=True); ap.add_argument("--png", required=True); ap.add_argument("--caption", required=True)
+    ap.add_argument("--akun", required=True); ap.add_argument("--png", required=True, nargs="+", help="1 PNG = feed; 2-10 PNG = carousel (album)"); ap.add_argument("--caption", required=True)
     ap.add_argument("--tanggal", required=True); ap.add_argument("--jam"); ap.add_argument("--tag", default="")
     ap.add_argument("--go", action="store_true"); ap.add_argument("--paksa", action="store_true")
     a = ap.parse_args()
@@ -80,14 +82,15 @@ def main():
     if conf["wa"] not in cap: sys.exit(f"Caption wajib memuat WA {conf['wa']}")
     if len(cap) > 2200: sys.exit("Caption > 2200 karakter (batas Instagram)")
     t = waktu(a.tanggal, a.jam or akun["jam"])
-    cek_slot(akun["accountId"], t, a.paksa)
-    jpg = Path(a.png).with_suffix(".jpg")
-    Image.open(a.png).convert("RGB").save(jpg, quality=92, optimize=True)
-    print(f"Rencana: @{a.akun} {t:%Y-%m-%d %H:%M} WIB | {jpg.name} {jpg.stat().st_size//1024}KB | tag={a.tag}")
+    cek_slot(akun["accountId"], t, a.paksa, jenis="feed")
+    jpgs = []
+    for p in a.png:
+        jpg = Path(p).with_suffix(".jpg"); Image.open(p).convert("RGB").save(jpg, quality=92, optimize=True); jpgs.append(jpg)
+    print(f"Rencana: @{a.akun} {t:%Y-%m-%d %H:%M} WIB | {', '.join(j.name for j in jpgs)} | tag={a.tag}")
     if not a.go:
         print("(simulasi, tambahkan --go untuk menjadwalkan)"); return
-    url = upload(jpg)
-    body = {"title": f"autofeed:{a.tag}"[:100], "description": cap, "type": "image", "medias": [{"type": "image", "url": url}],
+    medias = [{"type": "image", "url": upload(j)} for j in jpgs]
+    body = {"title": f"autofeed:{a.tag}"[:100], "description": cap, "type": "album" if len(medias) > 1 else "image", "medias": medias,
             "additionalInfo": {"isDraft": False, "isAiGenerated": False},
             "accountId": akun["accountId"], "scheduleAt": utc(t)}
     r = call("POST", "/public/schedule", body)

@@ -6,7 +6,7 @@ const path = require('path'); const fs = require('fs');
 (async () => {
   const f = process.argv[2]; const spec = JSON.parse(fs.readFileSync(f, 'utf8'));
   const conf = JSON.parse(fs.readFileSync(path.join(__dirname, 'brands.json'), 'utf8'));
-  const a = conf.tiktok.find(x => x.username === spec.akun); if (!a) { console.error('akun TikTok tidak dikenal'); process.exit(1); }
+  const a = [...conf.tiktok, ...(conf.reels || [])].find(x => x.username === spec.akun); if (!a) { console.error('akun TikTok/Reels tidak dikenal'); process.exit(1); }
   const ig = conf.akun.find(x => x.username === a.sumberIG) || {};
   const B = { ...ig, ...a, wa: conf.wa, tema: conf.tema[a.brand], logo: ig.logo, logoDark: ig.logoDark };
   const v3 = (spec.versi || 3) >= 3;

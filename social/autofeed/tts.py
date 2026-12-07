@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Voice over neural (Microsoft Edge TTS, suara id-ID) per adegan + timing tiap kata untuk subtitle.
+"""Voice over: ElevenLabs (utama, suara "jessica", model multilingual v2) atau Microsoft Edge TTS id-ID (cadangan otomatis) per adegan + timing tiap kata untuk subtitle.
 
   python3 tts.py <spec.json>   -> <spec>_vo<i>.mp3 + <spec>_vo.json
 spec.suara: "gadis" (perempuan) | "ardi" (laki-laki); spec.vo_rate: mis. "+6%".
@@ -31,19 +31,63 @@ async def satu(text, voice, rate, out):
                 words.append([ch["offset"] / 1e7, ch["duration"] / 1e7, ch["text"]])
     return words
 
+# ---- ElevenLabs (utama bila tersedia): kunci disuntik otomatis oleh proxy environment untuk api.elevenlabs.io
+EL_SUARA = {"jessica": "cgSgspJ2msm6clMCkdW9", "sarah": "EXAVITQu4vr4xnSDxMaL", "liam": "TX3LPaxmHKxFdv7VOQHJ"}
+EL_SET = {"stability": 0.62, "similarity_boost": 0.75, "style": 0.12, "use_speaker_boost": True, "speed": 0.98}
+ANGKA = ["nol", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan"]
+def lafal_el(tok):  # ejaan khusus ElevenLabs (dicek Whisper): "M1" terdengar "MCU" -> "M satu"
+    return re.sub(r"\bM([0-9])\b", lambda m: "M " + ANGKA[int(m.group(1))], tok)
+
+def eleven(text, voice, out):
+    # ucapkan versi lafal, lalu gabungkan kembali kata ucapan -> token asli supaya subtitle tetap "M1"
+    asli = text.split(); ucap = [lafal_el(t) for t in asli]; text = " ".join(ucap)
+    import urllib.request, base64
+    body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": EL_SET}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
+                                 data=body, headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy"), "Content-Type": "application/json"})
+    d = json.loads(urllib.request.urlopen(req, timeout=180).read())
+    Path(out).write_bytes(base64.b64decode(d["audio_base64"]))
+    al = d["alignment"]; ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    words, cur = [], None
+    for c, a0, a1 in zip(ch, st, en):
+        if c.isspace():
+            if cur: words.append(cur); cur = None
+            continue
+        if cur is None: cur = [a0, a1 - a0, c]
+        else: cur[1] = a1 - cur[0]; cur[2] += c
+    if cur: words.append(cur)
+    n = [len(u.split()) for u in ucap]
+    if sum(n) == len(words):
+        g, k = [], 0
+        for t, c in zip(asli, n):
+            ws = words[k:k + c]; k += c; g.append([ws[0][0], ws[-1][0] + ws[-1][1] - ws[0][0], t])
+        words = g
+    return [[w[0], w[1], w[2].strip(".,!?…;:\"'")] for w in words]
+
 async def main(path):
     spec = json.loads(Path(path).read_text()); base = path[:-5]
+    mesin = spec.get("mesin", "elevenlabs")  # "elevenlabs" (utama) | "edge" (Microsoft, cadangan gratis)
+    el_voice = EL_SUARA.get(spec.get("suara_el", "jessica"), spec.get("suara_el"))
     voice = SUARA.get(spec.get("suara", "gadis"), spec.get("suara")); rate = spec.get("vo_rate", "+6%")
     hasil = []
     for i, s in enumerate(spec["scenes"]):
         if not s.get("vo"): hasil.append(None); continue
         out = f"{base}_vo{i}.mp3"
-        for coba in range(3):
-            try:
-                words = await satu(lafal(s["vo"]), voice, rate, out); break
-            except Exception as e:
-                if coba == 2: raise
-                await asyncio.sleep(2)
+        words = None
+        if mesin == "elevenlabs":
+            for coba in range(2):
+                try:
+                    words = eleven(s["vo"], el_voice, out); break
+                except Exception as e:
+                    print(f"  ! ElevenLabs gagal ({e}); " + ("coba lagi" if coba == 0 else "pakai suara Microsoft"), file=sys.stderr)
+            if words is None: mesin = "edge"
+        if words is None:
+            for coba in range(3):
+                try:
+                    words = await satu(lafal(s["vo"]), voice, rate, out); break
+                except Exception as e:
+                    if coba == 2: raise
+                    await asyncio.sleep(2)
         import subprocess
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout)
         # subtitle: ganti kata ucapan dengan versi tulisan bila jumlah kata sama
@@ -60,6 +104,6 @@ async def main(path):
             print(f"  ! adegan {i}: jumlah kata subtitle ({sum(n for _, n in toks)}) != ucapan ({len(words)}), pakai teks ucapan", file=sys.stderr)
         hasil.append({"file": out, "dur": dur, "words": words})
     Path(base + "_vo.json").write_text(json.dumps(hasil, ensure_ascii=False))
-    print("VO ok:", [round(h["dur"], 2) if h else None for h in hasil])
+    print("VO ok:", mesin, [round(h["dur"], 2) if h else None for h in hasil])
 
 asyncio.run(main(sys.argv[1]))

@@ -1,0 +1,117 @@
+{
+ "akun": "techpora.macbook",
+ "versi": 3,
+ "pilar": "sales",
+ "seed": 21,
+ "suara": "gadis",
+ "vo_rate": "+4%",
+ "scenes": [
+  {
+   "tipe": "kantor",
+   "beats": 8,
+   "judul": {
+    "label": "JUJUR AJA",
+    "teks": "Sewa MacBook, deposit jutaan?"
+   },
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "ekspresi": "kaget"
+    }
+   ],
+   "stiker": {
+    "teks": "HAH?!",
+    "x": 660,
+    "y": 820,
+    "b": 3
+   },
+   "vo": "Mau sewa MacBook, tapi disuruh deposit jutaan?"
+  },
+  {
+   "tipe": "hp",
+   "beats": 10,
+   "layar": "chat",
+   "chat": [
+    [
+     "kamu",
+     "Kak, sewa MacBook Pro 3 hari buat edit video, pakai deposit?"
+    ],
+    [
+     "admin",
+     "Tanpa deposit kak 🙌 Unit dicek & dibersihkan dulu, siap pakai"
+    ],
+    [
+     "kamu",
+     "Antar ke Jakarta Selatan bisa?"
+    ],
+    [
+     "admin",
+     "Bisa kak, kami antar 🚚"
+    ]
+   ],
+   "judul": {
+    "label": "DI TECHPORA",
+    "teks": ""
+   },
+   "vo": "Di Techpora, sewa MacBook tanpa deposit. Tinggal chat, pilih unitnya."
+  },
+  {
+   "tipe": "jalan",
+   "beats": 8,
+   "kurir": true,
+   "pil": [
+    "Tanpa deposit",
+    "Unit dicek & dibersihkan",
+    "Antar Jakarta, Bekasi, Depok, Tangerang"
+   ],
+   "pilTop": 300,
+   "vo": "Unitnya dicek dan dibersihkan dulu, lalu diantar ke Jakarta, Bekasi, Depok, atau Tangerang."
+  },
+  {
+   "tipe": "kantor",
+   "beats": 8,
+   "judul": {
+    "label": "HASILNYA",
+    "teks": "Editing lancar, dompet aman!"
+   },
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "ekspresi": "senang",
+     "pose": "hore"
+    }
+   ],
+   "stiker": {
+    "teks": "AMAN!",
+    "x": 680,
+    "y": 760,
+    "b": 2
+   },
+   "vo": "Kerjaan editing lancar, uang tetap aman."
+  },
+  {
+   "tipe": "info",
+   "beats": 8,
+   "header": "Sewa MacBook Jakarta",
+   "nilai2": "250000",
+   "sub": "Air & Pro M1–M5 · Mingguan Rp1,5jt",
+   "produk": "macbook-pro-m1.png",
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "pose": "hore",
+     "ekspresi": "senang"
+    }
+   ],
+   "vo": "Sewa MacBook mulai dua ratus lima puluh ribu per hari.",
+   "vo_teks": "Sewa MacBook mulai Rp250rb{5} per hari."
+  },
+  {
+   "tipe": "cta",
+   "beats": 8,
+   "pelanggan": "pekerja",
+   "vo": "Harga lengkap M1 sampai M5 ada di profil. Langsung hubungi WhatsApp kami sekarang!",
+   "vo_teks": "Harga lengkap M1–M5{3} ada di profil. Langsung hubungi WhatsApp kami sekarang!"
+  }
+ ]
+}

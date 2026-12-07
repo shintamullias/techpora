@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Jadwalkan postingan TikTok. Utama: VIDEO animasi (--video out/<tgl>/vid_<akun>.mp4, dari render_video.js).
+"""Jadwalkan postingan TikTok, atau REELS Instagram untuk akun di brands.json > reels (mis. techpora.macbook). Utama: VIDEO animasi (--video out/<tgl>/vid_<akun>.mp4, dari render_video.js).
 Cadangan: FOTO (JPG 1080x1920) dari desain feed IG hari itu (--png).
 
   python3 tiktok.py --akun sewalaptopbogorr --video out/<tgl>/vid_sewalaptopbogorr.mp4 --caption out/<tgl>/tt_sewalaptopbogorr.txt \
@@ -45,19 +45,19 @@ def main():
     ap.add_argument("--go", action="store_true"); ap.add_argument("--paksa", action="store_true")
     a = ap.parse_args()
     conf = json.loads((ROOT / "brands.json").read_text())
-    akun = next((x for x in conf["tiktok"] if x["username"] == a.akun), None)
-    if not akun: sys.exit(f"Akun TikTok {a.akun} tidak ada di brands.json > tiktok")
+    akun = next((x for x in conf["tiktok"] + conf.get("reels", []) if x["username"] == a.akun), None)
+    if not akun: sys.exit(f"Akun {a.akun} tidak ada di brands.json > tiktok / reels")
     cap = Path(a.caption).read_text().strip()
     if conf["wa"] not in cap: sys.exit(f"Caption wajib memuat WA {conf['wa']}")
-    if len(cap) > 2000: sys.exit("Caption TikTok terlalu panjang (maks 2000)")
-    t = waktu(a.tanggal, a.jam or akun["jam"]); cek_slot(akun["accountId"], t, a.paksa)
+    if len(cap) > 2000: sys.exit("Caption terlalu panjang (maks 2000)")
+    t = waktu(a.tanggal, a.jam or akun["jam"]); cek_slot(akun["accountId"], t, a.paksa, jenis="video")
     if a.video:
         f = Path(a.video); jenis, mime = "video", "video/mp4"
     elif a.png:
         f = ke_916(Path(a.png)); jenis, mime = "image", "image/jpeg"
     else:
         sys.exit("Isi --video (utama) atau --png (cadangan)")
-    print(f"Rencana TikTok ({jenis}): @{a.akun} {t:%Y-%m-%d %H:%M} WIB | {f.name} {f.stat().st_size//1024}KB")
+    print(f"Rencana video ({jenis}): @{a.akun} {t:%Y-%m-%d %H:%M} WIB | {f.name} {f.stat().st_size//1024}KB")
     if not a.go: print("(simulasi, tambahkan --go)"); return
     url = upload(f, mime)
     media = {"type": jenis, "url": url}
@@ -73,7 +73,7 @@ def main():
         print("⚠️  cover ditolak, dijadwalkan tanpa cover:", e)
         media.pop("thumbnail", None); media.pop("customThumbnail", None)
         r = call("POST", "/public/schedule", body)
-    print("✅ TikTok dijadwalkan:", a.akun, t.isoformat(), r.get("_id") or r, "| cover:", "ya" if "thumbnail" in media else "tidak")
+    print("✅ Video dijadwalkan:", a.akun, t.isoformat(), r.get("_id") or r, "| cover:", "ya" if "thumbnail" in media else "tidak")
 
 
 if __name__ == "__main__":

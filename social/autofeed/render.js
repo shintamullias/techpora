@@ -9,10 +9,13 @@ const { chromium } = require('playwright'); const path = require('path'); const 
     const S = JSON.parse(fs.readFileSync(f, 'utf8'));
     const a = conf.akun.find(x => x.username === S.akun); if (!a) { console.error('akun tidak dikenal:', S.akun); process.exitCode = 1; continue; }
     const B = { ...a, wa: conf.wa, tema: conf.tema[a.brand], fitur: conf.fitur_default };
-    if (S.layout === 'pricelist' && !S.tabel) S.tabel = Object.entries(conf.harga).map(([n, v]) => [v[0], n, v[1].split(' · ').slice(0, 2).join(' · '), v[2], v[3], v[4]]);
+    if (S.layout === 'pricelist' && !S.tabel) S.tabel = Object.entries(conf[a.harga || 'harga']).filter(([n]) => !S.saring || n.includes(S.saring)).map(([n, v]) => [v[0], n, v[1].split(' · ').slice(0, 2).join(' · '), v[2], v[3], v[4]]);
     S.seed = S.seed || [...(S.akun + S.layout + (S.judul || []).join(''))].reduce((s, c) => s + c.charCodeAt(0), 0);
     await p.evaluate(([S, B]) => window.render(S, B), [S, B]);
-    await p.waitForTimeout(150);
+    // tunggu semua gambar & font benar-benar termuat (tanpa ini, logo/foto unit kadang kosong)
+    await p.evaluate(async () => { await document.fonts.ready;
+      await Promise.all([...document.images].map(im => im.complete && im.naturalWidth ? 0 : new Promise(r => { im.onload = im.onerror = r; setTimeout(r, 5000); }))); });
+    await p.waitForTimeout(100);
     const out = f.replace(/\.json$/, '.png');
     await (await p.$('#post')).screenshot({ path: out });
     console.log('OK', out);
