@@ -39,6 +39,14 @@ export const Route = createFileRoute("/sewa-laptop-bogor")({
           },
           url: `${SITE_URL}/${SLUG}`,
           description: area.metaDescription,
+          offers: {
+            "@type": "AggregateOffer",
+            priceCurrency: "IDR",
+            lowPrice: Math.min(...area.units.map((u) => Number(u.daily.replace(/\D/g, "")))),
+            highPrice: Math.max(...area.units.map((u) => Number(u.daily.replace(/\D/g, "")))),
+            offerCount: area.units.length,
+            unitText: "per hari",
+          },
         }),
       },
       {

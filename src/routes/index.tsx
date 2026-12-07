@@ -122,6 +122,9 @@ const areaLayanan = [
   { area: "Sewa Bulanan", slug: "sewa-laptop-jakarta-bulanan", desc: "Paket paling hemat — mulai Rp1,4jt/bulan, setengah harga tarif harian. Favorit untuk skripsi, WFH, dan staff kontrak." },
   { area: "Untuk Pribadi", slug: "sewa-laptop-jakarta-pribadi", desc: "Sewa atas nama perorangan, satu unit pun dilayani — tanpa surat kantor, tanpa deposit, proses via WA." },
   { area: "Untuk Mahasiswa", slug: "sewa-laptop-mahasiswa-jakarta", desc: "Skripsi, sidang, ujian online — tanpa deposit, harian mulai Rp79rb, ada opsi bulanan hemat." },
+  { area: "Skripsi & Sidang", slug: "sewa-laptop-skripsi", desc: "Laptop rusak jelang deadline? Sewa harian untuk sidang atau bulanan selama pengerjaan, plus proyektor untuk seminar." },
+  { area: "Ujian & Psikotes Online", slug: "sewa-laptop-ujian-online", desc: "Webcam & mic sudah dicek — untuk psikotes rekrutmen, ujian kampus daring, dan tes sertifikasi dari rumah." },
+  { area: "Kantor & Perusahaan", slug: "sewa-laptop-kantor", desc: "Karyawan baru, tim proyek, training, atau pengganti unit diservis — invoice & kwitansi resmi." },
 ];
 
 
@@ -203,7 +206,6 @@ export const Route = createFileRoute("/")({
             closes: "21:00",
           }],
           priceRange: "Rp79.000 - Rp4.500.000",
-          aggregateRating: { "@type": "AggregateRating", ratingValue: "5.0", reviewCount: "47" },
           sameAs: ["https://www.instagram.com/sewalaptopjakarta.co"],
           hasMap: MAPS_URL,
         }),

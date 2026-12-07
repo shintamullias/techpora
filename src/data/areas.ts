@@ -46,7 +46,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-jakarta-selatan",
     area: "Jakarta Selatan",
     areaShort: "Jaksel",
-    title: "Sewa Laptop Jakarta Selatan — MacBook & i5 Ready | Techpora",
+    title: "Sewa Laptop Jakarta Selatan Mulai Rp79rb, MacBook Ready",
     metaDescription:
       "Sewa laptop Jakarta Selatan harian, mingguan, bulanan. MacBook, ThinkPad, VivoBook siap kirim ke Kemang, Senayan, Pondok Indah, TB Simatupang. Fast response WA.",
     keywords: "sewa laptop jakarta selatan, rental laptop jaksel, sewa macbook jakarta selatan, sewa laptop kemang, sewa laptop senayan, sewa laptop pondok indah",
@@ -72,7 +72,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-jakarta-timur",
     area: "Jakarta Timur",
     areaShort: "Jaktim",
-    title: "Sewa Laptop Jakarta Timur Harian — Murah, Cepat | Techpora",
+    title: "Sewa Laptop Jakarta Timur Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Solusi rental laptop murah dan cepat di Jakarta Timur. Basis di Rawamangun, ambil langsung tanpa ongkir atau kirim <1 jam. Mulai Rp79rb, tanpa deposit.",
     keywords: "sewa laptop jakarta timur, rental laptop jakarta timur, solusi rental laptop murah dan cepat, sewa laptop rawamangun, rental laptop jaktim, sewa laptop cakung, sewa laptop pulogadung, sewa laptop duren sawit",
@@ -98,7 +98,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-jakarta-barat",
     area: "Jakarta Barat",
     areaShort: "Jakbar",
-    title: "Sewa Laptop Jakarta Barat — Grogol & Puri | Techpora",
+    title: "Sewa Laptop Jakarta Barat Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Sewa laptop Jakarta Barat harian & bulanan. Kirim ke Grogol, Kebon Jeruk, Puri Indah, Kalideres, Taman Anggrek. Cocok untuk mahasiswa Untar, Binus, Trisakti.",
     keywords: "sewa laptop jakarta barat, rental laptop jakbar, sewa laptop grogol, sewa laptop puri indah, sewa laptop binus, sewa laptop untar",
@@ -124,7 +124,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-jakarta-utara",
     area: "Jakarta Utara",
     areaShort: "Jakut",
-    title: "Sewa Laptop Jakarta Utara — PIK & Kelapa Gading | Techpora",
+    title: "Sewa Laptop Jakarta Utara Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Sewa laptop Jakarta Utara untuk event MICE, pameran, dan kantor. Kirim ke PIK, Kelapa Gading, Sunter, Ancol, Pluit. Paket bulk untuk event tersedia.",
     keywords: "sewa laptop jakarta utara, rental laptop jakut, sewa laptop kelapa gading, sewa laptop pik, sewa laptop pluit, sewa laptop event ancol",
@@ -152,7 +152,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-jakarta-pusat",
     area: "Jakarta Pusat",
     areaShort: "Jakpus",
-    title: "Sewa Laptop Jakarta Pusat — Sudirman & Thamrin | Techpora",
+    title: "Sewa Laptop Jakarta Pusat Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Sewa laptop Jakarta Pusat untuk kantor Sudirman-Thamrin, hotel Menteng, dan venue seminar Kemayoran. Fast response, unit siap pakai, invoice tersedia.",
     keywords: "sewa laptop jakarta pusat, rental laptop jakpus, sewa laptop sudirman, sewa laptop thamrin, sewa laptop menteng, sewa laptop kemayoran",
@@ -178,7 +178,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-tangerang",
     area: "Tangerang",
     areaShort: "Tangerang",
-    title: "Sewa Laptop Tangerang — BSD & Alam Sutera | Techpora",
+    title: "Sewa Laptop Tangerang & BSD Mulai Rp79rb/Hari",
     metaDescription:
       "Sewa laptop Tangerang harian & bulanan. Kirim ke BSD, Alam Sutera, Karawaci, Gading Serpong, Bintaro. Cocok untuk mahasiswa Prasmul, UMN, SGU.",
     keywords: "sewa laptop tangerang, rental laptop bsd, sewa laptop alam sutera, sewa laptop karawaci, sewa laptop umn, sewa laptop prasmul",
@@ -204,7 +204,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-bekasi",
     area: "Bekasi",
     areaShort: "Bekasi",
-    title: "Sewa Laptop Bekasi — Summarecon, Harapan Indah | Techpora",
+    title: "Sewa Laptop Bekasi Mulai Rp79rb/Hari, Bisa Diantar",
     metaDescription:
       "Sewa laptop Bekasi untuk training kantor & kebutuhan bulanan. Kirim ke Bekasi Kota, Summarecon, Harapan Indah, Grand Galaxy. Fast response WhatsApp.",
     keywords: "sewa laptop bekasi, rental laptop bekasi, sewa laptop summarecon bekasi, sewa laptop harapan indah, sewa laptop training bekasi",
@@ -230,7 +230,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-depok",
     area: "Depok",
     areaShort: "Depok",
-    title: "Sewa Laptop Depok — Margonda, UI, Cinere | Techpora",
+    title: "Sewa Laptop Depok Mulai Rp79rb/Hari — Dekat UI & Margonda",
     metaDescription:
       "Sewa laptop Depok untuk mahasiswa UI, Gunadarma, dan kebutuhan skripsi. Harian & bulanan. Kirim ke Margonda, Beji, Cinere, Cimanggis, Sawangan.",
     keywords: "sewa laptop depok, rental laptop depok, sewa laptop margonda, sewa laptop ui, sewa laptop skripsi depok, sewa laptop gunadarma",
@@ -256,7 +256,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-rawamangun",
     area: "Rawamangun",
     areaShort: "Rawamangun",
-    title: "Sewa & Rental Laptop Rawamangun — Ambil Langsung",
+    title: "Sewa Laptop Rawamangun Mulai Rp79rb — Ambil Langsung",
     metaDescription:
       "Sewa & rental laptop Rawamangun, Jakarta Timur. Basis toko di Jl. R. Mangun Muka Raya — ambil langsung tanpa ongkir, mulai Rp79rb/hari, tanpa deposit.",
     keywords: "sewa laptop rawamangun, rental laptop rawamangun, sewa laptop dekat unj, rental laptop pulogadung, sewa laptop jakarta timur, sewa laptop harian rawamangun",
@@ -282,7 +282,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-event-jakarta",
     area: "Event Jakarta",
     areaShort: "Event",
-    title: "Sewa Laptop Event Jakarta — Seminar, Ujian, Pameran",
+    title: "Sewa Laptop Event Jakarta, Banyak Unit — Mulai Rp79rb",
     metaDescription:
       "Sewa laptop untuk event di Jakarta: seminar, workshop, ujian serentak, pameran, hingga lomba. Unit seragam, siap antar ke venue, mulai Rp79rb/hari.",
     keywords: "sewa laptop event jakarta, rental laptop seminar, sewa laptop workshop jakarta, sewa laptop ujian serentak, rental laptop pameran jakarta, sewa laptop lomba",
@@ -305,10 +305,90 @@ export const areas: AreaData[] = [
     units: [laptops.hp14s, laptops.thinkpad, laptops.vivobook, laptops.redmibook, laptops.acer, laptops.epsonProj],
   },
   {
+    slug: "sewa-laptop-ujian-online",
+    area: "Ujian Online Jakarta",
+    areaShort: "Ujian Online",
+    title: "Sewa Laptop untuk Ujian Online & Psikotes — Mulai Rp79rb",
+    metaDescription:
+      "Sewa laptop untuk ujian online, psikotes rekrutmen, tes sertifikasi, dan tryout dari rumah. Webcam & mic siap, dicek sebelum diserahkan. Mulai Rp79rb/hari.",
+    keywords: "sewa laptop ujian online, sewa laptop psikotes online, sewa laptop tes online, sewa laptop cpns, sewa laptop tryout, rental laptop ujian jakarta",
+    h1: "Sewa Laptop untuk Ujian Online, Psikotes & Tes Sertifikasi",
+    intro:
+      "Banyak tahap seleksi sekarang dikerjakan dari rumah: psikotes dan tes kemampuan dari perusahaan, wawancara video, ujian kampus daring, sampai tes sertifikasi dengan pengawas online. Masalahnya, sistem ujian seperti ini biasanya meminta kamera dan mikrofon yang berfungsi, browser versi terbaru, serta koneksi yang stabil selama satu sampai beberapa jam penuh, dan tidak semua orang punya laptop yang memenuhi syarat itu tepat di hari H. Menyewa untuk satu atau dua hari sering jauh lebih masuk akal daripada membeli. Unit Techpora kami cek dulu sebelum diserahkan, termasuk kamera, mikrofon, baterai, dan Wi-Fi, supaya kamu bisa fokus ke soal, bukan ke perangkat. Saran kami: ambil unit sehari sebelum ujian, jalankan tes sistem (system check) dari penyelenggara, dan latih satu sesi simulasi. Untuk ujian yang wajib dikerjakan di lokasi resmi dengan komputer penyelenggara, laptop sewaan tetap berguna untuk latihan dan tryout di rumah.",
+    highlights: [
+      { title: "Webcam & Mic Dicek", desc: "Kamera, mikrofon, dan speaker diuji sebelum unit diserahkan — syarat utama ujian dengan pengawas online." },
+      { title: "Sewa 1 Hari Cukup", desc: "Ambil sehari sebelum ujian untuk tes sistem, kembalikan setelah selesai. Tidak perlu beli laptop baru." },
+      { title: "Baterai & Charger Lengkap", desc: "Unit lengkap dengan charger supaya aman untuk ujian berdurasi panjang." },
+    ],
+    landmarks: ["Psikotes rekrutmen", "Ujian kampus daring", "Tes sertifikasi online", "Wawancara video", "Tryout CPNS & UTBK", "Tes bahasa online"],
+    eta: "Ambil sendiri di Rawamangun atau diantar ke area Jakarta (biaya sesuai jarak). Sarankan ambil H-1 ujian.",
+    useCases: [
+      "Psikotes & tes kemampuan rekrutmen perusahaan dari rumah",
+      "Ujian kampus daring dan tes dengan pengawas online",
+      "Tryout & latihan soal CPNS, PPPK, atau UTBK",
+      "Wawancara kerja lewat video call",
+    ],
+    units: [laptops.hp14s, laptops.thinkpad, laptops.vivobook, laptops.acer, laptops.macbook],
+  },
+  {
+    slug: "sewa-laptop-skripsi",
+    area: "Skripsi & Sidang Jakarta",
+    areaShort: "Skripsi",
+    title: "Sewa Laptop untuk Skripsi & Sidang — Harian/Bulanan",
+    metaDescription:
+      "Laptop rusak menjelang deadline skripsi? Sewa laptop harian, mingguan, atau bulanan untuk olah data, revisi, dan sidang. Tersedia proyektor. Mulai Rp79rb/hari.",
+    keywords: "sewa laptop untuk skripsi, sewa laptop skripsi jakarta, sewa laptop sidang, rental laptop mahasiswa skripsi, sewa laptop olah data spss, sewa laptop bulanan mahasiswa",
+    h1: "Sewa Laptop untuk Skripsi, Olah Data & Sidang",
+    intro:
+      "Masa skripsi adalah saat laptop paling dibutuhkan dan paling tidak boleh bermasalah: menulis bab demi bab, mengolah data penelitian, merapikan daftar pustaka, revisi berkali-kali, sampai presentasi di depan dosen penguji. Kalau laptop pribadi rusak, diservis berminggu-minggu, atau spesifikasinya tidak kuat menjalankan aplikasi pengolah data, menyewa adalah jalan tengah yang jauh lebih ringan dibanding membeli unit baru. Techpora menyediakan sewa harian untuk keperluan singkat seperti sidang atau seminar proposal, serta sewa mingguan dan bulanan yang lebih hemat untuk masa pengerjaan yang panjang. Untuk sidang dan seminar hasil, kami juga menyewakan proyektor. Satu kebiasaan penting: simpan semua file skripsi di cloud atau flashdisk sendiri, bukan hanya di laptop sewaan, supaya pekerjaanmu tetap aman setelah unit dikembalikan.",
+    highlights: [
+      { title: "Bulanan Lebih Hemat", desc: "Untuk masa pengerjaan skripsi yang panjang, paket bulanan jauh lebih ringan dibanding sewa harian berulang." },
+      { title: "Siap Olah Data", desc: "Pilih unit i5 atau MacBook untuk aplikasi statistik dan desain yang lebih berat." },
+      { title: "Sekalian Proyektor", desc: "Butuh untuk seminar proposal atau sidang? Proyektor bisa disewa bersamaan." },
+      { title: "Dekat Kampus UNJ", desc: "Basis kami di Rawamangun — mahasiswa sekitar bisa ambil langsung." },
+    ],
+    landmarks: ["UNJ Rawamangun", "UI Salemba", "UPN Veteran Jakarta", "Universitas Trisakti", "Universitas Gunadarma", "Kampus se-Jakarta"],
+    eta: "Ambil sendiri di Rawamangun atau diantar ke area Jakarta (biaya sesuai jarak).",
+    useCases: [
+      "Menulis & revisi skripsi saat laptop pribadi diservis",
+      "Olah data penelitian (statistik, spreadsheet, desain)",
+      "Sidang, seminar proposal, dan seminar hasil",
+      "Sewa bulanan selama masa pengerjaan tugas akhir",
+    ],
+    units: [laptops.hp14s, laptops.thinkpad, laptops.vivobook, laptops.acer, laptops.macbook, laptops.epsonProj],
+  },
+  {
+    slug: "sewa-laptop-kantor",
+    area: "Kantor Jakarta",
+    areaShort: "Kantor",
+    title: "Sewa Laptop Kantor & Perusahaan Jakarta — Mulai Rp79rb",
+    metaDescription:
+      "Sewa laptop untuk kantor dan perusahaan di Jakarta: karyawan baru, proyek sementara, audit, training, atau pengganti unit diservis. Harian sampai bulanan.",
+    keywords: "sewa laptop kantor, sewa laptop perusahaan jakarta, rental laptop kantor bulanan, sewa laptop karyawan, sewa laptop proyek, sewa laptop banyak unit",
+    h1: "Sewa Laptop untuk Kantor & Perusahaan di Jakarta",
+    intro:
+      "Kebutuhan laptop di kantor sering datang mendadak dan sifatnya sementara: karyawan baru yang mulai sebelum unit inventaris tiba, tim proyek atau auditor yang hanya bertugas beberapa minggu, pelatihan internal, magang, atau laptop kantor yang harus diservis. Membeli unit untuk kebutuhan seperti ini membuat aset menumpuk dan modal tertahan, sementara menyewa membuat biaya menjadi pengeluaran operasional yang jelas dan bisa dihentikan kapan saja. Techpora menyewakan laptop harian, mingguan, dan bulanan, dari unit kantor standar hingga MacBook, lengkap dengan printer dan proyektor bila diperlukan untuk ruang rapat. Setiap transaksi dilengkapi invoice dan kwitansi bernomor resmi dari sistem kami, sehingga mudah diproses bagian keuangan. Sampaikan jumlah unit, durasi, dan lokasi kantormu lewat WhatsApp, dan kami susun penawarannya.",
+    highlights: [
+      { title: "Invoice & Kwitansi Resmi", desc: "Dokumen bernomor dengan kop dan tanda tangan, siap untuk proses keuangan perusahaan." },
+      { title: "Bulanan untuk Karyawan", desc: "Paket bulanan cocok untuk karyawan baru, kontrak proyek, atau masa tunggu pengadaan." },
+      { title: "Banyak Unit Sekaligus", desc: "Untuk training atau tim proyek, beberapa unit dengan spesifikasi setara bisa disiapkan." },
+      { title: "Printer & Proyektor", desc: "Lengkapi ruang rapat sementara dengan printer dan proyektor dari kami." },
+    ],
+    landmarks: ["Sudirman–Thamrin", "Kuningan & Mega Kuningan", "TB Simatupang", "Kelapa Gading", "Pulogadung", "Kantor se-Jakarta"],
+    eta: "Diantar ke kantor di area Jakarta (biaya sesuai jarak) atau ambil sendiri di Rawamangun.",
+    useCases: [
+      "Karyawan baru & masa tunggu pengadaan laptop",
+      "Tim proyek, auditor, dan konsultan sementara",
+      "Training internal dan program magang",
+      "Pengganti laptop kantor yang sedang diservis",
+    ],
+    units: [laptops.hp14s, laptops.thinkpad, laptops.vivobook, laptops.redmibook, laptops.acer, laptops.macbook, laptops.hpPrinter, laptops.epsonProj],
+  },
+  {
     slug: "sewa-laptop-mahasiswa-jakarta",
     area: "Mahasiswa Jakarta",
     areaShort: "Mahasiswa",
-    title: "Sewa Laptop Mahasiswa Jakarta — Harian & Bulanan",
+    title: "Sewa Laptop Mahasiswa Jakarta Mulai Rp79rb/Hari",
     metaDescription:
       "Rental laptop mahasiswa Jakarta untuk skripsi, sidang, tugas, dan ujian online. Tanpa deposit, harian mulai Rp79rb, bisa bulanan. Dekat kampus UNJ.",
     keywords: "rental laptop mahasiswa jakarta, sewa laptop mahasiswa jakarta, sewa laptop skripsi, sewa laptop sidang, sewa laptop ujian online, rental laptop kuliah",
@@ -412,7 +492,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-pulogadung",
     area: "Pulogadung",
     areaShort: "Pulogadung",
-    title: "Sewa & Rental Laptop Pulogadung, Jakarta Timur",
+    title: "Sewa Laptop Pulogadung Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Sewa laptop Pulogadung, Jakarta Timur — dekat basis kami di Rawamangun. Cepat sampai ke Kawasan Industri Pulogadung, mulai Rp79rb/hari, tanpa deposit.",
     keywords: "sewa laptop pulogadung, rental laptop pulogadung, sewa laptop kawasan industri pulogadung, sewa laptop jakarta timur",
@@ -438,7 +518,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-cempaka-putih",
     area: "Cempaka Putih",
     areaShort: "Cempaka Putih",
-    title: "Sewa & Rental Laptop Cempaka Putih Jakarta",
+    title: "Sewa Laptop Cempaka Putih Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Sewa laptop Cempaka Putih — dekat dari basis kami di Rawamangun, cepat sampai. Mulai Rp79rb/hari, tanpa deposit, bisa ambil langsung atau diantar.",
     keywords: "sewa laptop cempaka putih, rental laptop cempaka putih, sewa laptop jakarta pusat, sewa laptop dekat cempaka putih",
@@ -464,7 +544,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-matraman",
     area: "Matraman",
     areaShort: "Matraman",
-    title: "Sewa & Rental Laptop Matraman Jakarta Timur",
+    title: "Sewa Laptop Matraman Mulai Rp79rb/Hari | Techpora",
     metaDescription:
       "Sewa laptop Matraman, Jakarta Timur — dekat dari basis kami di Rawamangun. Cepat sampai, mulai Rp79rb/hari, tanpa deposit, bisa diantar atau ambil sendiri.",
     keywords: "sewa laptop matraman, rental laptop matraman, sewa laptop jakarta timur, sewa laptop dekat matraman",
@@ -490,7 +570,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-bogor",
     area: "Bogor",
     areaShort: "Bogor",
-    title: "Sewa Laptop Bogor — Harian, Mingguan, Bulanan | Techpora",
+    title: "Sewa Laptop Bogor Mulai Rp79rb/Hari — Dekat Stasiun",
     metaDescription:
       "Sewa laptop Bogor dekat Stasiun Bogor. HP, ThinkPad, VivoBook, hingga i5 siap antar ke Kota Bogor, Baranangsiang, Dramaga, sampai Cibinong. Mulai Rp79rb/hari, tanpa deposit, fast response WA.",
     keywords:
@@ -517,7 +597,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-bandung",
     area: "Bandung",
     areaShort: "Bandung",
-    title: "Sewa Laptop Bandung — Harian, Mingguan, Bulanan | Techpora",
+    title: "Sewa Laptop Bandung Mulai Rp79rb/Hari — Dekat Stasiun",
     metaDescription:
       "Sewa laptop Bandung dekat Stasiun Bandung. HP, ThinkPad, VivoBook siap antar ke Kota Bandung, Dago, Dipatiukur, sampai area kampus ITB & Unpad. Mulai Rp79rb/hari, tanpa deposit.",
     keywords:
@@ -544,7 +624,7 @@ export const areas: AreaData[] = [
     slug: "sewa-laptop-jogja",
     area: "Yogyakarta",
     areaShort: "Jogja",
-    title: "Sewa Laptop Jogja — Harian, Mingguan, Bulanan | Techpora",
+    title: "Sewa Laptop Jogja Mulai Rp79rb/Hari — MacBook Ready",
     metaDescription:
       "Sewa laptop Jogja di pusat kota. HP, ThinkPad, VivoBook, sampai MacBook siap antar ke Malioboro, UGM, Tugu, hingga Sleman. Mulai Rp79rb/hari, tanpa deposit, fast response WA.",
     keywords:

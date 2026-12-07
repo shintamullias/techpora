@@ -1,0 +1,40 @@
+# Bank Ide Artikel Techpora
+
+Format: `- [ ] Judul kerja — sudut unik — slot (pagi/sore, hari)`. Setelah terbit: ubah jadi `[x]` + slug.
+Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat WebSearch saat menulis.
+
+## Darurat & masalah nyata
+- [ ] Laptop mati H-1 sidang skripsi: rencana cadangan jam demi jam — timeline penyelamatan file + opsi sewa harian — pagi Jumat
+- [ ] Laptop diservis 2 minggu: hitung biaya sewa vs menunggu vs beli laptop bekas — kalkulator 3 skenario — sore Kamis
+- [ ] Resign dan laptop kantor dikembalikan: cara memindahkan data pribadi dengan aman — checklist backup — sore Kamis
+- [ ] Webcam tidak terdeteksi saat ujian online: 9 langkah cek di Windows & macOS — troubleshooting — sore Jumat
+- [ ] Proyektor "no signal" saat presentasi: urutan cek kabel, input source, dan pengaturan layar — sore Rabu
+- [ ] Charger laptop hilang saat dinas di Jakarta: opsi darurat yang realistis — panduan cepat — sore Senin
+
+## Profesi & aktivitas spesifik
+- [ ] Laptop untuk admin live shopping: spesifikasi minimum OBS/streaming dan setup 2 layar — pagi Kamis
+- [ ] Fotografer pernikahan butuh laptop cadangan untuk tethering & backup kartu memori — sore Senin
+- [ ] Panitia pernikahan/syukuran: menyiapkan slideshow dan proyektor tanpa drama — sore Sabtu
+- [ ] Musim lapor SPT Tahunan: kebutuhan laptop & printer untuk staf pajak dan UMKM — cek tenggat resmi — pagi Minggu
+- [ ] Guru les privat & bimbel: laptop + proyektor mini untuk kelas kecil di rumah — sore Rabu
+- [ ] Peserta bootcamp coding/data: spesifikasi laptop yang benar-benar dibutuhkan per jenis bootcamp — pagi Kamis
+- [ ] Pekerja kontrak 3 bulan: sewa bulanan vs kredit laptop — hitungan total biaya jujur — pagi Selasa
+
+## Data Techpora (hitung dari Supabase, agregat & anonim)
+- [ ] Kapan orang paling banyak menyewa laptop? Pola hari & jam ambil dari data pesanan Techpora — sore Minggu
+- [ ] Harian atau bulanan? Durasi sewa yang paling sering dipilih pelanggan Techpora dan alasannya — pagi Selasa
+- [ ] Unit apa yang paling sering disewa mahasiswa vs pekerja? (kategori, bukan nama) — pagi Jumat
+
+## Musiman & kalender (verifikasi tanggal)
+- [ ] Checklist laptop & printer untuk usaha hampers/PO Lebaran 2027 — sore Minggu
+- [ ] Nobar & acara RT pakai proyektor: lumens, layar, dan jarak yang pas — sore Rabu
+- [ ] Persiapan perangkat untuk pameran di JIExpo/ICE BSD: booth interaktif, laptop, layar — pagi Sabtu
+- [ ] Awal semester genap: laptop apa yang cukup untuk tiap jurusan (teknik, desain, akuntansi, hukum) — sore Senin
+- [ ] Laptop lama tidak kuat aplikasi terbaru: tanda-tanda dan kapan lebih hemat sewa sementara — sore Kamis
+
+## Lokal (Bandung/Jogja/Jakarta Timur — hanya fakta terverifikasi)
+- [ ] Workation di Jogja: setup kerja remote 1 minggu tanpa bawa laptop kantor — sore Selasa
+- [ ] Mahasiswa rantau di Bandung: laptop untuk semester pertama, beli atau sewa dulu? — pagi Rabu (giliran Bandung)
+- [ ] Rawamangun–UNJ: titik print, coworking, dan tempat kerja dekat kampus (cek data terbaru) — pagi Senin
+
+## Ide baru

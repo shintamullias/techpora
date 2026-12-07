@@ -53,11 +53,6 @@ export const Route = createFileRoute("/sewa-laptop-jakarta")({
             opens: "08:00",
             closes: "21:00",
           },
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "5.0",
-            reviewCount: "47",
-          },
         }),
       },
       {

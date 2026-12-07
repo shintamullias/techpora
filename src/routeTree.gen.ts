@@ -29,11 +29,14 @@ import { Route as SewaLaptopJakartaSelatanRouteImport } from './routes/sewa-lapt
 import { Route as SewaLaptopJakartaTimurRouteImport } from './routes/sewa-laptop-jakarta-timur'
 import { Route as SewaLaptopJakartaUtaraRouteImport } from './routes/sewa-laptop-jakarta-utara'
 import { Route as SewaLaptopJogjaRouteImport } from './routes/sewa-laptop-jogja'
+import { Route as SewaLaptopKantorRouteImport } from './routes/sewa-laptop-kantor'
 import { Route as SewaLaptopMahasiswaJakartaRouteImport } from './routes/sewa-laptop-mahasiswa-jakarta'
 import { Route as SewaLaptopMatramanRouteImport } from './routes/sewa-laptop-matraman'
 import { Route as SewaLaptopPulogadungRouteImport } from './routes/sewa-laptop-pulogadung'
 import { Route as SewaLaptopRawamangunRouteImport } from './routes/sewa-laptop-rawamangun'
+import { Route as SewaLaptopSkripsiRouteImport } from './routes/sewa-laptop-skripsi'
 import { Route as SewaLaptopTangerangRouteImport } from './routes/sewa-laptop-tangerang'
+import { Route as SewaLaptopUjianOnlineRouteImport } from './routes/sewa-laptop-ujian-online'
 import { Route as SewaMacbookRouteImport } from './routes/sewa-macbook'
 import { Route as SewaPrinterJakartaRouteImport } from './routes/sewa-printer-jakarta'
 import { Route as SewaProyektorJakartaRouteImport } from './routes/sewa-proyektor-jakarta'
@@ -148,6 +151,11 @@ const SewaLaptopJogjaRoute = SewaLaptopJogjaRouteImport.update({
   path: '/sewa-laptop-jogja',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SewaLaptopKantorRoute = SewaLaptopKantorRouteImport.update({
+  id: '/sewa-laptop-kantor',
+  path: '/sewa-laptop-kantor',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SewaLaptopMahasiswaJakartaRoute =
   SewaLaptopMahasiswaJakartaRouteImport.update({
     id: '/sewa-laptop-mahasiswa-jakarta',
@@ -169,9 +177,19 @@ const SewaLaptopRawamangunRoute = SewaLaptopRawamangunRouteImport.update({
   path: '/sewa-laptop-rawamangun',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SewaLaptopSkripsiRoute = SewaLaptopSkripsiRouteImport.update({
+  id: '/sewa-laptop-skripsi',
+  path: '/sewa-laptop-skripsi',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SewaLaptopTangerangRoute = SewaLaptopTangerangRouteImport.update({
   id: '/sewa-laptop-tangerang',
   path: '/sewa-laptop-tangerang',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SewaLaptopUjianOnlineRoute = SewaLaptopUjianOnlineRouteImport.update({
+  id: '/sewa-laptop-ujian-online',
+  path: '/sewa-laptop-ujian-online',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SewaMacbookRoute = SewaMacbookRouteImport.update({
@@ -246,11 +264,14 @@ export interface FileRoutesByFullPath {
   '/sewa-laptop-jakarta-timur': typeof SewaLaptopJakartaTimurRoute
   '/sewa-laptop-jakarta-utara': typeof SewaLaptopJakartaUtaraRoute
   '/sewa-laptop-jogja': typeof SewaLaptopJogjaRoute
+  '/sewa-laptop-kantor': typeof SewaLaptopKantorRoute
   '/sewa-laptop-mahasiswa-jakarta': typeof SewaLaptopMahasiswaJakartaRoute
   '/sewa-laptop-matraman': typeof SewaLaptopMatramanRoute
   '/sewa-laptop-pulogadung': typeof SewaLaptopPulogadungRoute
   '/sewa-laptop-rawamangun': typeof SewaLaptopRawamangunRoute
+  '/sewa-laptop-skripsi': typeof SewaLaptopSkripsiRoute
   '/sewa-laptop-tangerang': typeof SewaLaptopTangerangRoute
+  '/sewa-laptop-ujian-online': typeof SewaLaptopUjianOnlineRoute
   '/sewa-macbook': typeof SewaMacbookRoute
   '/sewa-printer-jakarta': typeof SewaPrinterJakartaRoute
   '/sewa-proyektor-jakarta': typeof SewaProyektorJakartaRoute
@@ -283,11 +304,14 @@ export interface FileRoutesByTo {
   '/sewa-laptop-jakarta-timur': typeof SewaLaptopJakartaTimurRoute
   '/sewa-laptop-jakarta-utara': typeof SewaLaptopJakartaUtaraRoute
   '/sewa-laptop-jogja': typeof SewaLaptopJogjaRoute
+  '/sewa-laptop-kantor': typeof SewaLaptopKantorRoute
   '/sewa-laptop-mahasiswa-jakarta': typeof SewaLaptopMahasiswaJakartaRoute
   '/sewa-laptop-matraman': typeof SewaLaptopMatramanRoute
   '/sewa-laptop-pulogadung': typeof SewaLaptopPulogadungRoute
   '/sewa-laptop-rawamangun': typeof SewaLaptopRawamangunRoute
+  '/sewa-laptop-skripsi': typeof SewaLaptopSkripsiRoute
   '/sewa-laptop-tangerang': typeof SewaLaptopTangerangRoute
+  '/sewa-laptop-ujian-online': typeof SewaLaptopUjianOnlineRoute
   '/sewa-macbook': typeof SewaMacbookRoute
   '/sewa-printer-jakarta': typeof SewaPrinterJakartaRoute
   '/sewa-proyektor-jakarta': typeof SewaProyektorJakartaRoute
@@ -321,11 +345,14 @@ export interface FileRoutesById {
   '/sewa-laptop-jakarta-timur': typeof SewaLaptopJakartaTimurRoute
   '/sewa-laptop-jakarta-utara': typeof SewaLaptopJakartaUtaraRoute
   '/sewa-laptop-jogja': typeof SewaLaptopJogjaRoute
+  '/sewa-laptop-kantor': typeof SewaLaptopKantorRoute
   '/sewa-laptop-mahasiswa-jakarta': typeof SewaLaptopMahasiswaJakartaRoute
   '/sewa-laptop-matraman': typeof SewaLaptopMatramanRoute
   '/sewa-laptop-pulogadung': typeof SewaLaptopPulogadungRoute
   '/sewa-laptop-rawamangun': typeof SewaLaptopRawamangunRoute
+  '/sewa-laptop-skripsi': typeof SewaLaptopSkripsiRoute
   '/sewa-laptop-tangerang': typeof SewaLaptopTangerangRoute
+  '/sewa-laptop-ujian-online': typeof SewaLaptopUjianOnlineRoute
   '/sewa-macbook': typeof SewaMacbookRoute
   '/sewa-printer-jakarta': typeof SewaPrinterJakartaRoute
   '/sewa-proyektor-jakarta': typeof SewaProyektorJakartaRoute
@@ -360,11 +387,14 @@ export interface FileRouteTypes {
     | '/sewa-laptop-jakarta-timur'
     | '/sewa-laptop-jakarta-utara'
     | '/sewa-laptop-jogja'
+    | '/sewa-laptop-kantor'
     | '/sewa-laptop-mahasiswa-jakarta'
     | '/sewa-laptop-matraman'
     | '/sewa-laptop-pulogadung'
     | '/sewa-laptop-rawamangun'
+    | '/sewa-laptop-skripsi'
     | '/sewa-laptop-tangerang'
+    | '/sewa-laptop-ujian-online'
     | '/sewa-macbook'
     | '/sewa-printer-jakarta'
     | '/sewa-proyektor-jakarta'
@@ -397,11 +427,14 @@ export interface FileRouteTypes {
     | '/sewa-laptop-jakarta-timur'
     | '/sewa-laptop-jakarta-utara'
     | '/sewa-laptop-jogja'
+    | '/sewa-laptop-kantor'
     | '/sewa-laptop-mahasiswa-jakarta'
     | '/sewa-laptop-matraman'
     | '/sewa-laptop-pulogadung'
     | '/sewa-laptop-rawamangun'
+    | '/sewa-laptop-skripsi'
     | '/sewa-laptop-tangerang'
+    | '/sewa-laptop-ujian-online'
     | '/sewa-macbook'
     | '/sewa-printer-jakarta'
     | '/sewa-proyektor-jakarta'
@@ -434,11 +467,14 @@ export interface FileRouteTypes {
     | '/sewa-laptop-jakarta-timur'
     | '/sewa-laptop-jakarta-utara'
     | '/sewa-laptop-jogja'
+    | '/sewa-laptop-kantor'
     | '/sewa-laptop-mahasiswa-jakarta'
     | '/sewa-laptop-matraman'
     | '/sewa-laptop-pulogadung'
     | '/sewa-laptop-rawamangun'
+    | '/sewa-laptop-skripsi'
     | '/sewa-laptop-tangerang'
+    | '/sewa-laptop-ujian-online'
     | '/sewa-macbook'
     | '/sewa-printer-jakarta'
     | '/sewa-proyektor-jakarta'
@@ -472,11 +508,14 @@ export interface RootRouteChildren {
   SewaLaptopJakartaTimurRoute: typeof SewaLaptopJakartaTimurRoute
   SewaLaptopJakartaUtaraRoute: typeof SewaLaptopJakartaUtaraRoute
   SewaLaptopJogjaRoute: typeof SewaLaptopJogjaRoute
+  SewaLaptopKantorRoute: typeof SewaLaptopKantorRoute
   SewaLaptopMahasiswaJakartaRoute: typeof SewaLaptopMahasiswaJakartaRoute
   SewaLaptopMatramanRoute: typeof SewaLaptopMatramanRoute
   SewaLaptopPulogadungRoute: typeof SewaLaptopPulogadungRoute
   SewaLaptopRawamangunRoute: typeof SewaLaptopRawamangunRoute
+  SewaLaptopSkripsiRoute: typeof SewaLaptopSkripsiRoute
   SewaLaptopTangerangRoute: typeof SewaLaptopTangerangRoute
+  SewaLaptopUjianOnlineRoute: typeof SewaLaptopUjianOnlineRoute
   SewaMacbookRoute: typeof SewaMacbookRoute
   SewaPrinterJakartaRoute: typeof SewaPrinterJakartaRoute
   SewaProyektorJakartaRoute: typeof SewaProyektorJakartaRoute
@@ -631,6 +670,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SewaLaptopJogjaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sewa-laptop-kantor': {
+      id: '/sewa-laptop-kantor'
+      path: '/sewa-laptop-kantor'
+      fullPath: '/sewa-laptop-kantor'
+      preLoaderRoute: typeof SewaLaptopKantorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sewa-laptop-mahasiswa-jakarta': {
       id: '/sewa-laptop-mahasiswa-jakarta'
       path: '/sewa-laptop-mahasiswa-jakarta'
@@ -659,11 +705,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SewaLaptopRawamangunRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sewa-laptop-skripsi': {
+      id: '/sewa-laptop-skripsi'
+      path: '/sewa-laptop-skripsi'
+      fullPath: '/sewa-laptop-skripsi'
+      preLoaderRoute: typeof SewaLaptopSkripsiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sewa-laptop-tangerang': {
       id: '/sewa-laptop-tangerang'
       path: '/sewa-laptop-tangerang'
       fullPath: '/sewa-laptop-tangerang'
       preLoaderRoute: typeof SewaLaptopTangerangRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sewa-laptop-ujian-online': {
+      id: '/sewa-laptop-ujian-online'
+      path: '/sewa-laptop-ujian-online'
+      fullPath: '/sewa-laptop-ujian-online'
+      preLoaderRoute: typeof SewaLaptopUjianOnlineRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sewa-macbook': {
@@ -760,11 +820,14 @@ const rootRouteChildren: RootRouteChildren = {
   SewaLaptopJakartaTimurRoute: SewaLaptopJakartaTimurRoute,
   SewaLaptopJakartaUtaraRoute: SewaLaptopJakartaUtaraRoute,
   SewaLaptopJogjaRoute: SewaLaptopJogjaRoute,
+  SewaLaptopKantorRoute: SewaLaptopKantorRoute,
   SewaLaptopMahasiswaJakartaRoute: SewaLaptopMahasiswaJakartaRoute,
   SewaLaptopMatramanRoute: SewaLaptopMatramanRoute,
   SewaLaptopPulogadungRoute: SewaLaptopPulogadungRoute,
   SewaLaptopRawamangunRoute: SewaLaptopRawamangunRoute,
+  SewaLaptopSkripsiRoute: SewaLaptopSkripsiRoute,
   SewaLaptopTangerangRoute: SewaLaptopTangerangRoute,
+  SewaLaptopUjianOnlineRoute: SewaLaptopUjianOnlineRoute,
   SewaMacbookRoute: SewaMacbookRoute,
   SewaPrinterJakartaRoute: SewaPrinterJakartaRoute,
   SewaProyektorJakartaRoute: SewaProyektorJakartaRoute,

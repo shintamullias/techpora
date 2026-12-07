@@ -61,7 +61,7 @@ const COPY: Record<JakartaHubVariant, Copy> = {
   sewa: {
     term: "sewa",
     Term: "Sewa",
-    title: "Sewa Laptop Jakarta — Harian, Bulanan, Pribadi & Kantor | Techpora",
+    title: "Sewa Laptop Jakarta Mulai Rp79rb/Hari — Harian & Bulanan",
     h1: "Sewa Laptop Jakarta — Techpora",
     intro:
       "Techpora adalah layanan sewa laptop Jakarta yang berbasis di Rawamangun, Jakarta Timur. Kami melayani sewa laptop harian, mingguan, dan bulanan untuk seluruh area Jakarta — dari MacBook Air M1 untuk presentasi klien di SCBD, ThinkPad & VivoBook untuk mahasiswa UI/UNJ/Binus, hingga unit bulk 20–50 laptop untuk event registrasi di JIExpo. Semua unit dicek, dibersihkan, dan siap pakai sebelum dikirim ke lokasi kamu.",
@@ -142,7 +142,7 @@ const COPY: Record<JakartaHubVariant, Copy> = {
   rental: {
     term: "rental",
     Term: "Rental",
-    title: "Rental Laptop Jakarta — Harian, Mingguan, Bulanan | Techpora",
+    title: "Rental Laptop Jakarta Mulai Rp79rb/Hari — Tanpa Deposit",
     h1: "Rental Laptop Jakarta — Techpora",
     intro:
       "Cari rental laptop di Jakarta dengan pilihan unit lengkap dan pengiriman cepat? Techpora adalah rental laptop Jakarta berbasis di Rawamangun (Jakarta Timur) yang melayani corporate, event organizer, mahasiswa, dan profesional di seluruh DKI Jakarta. Rental harian untuk kebutuhan mendadak, rental mingguan untuk event & training, rental bulanan untuk staff proyek & mahasiswa akhir — semua dengan invoice resmi kalau kamu perlu reimburse ke kantor.",
