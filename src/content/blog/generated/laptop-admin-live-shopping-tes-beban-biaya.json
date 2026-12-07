@@ -1,0 +1,73 @@
+{
+  "slug": "laptop-admin-live-shopping-tes-beban-biaya",
+  "title": "Laptop untuk Admin Live Shopping: Cek 3 Peran Kerjanya",
+  "description": "Spesifikasi laptop untuk admin live shopping tergantung perannya. Bandingkan kebutuhan OBS, lakukan tes beban 30 menit, dan hitung biaya sewa per jam tayang.",
+  "category": "Profesional",
+  "date": "2026-12-07",
+  "readMinutes": 7,
+  "intro": "Admin live shopping umumnya cukup dengan laptop 8 GB untuk siaran 720p satu kamera, tetapi tidak untuk 1080p multi-adegan yang menurut ringkasan pihak ketiga menganjurkan 16 GB. Artikel ini membantumu menentukan peran kerja, mencocokkan dengan unit Techpora yang ada, menjalankan tes beban 30 menit, dan menghitung biaya per jam tayang sebelum kampanye tanggal kembar seperti 12.12.",
+  "sections": [
+    {
+      "h": "Tiga Peran Admin Live, Tiga Kebutuhan Laptop Berbeda",
+      "p": "Kata \"admin live shopping\" menyembunyikan tiga pekerjaan yang beban laptopnya jauh berbeda. Peran pertama adalah pemantau: siaran dipancarkan dari ponsel, sedangkan laptop hanya menampilkan komentar, memproses pesanan, dan membuka lembar stok. Peran kedua adalah operator siaran 720p: laptop menjalankan OBS Studio atau aplikasi siaran dari platform, dengan satu kamera, satu sumber suara, dan beberapa overlay harga. Peran ketiga adalah produser multi-adegan 1080p: beberapa kamera, pergantian adegan, musik latar, dan jendela chat terbuka bersamaan. Banyak orang membeli atau menyewa spesifikasi untuk peran ketiga padahal pekerjaannya baru peran pertama, atau sebaliknya memakai laptop kantor untuk peran ketiga lalu heran siarannya tersendat. Sebelum membaca angka spesifikasi, tentukan dulu kamu berada di peran yang mana, karena seluruh perhitungan di artikel ini bertumpu pada pilihan itu."
+    },
+    {
+      "h": "Angka Minimum dari Sumber Resmi dan Ringkasan Pihak Ketiga",
+      "p": "Dokumentasi resmi OBS Studio menyebut kebutuhan dasar: di Windows perlu GPU yang kompatibel dengan DirectX 10.1 serta Windows 10 atau 11, sedangkan di macOS perlu prosesor Intel atau Apple Silicon, GPU yang mendukung OpenGL 3.3, dan macOS 11 atau lebih baru. Halaman itu juga jujur mencatat bahwa sistem yang kompatibel belum tentu mampu menyiarkan dengan lancar, karena beban CPU bergantung pada encoder, resolusi, frame rate, dan kerumitan adegan. Untuk angka yang lebih konkret, sebuah ringkasan pihak ketiga tentang TikTok LIVE Studio (diperbarui Mei 2026) menyebut minimum prosesor 4 inti dan RAM 8 GB untuk siaran 720p sederhana, serta rekomendasi 6 sampai 8 inti, RAM 16 GB atau lebih, dan GPU terpisah untuk 1080p sambil multitasking. Karena itu bukan dokumen resmi, anggap angkanya sebagai arah, lalu cek ulang syarat di halaman platform yang kamu pakai sebelum memutuskan."
+    },
+    {
+      "h": "Mitos atau Fakta: Siaran Lancar Hanya dengan Laptop Gaming",
+      "p": "Mitos pertama: hanya laptop gaming yang sanggup live. Faktanya, untuk peran pemantau dan operator 720p satu kamera, beban terbesar justru ada pada banyaknya tab dan aplikasi yang terbuka, bukan pada grafis. Mitos kedua: RAM besar otomatis membuat siaran mulus. RAM membantu saat banyak aplikasi terbuka, tetapi saat siaran tersendat, penyebabnya sering prosesor yang kewalahan mengompres video atau koneksi unggah yang naik turun. Mitos ketiga: kualitas video ditentukan laptop saja. Kamera, cahaya, dan mikrofon sering lebih menentukan kesan profesional daripada selisih satu tingkat prosesor. Fakta yang sering diabaikan: membuka marketplace, spreadsheet stok, dan grup chat tim di browser yang sama dengan siaran adalah penyedot RAM paling umum. Memisahkan tugas, misalnya siaran di satu laptop dan admin pesanan di perangkat lain, kerap lebih efektif daripada menaikkan spesifikasi satu-satunya laptop."
+    },
+    {
+      "h": "Mencocokkan Peran dengan Unit yang Techpora Sediakan",
+      "p": "Unit laptop di Techpora antara lain HP 14s (AMD A9, RAM 8 GB, SSD 512 GB plus HDD 1 TB), Lenovo ThinkPad, ASUS VivoBook, dan RedmiBook 15 (semuanya i3, RAM 8 GB, SSD 256 GB), Acer Aspire 5 (i5, RAM 8 GB, SSD 256 GB), serta MacBook Air M1 (RAM 8 GB). Tidak ada unit ber-RAM 16 GB, jadi bila platformmu mewajibkan 1080p multi-adegan dengan rekomendasi 16 GB, jujur saja: sewa bukan jawabannya dan kamu perlu perangkat lain. Untuk peran pemantau, HP 14s sudah masuk akal karena tugasnya ringan. Untuk operator 720p satu kamera, Acer Aspire 5 i5 adalah kandidat paling kuat dari daftar ini, sedangkan i3 bisa dicoba hanya setelah lulus tes beban di bagian berikutnya. MacBook Air M1 relevan bila alat siaranmu mendukung macOS. Selalu konfirmasi ketersediaan unit lewat WhatsApp sebelum menyusun jadwal."
+    },
+    {
+      "h": "Tes Beban 30 Menit: Cara Membuktikan Laptop Sanggup",
+      "p": "Daripada menebak, ukur. Lakukan siaran uji sebelum hari kampanye, idealnya sehari sebelumnya. Langkah pertama, siapkan kondisi sebenarnya: kamera tersambung, overlay harga aktif, musik berjalan, dan semua tab kerja yang biasa kamu buka sudah terbuka. Langkah kedua, buka panel Stats di OBS dan catat angka skipped frames, missed frames, dan dropped frames. Langkah ketiga, buka Task Manager di Windows atau Activity Monitor di macOS dan perhatikan pemakaian CPU serta memori selama setengah jam. Langkah keempat, pindah adegan beberapa kali dan nyalakan layar dua sebentar untuk melihat apakah penurunan terjadi saat beban naik. Bila frame yang terlewat atau terbuang terus bertambah, turunkan resolusi atau frame rate, tutup tab yang tidak perlu, atau gunakan Auto Configuration Wizard di menu Tools OBS sebagai titik awal. Jika setelah itu masih tersendat, laptop itu memang bukan unit yang tepat, dan kamu mengetahuinya sebelum jam tayang."
+    },
+    {
+      "h": "Hitung Biaya: Sewa per Jam Tayang, Bukan per Hari",
+      "p": "Cara adil membandingkan opsi adalah menghitung biaya per jam siaran. Rumusnya: harga sewa dibagi total jam live selama masa sewa. Pakai tarif resmi Acer Aspire 5: Rp175.000 per hari, Rp1.100.000 per minggu, dan Rp3.000.000 per bulan. Contoh rekaan: tiga hari kampanye dengan live dua jam per hari berarti tiga hari dikali Rp175.000 sama dengan Rp525.000 untuk enam jam tayang. Bila live dua jam setiap hari selama tujuh hari, tarif mingguan Rp1.100.000 lebih murah daripada tujuh hari harian yang berjumlah Rp1.225.000. Bila live dua jam setiap hari selama sebulan, ada 60 jam tayang, sehingga tarif bulanan Rp3.000.000 setara Rp50.000 per jam tayang. Angka turunan ini hasil hitungan sederhana dari tarif di atas, bukan penawaran baru. Bandingkan dengan target omzet yang kamu tetapkan sendiri, lalu tentukan apakah biaya per jam itu masuk akal untuk usahamu."
+    },
+    {
+      "h": "Daftar Periksa H-1 Sebelum Jam Tayang",
+      "p": "Berikut daftar periksa yang bisa dicetak. Satu, charger terpasang dan stopkontak tidak berbagi dengan alat berdaya besar; siaran dua jam sambil mengisi daya lebih aman daripada mengandalkan baterai. Dua, mikrofon dan kamera dicoba di aplikasi yang sama dengan yang dipakai saat tayang, bukan hanya di aplikasi kamera bawaan. Tiga, mode hemat daya dimatikan dan notifikasi dibisukan agar tidak muncul di layar saat siaran. Empat, pembaruan sistem ditunda sampai selesai kampanye. Lima, kecepatan unggah dites di titik duduk yang akan dipakai, bukan di ruangan lain. Enam, akun platform sudah masuk dan verifikasi dua langkah tidak menunggu kode yang terkirim ke ponsel yang sedang dipakai untuk siaran. Tujuh, cadangan: ponsel dengan kuota data siap dijadikan hotspot dan satu orang tahu urutan berpindah. Delapan, file overlay, daftar harga, dan musik sudah tersimpan lokal agar tidak bergantung pada tautan yang bisa gagal dimuat."
+    },
+    {
+      "h": "Kapan Sewa Masuk Akal, Kapan Lebih Baik Beli",
+      "p": "Sewa masuk akal bila kebutuhanmu musiman: kampanye tanggal kembar seperti 12.12, uji coba apakah live shopping cocok untuk produkmu, atau pengganti sementara ketika laptop utama diservis. Dalam tiga situasi itu, tarif harian atau mingguan mengubah biaya tetap menjadi biaya variabel yang mengikuti jadwal siarmu. Sebaliknya, bila kamu live setiap hari lebih dari beberapa bulan dengan target 1080p multi-adegan, membeli perangkat yang spesifikasinya sengaja dipilih untuk streaming biasanya lebih tepat, karena kebutuhanmu sudah menembus unit yang tersedia untuk disewa. Jalan tengahnya: sewa selama satu sampai dua minggu pertama sebagai uji nyata, catat hasil tes beban dan jam tayang, lalu putuskan pembelian dengan data milikmu sendiri. Untuk perbandingan lebih rinci antara membeli dan menyewa, tarif bulanan dan titik impasnya sudah dibahas di halaman sewa bulanan Techpora."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh laptop untuk uji siaran atau kampanye 12.12?",
+    "body": "Chat Techpora lewat WhatsApp, sebutkan peran siaranmu, jumlah jam tayang, dan tanggal kampanye. Kami bantu cek unit yang tersedia dan diantar ke Jakarta, Bekasi, Depok, atau Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya admin live shopping dan ingin sewa laptop untuk siaran. Peran saya: [pemantau/operator 720p]. Rencana live [tanggal] selama [jumlah] jam per hari. Unit apa yang cocok dan tersedia?",
+    "internalPath": "/sewa-laptop-harian-jakarta",
+    "internalLabel": "Lihat sewa laptop harian Jakarta"
+  },
+  "related": [
+    "ram-8gb-atau-16gb-untuk-laptop-kerja-kuliah",
+    "baca-kode-prosesor-laptop-i3-i5-i7",
+    "titik-impas-sewa-laptop-bulanan-jakarta"
+  ],
+  "keywords": "laptop untuk live shopping, spesifikasi laptop live streaming, laptop admin live shopping, sewa laptop live shopping, OBS Studio laptop",
+  "contextLinks": [
+    {
+      "section": 5,
+      "anchor": "tarif resmi Acer Aspire 5",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "tarif bulanan dan titik impasnya",
+      "to": "/sewa-laptop-jakarta-bulanan"
+    },
+    {
+      "section": 3,
+      "anchor": "Unit laptop di Techpora",
+      "to": "/sewa-laptop-jakarta"
+    }
+  ]
+}

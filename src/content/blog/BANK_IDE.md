@@ -12,7 +12,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Charger laptop hilang saat dinas di Jakarta: opsi darurat yang realistis — panduan cepat — sore Senin
 
 ## Profesi & aktivitas spesifik
-- [ ] Laptop untuk admin live shopping: spesifikasi minimum OBS/streaming dan setup 2 layar — pagi Kamis
+- [x] Laptop untuk admin live shopping: spesifikasi minimum OBS/streaming dan setup 2 layar — pagi Kamis (terbit sore Senin 7 Des 2026: laptop-admin-live-shopping-tes-beban-biaya)
 - [ ] Fotografer pernikahan butuh laptop cadangan untuk tethering & backup kartu memori — sore Senin
 - [ ] Panitia pernikahan/syukuran: menyiapkan slideshow dan proyektor tanpa drama — sore Sabtu
 - [ ] Musim lapor SPT Tahunan: kebutuhan laptop & printer untuk staf pajak dan UMKM — cek tenggat resmi — pagi Minggu
@@ -38,3 +38,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Rawamangun–UNJ: titik print, coworking, dan tempat kerja dekat kampus (cek data terbaru) — pagi Senin
 
 ## Ide baru
+- [ ] Operator proyektor di gereja/masjid/aula RT: cek lumens vs ukuran ruang dan jam terang — daftar periksa 10 menit sebelum acara — sore Rabu
+- [ ] Laptop untuk analisis data mahasiswa (Excel besar, SPSS, Python): kapan RAM 8 GB mulai tersendat dan tes sederhananya — sore Senin
