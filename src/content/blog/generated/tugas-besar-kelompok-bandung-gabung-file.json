@@ -1,0 +1,63 @@
+{
+  "slug": "tugas-besar-kelompok-bandung-gabung-file",
+  "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau",
+  "description": "Kerja kelompok antara Dago, Jatinangor, dan Dayeuhkolot? Pakai aturan nama file, tabel pemilik bagian, dan jadwal H-5 agar penggabungan tugas besar rapi.",
+  "category": "Lokasi",
+  "date": "2026-12-08",
+  "readMinutes": 6,
+  "intro": "Cara paling aman menggabungkan tugas besar adalah menyepakati tiga hal sebelum ada yang mulai mengetik: satu dokumen induk, satu pemilik untuk setiap bagian, dan satu jam batas setor sebelum tenggat asli. Ini penting bagi kelompok di Bandung yang anggotanya tersebar dan tidak selalu bisa berkumpul. Di bawah ada tabel pembagian, pola nama file, jadwal H-5 sampai hari pengumpulan, dan cara menyelamatkan dokumen yang terlanjur bercabang.",
+  "sections": [
+    {
+      "h": "Kenapa Penggabungan Sering Jadi Bagian Paling Berat",
+      "p": "Banyak kelompok membagi bab dengan rapi, lalu baru memikirkan penggabungan pada malam terakhir. Saat itulah masalah muncul bersamaan: ukuran huruf berbeda, nomor gambar kembar, daftar pustaka dobel, dan dua orang ternyata menyunting salinan lama. Di Bandung, jarak membuat kumpul dadakan makin sulit. Satu kelompok bisa terdiri dari anggota yang kos di sekitar Dago, kuliah di Jatinangor, atau tinggal dekat Dayeuhkolot, dan perjalanan antartitik itu pada sore hujan memakan waktu yang seharusnya dipakai mengerjakan. Karena itu anggaplah kelompokmu bekerja jarak jauh sejak awal, meskipun semuanya satu kota. Pertemuan tatap muka cukup untuk memutuskan isi dan membagi tugas. Penyusunan dokumennya harus bisa berjalan tanpa siapa pun menunggu flashdisk berpindah tangan, dan setiap anggota bisa melihat posisi terbaru kapan saja dari tempatnya masing-masing."
+    },
+    {
+      "h": "Rapat 20 Menit Pertama: Isi Tabel Pemilik Bagian",
+      "p": "Sebelum bubar dari pertemuan pertama, buat tabel dengan lima kolom: bagian, pemilik, pemeriksa, bahan yang dibutuhkan dari orang lain, dan jam setor. Setiap bagian hanya punya satu pemilik, bukan dua. Pemeriksa adalah anggota lain yang membaca hasilnya sekali, sehingga kesalahan tidak baru ketahuan di depan dosen. Kolom bahan sering dilupakan padahal paling menentukan: penulis pembahasan tidak bisa bergerak jika pengolah data belum menyerahkan tabel. Sebagai contoh untuk empat orang, A memegang pendahuluan dan teori, B metode dan pengambilan data, C pengolahan serta grafik, D pembahasan dan kesimpulan. Tunjuk juga satu penjaga dokumen induk yang berhak mengatur format, daftar isi, dan daftar pustaka. Ia bukan orang yang mengerjakan semuanya, melainkan orang yang menjaga bentuk akhirnya. Foto tabel itu atau salin ke folder bersama agar tidak tenggelam di obrolan grup."
+    },
+    {
+      "h": "Satu Dokumen Induk atau File Terpisah?",
+      "p": "Pilih dokumen daring bersama, seperti Google Docs atau Word di OneDrive, jika laporanmu sebagian besar teks dan semua anggota punya koneksi yang cukup stabil. Perubahan terlihat langsung dan tidak ada salinan yang tertinggal. Pilih file terpisah per bab jika dokumennya berat, memakai persamaan atau penomoran yang rumit, atau dosen mewajibkan templat Word tertentu yang bisa bergeser ketika dibuka di editor lain. Jalan tengahnya, tulis draf di dokumen daring, lalu pindahkan ke templat resmi satu kali saja oleh penjaga dokumen. Apa pun pilihannya, tetapkan sejak awal dan tulis di grup. Kekacauan biasanya lahir dari campuran keduanya: tiga orang menulis di dokumen bersama, satu orang mengirim lampiran di obrolan, dan tidak ada yang tahu versi mana yang paling baru."
+    },
+    {
+      "h": "Pola Nama File yang Tidak Membingungkan",
+      "p": "Hindari nama seperti \"final\", \"final banget\", atau \"revisi fix 2\". Gunakan pola tetap: kode mata kuliah, bagian, inisial, tanggal terbalik, dan jam. Contohnya TB-STAT_bab3_RA_1210_2100.docx berarti bab tiga milik RA, disimpan 10 Desember pukul 21.00. Karena bulan dan tanggal ditulis lebih dulu, file otomatis berurutan saat disortir menurut nama dalam satu tahun. Simpan semuanya di satu folder bersama berisi empat subfolder: 01-bahan, 02-draf-per-bab, 03-induk, dan 04-kirim. Hanya penjaga dokumen yang menaruh file di folder induk. Folder kirim diisi paling akhir, berisi PDF dan lampiran yang benar-benar akan diunggah. Di Google Docs, beri nama pada versi penting lewat menu riwayat versi, misalnya \"sebelum gabung bab 4\", agar mudah kembali jika ada paragraf terhapus."
+    },
+    {
+      "h": "Jadwal H-5 sampai Hari Pengumpulan",
+      "p": "Hitung mundur dari tenggat resmi. H-5: semua data dan referensi masuk folder bahan, tidak ada lagi pencarian topik. H-4: draf kasar tiap bagian disetor, boleh jelek asalkan lengkap. H-3: pemeriksa membaca dan meninggalkan komentar, bukan langsung mengubah kalimat orang. H-2: pemilik memperbaiki, lalu penjaga dokumen menggabungkan. H-1: satu sesi baca penuh bersama, bisa lewat panggilan video, dilanjutkan ekspor PDF. Hari H hanya untuk mengunggah dan mengecek ulang. Buat jam setor internal, misalnya pukul 20.00, supaya masih ada malam untuk mengatasi kejutan. Jika waktumu tinggal dua hari, jangan buang tahap baca penuh; yang dipangkas adalah tambahan isi. Laporan yang sedikit lebih ringkas tetapi konsisten lebih mudah dipertanggungjawabkan daripada laporan panjang yang saling bertabrakan."
+    },
+    {
+      "h": "Kalau Dokumen Sudah Telanjur Bercabang",
+      "p": "Jangan menyalin tempel sambil menebak. Di Microsoft Word versi desktop, buka tab Review, pilih Compare, lalu Combine. Masukkan file asli dan file hasil suntingan, kemudian Word menampilkan perbedaannya sebagai perubahan terlacak yang bisa diterima atau ditolak satu per satu. Jika ada tiga versi, gabungkan dua dulu, simpan, baru tambahkan yang ketiga. Sebelum melakukannya, salin semua file ke folder cadangan agar kamu selalu bisa mengulang. Setelah isi beres, rapikan berurutan: terapkan Styles untuk judul, sisipkan ulang daftar isi, cek nomor tabel dan gambar, lalu cocokkan setiap sitasi dengan daftar pustaka. Terakhir, buka PDF hasil ekspor dan periksa halaman demi halaman. Tabel yang terpotong atau grafik yang bergeser sering hanya terlihat di PDF, bukan di layar penyuntingan."
+    },
+    {
+      "h": "Checklist 10 Menit Sebelum Klik Unggah",
+      "p": "Gunakan daftar ini dan bacakan keras-keras saat panggilan terakhir. Nama dan nomor induk semua anggota sudah benar. Judul di sampul sama dengan judul di portal. Daftar isi sudah diperbarui. Tidak ada komentar atau perubahan terlacak yang tertinggal. Nomor halaman berurutan. Lampiran disebut di teks dan filenya ikut. Format serta batas ukuran sesuai instruksi dosen. PDF bisa dibuka di perangkat lain. Satu orang mengunggah, satu orang lain memeriksa bukti kirim, lalu tangkapan layarnya dibagikan ke grup. Simpan paket akhir di folder bersama dan di laptop minimal satu anggota. Prinsip salinan ganda ini sama dengan kebiasaan menjaga file skripsi, dan akan terasa gunanya jika dosen meminta file ulang beberapa minggu kemudian."
+    },
+    {
+      "h": "Saat Laptop Salah Satu Anggota Tumbang",
+      "p": "Karena dokumen ada di folder bersama, laptop rusak tidak otomatis berarti bagian itu hilang. Langkah pertama, anggota tersebut masuk dari perangkat lain dan mengecek apa yang terakhir tersinkron. Kedua, alihkan pekerjaan yang butuh software khusus ke anggota yang sudah memasangnya, dan beri ia tugas pemeriksaan sebagai gantinya. Ketiga, bila tidak ada perangkat pinjaman, sewa sementara bisa menutup celahnya. Techpora melayani Bandung dengan patokan Stasiun Bandung, bisa ambil sendiri atau minta antar di area Bandung; HP 14s mulai Rp79.000 per hari. Pastikan dulu aplikasi yang diwajibkan mata kuliahmu bisa dipakai di unit tersebut, dan tanyakan ketersediaan serta syarat lewat WhatsApp. Setelah selesai, keluarkan semua akunmu sebelum unit dikembalikan."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Tumbang di Minggu Tugas Besar?",
+    "body": "Kirim lokasi di Bandung, tanggal pakai, dan aplikasi yang kamu butuhkan lewat WhatsApp 0821-7798-4041. Admin Techpora akan mengecek ketersediaan unit dan menjelaskan syaratnya.",
+    "waMessage": "Halo Techpora, saya di Bandung dan butuh laptop untuk tugas kelompok. Tanggal: ... Lokasi: ... Aplikasi: ...",
+    "internalPath": "/sewa-laptop-bandung",
+    "internalLabel": "Lihat sewa laptop Bandung"
+  },
+  "related": [
+    "backup-file-skripsi-aturan-3-2-1",
+    "nugas-di-bandung-saat-hujan-isi-tas-laptop-aman",
+    "format-skripsi-word-daftar-isi-nomor-halaman"
+  ],
+  "keywords": "tugas besar kelompok, kerja kelompok mahasiswa bandung, cara menggabungkan file word, pembagian tugas kelompok, nama file tugas kuliah",
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "Techpora melayani Bandung",
+      "to": "/sewa-laptop-bandung"
+    }
+  ]
+}

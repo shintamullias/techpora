@@ -42,3 +42,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Laptop untuk analisis data mahasiswa (Excel besar, SPSS, Python): kapan RAM 8 GB mulai tersendat dan tes sederhananya — sore Senin
 - [ ] Terima laptop sore atau pagi? Pola jam ambil pesanan laptop (bukan kategori lain) dan dampaknya ke hitungan 24 jam — pagi Selasa
 - [ ] Butuh laptop hanya Senin–Jumat selama 3 minggu: bandingkan 3x mingguan, bulanan, dan harian putus-sambung beserta ongkos antar bolak-balik — pagi Selasa
+- [x] Tugas besar kelompok di Bandung: menggabungkan file tanpa kacau — tabel pemilik bagian, pola nama file, jadwal H-5 — sore Selasa (terbit 8 Des 2026: tugas-besar-kelompok-bandung-gabung-file)
+- [ ] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa
+- [ ] Kuota habis saat unggah tugas: hitung lama unggah dari ukuran file dan kecepatan, plus cara mengecilkan PDF dan video — sore Jumat
