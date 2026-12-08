@@ -22,7 +22,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 
 ## Data Techpora (hitung dari Supabase, agregat & anonim)
 - [ ] Kapan orang paling banyak menyewa laptop? Pola hari & jam ambil dari data pesanan Techpora — sore Minggu
-- [ ] Harian atau bulanan? Durasi sewa yang paling sering dipilih pelanggan Techpora dan alasannya — pagi Selasa
+- [x] Harian atau bulanan? Durasi sewa yang paling sering dipilih pelanggan Techpora dan alasannya — pagi Selasa (terbit 8 Des 2026: 104-pesanan-lama-sewa-laptop-harian; tanpa klaim alasan karena tidak tercatat)
 - [ ] Unit apa yang paling sering disewa mahasiswa vs pekerja? (kategori, bukan nama) — pagi Jumat
 
 ## Musiman & kalender (verifikasi tanggal)
@@ -40,3 +40,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 ## Ide baru
 - [ ] Operator proyektor di gereja/masjid/aula RT: cek lumens vs ukuran ruang dan jam terang — daftar periksa 10 menit sebelum acara — sore Rabu
 - [ ] Laptop untuk analisis data mahasiswa (Excel besar, SPSS, Python): kapan RAM 8 GB mulai tersendat dan tes sederhananya — sore Senin
+- [ ] Terima laptop sore atau pagi? Pola jam ambil pesanan laptop (bukan kategori lain) dan dampaknya ke hitungan 24 jam — pagi Selasa
+- [ ] Butuh laptop hanya Senin–Jumat selama 3 minggu: bandingkan 3x mingguan, bulanan, dan harian putus-sambung beserta ongkos antar bolak-balik — pagi Selasa
