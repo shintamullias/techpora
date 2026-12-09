@@ -27,7 +27,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 
 ## Musiman & kalender (verifikasi tanggal)
 - [ ] Checklist laptop & printer untuk usaha hampers/PO Lebaran 2027 — sore Minggu
-- [ ] Nobar & acara RT pakai proyektor: lumens, layar, dan jarak yang pas — sore Rabu
+- [x] Nobar & acara RT pakai proyektor: lumens, layar, dan jarak yang pas — sore Rabu (terbit pagi Rabu 9 Des 2026: jarak-proyektor-ke-layar-sewa-jakarta; fokus jarak & ukuran layar)
 - [ ] Persiapan perangkat untuk pameran di JIExpo/ICE BSD: booth interaktif, laptop, layar — pagi Sabtu
 - [ ] Awal semester genap: laptop apa yang cukup untuk tiap jurusan (teknik, desain, akuntansi, hukum) — sore Senin
 - [ ] Laptop lama tidak kuat aplikasi terbaru: tanda-tanda dan kapan lebih hemat sewa sementara — sore Kamis
@@ -45,3 +45,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Tugas besar kelompok di Bandung: menggabungkan file tanpa kacau — tabel pemilik bagian, pola nama file, jadwal H-5 — sore Selasa (terbit 8 Des 2026: tugas-besar-kelompok-bandung-gabung-file)
 - [ ] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa
 - [ ] Kuota habis saat unggah tugas: hitung lama unggah dari ukuran file dan kecepatan, plus cara mengecilkan PDF dan video — sore Jumat
+- [ ] Teks lagu dan susunan acara di proyektor 4:3: ukuran huruf minimum diuji dari kursi paling belakang, templat slide siap salin — sore Rabu
+- [ ] Printer untuk kartu nama meja dan sertifikat acara akhir tahun: hitung jumlah lembar, waktu cetak dari uji 5 lembar, dan cadangan kertas tebal — pagi Rabu (giliran printer)
