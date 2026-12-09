@@ -1,0 +1,75 @@
+{
+  "slug": "cetak-sertifikat-kartu-meja-printer-acara",
+  "title": "Cetak 150 Sertifikat Sendiri: Waktu, Kertas, Margin",
+  "description": "Mau cetak 150 sertifikat dan kartu nama meja sendiri? Hitung lembar, margin 3 mm, waktu cetak dari uji 5 lembar, serta jadwal H-3 sebelum acara.",
+  "category": "Event",
+  "date": "2026-12-09",
+  "readMinutes": 6,
+  "intro": "Untuk mencetak 150 sertifikat dan kartu nama meja sendiri, hitung dulu jumlah lembar (penerima ditambah cadangan sepuluh persen), pahami margin minimum printer inkjet rumahan, lalu uji lima lembar dengan stopwatch. Hasil uji itulah yang menentukan berapa lama waktu cetak sebenarnya, bukan angka di brosur. Artikel ini memberi rumus, contoh hitungan, langkah mail merge di Word, dan jadwal H-3 sampai hari acara untuk panitia seminar, gathering, atau perayaan akhir tahun.",
+  "sections": [
+    {
+      "h": "Latar Sertifikat Terpotong: Soal Margin 3 mm",
+      "p": "Keluhan paling sering saat mencetak sertifikat bukan tinta, melainkan latar berwarna yang tidak sampai ke tepi kertas. Penyebabnya ada di spesifikasi. Halaman produk Epson L3210 menyebut cetak tanpa tepi hanya sampai ukuran 4R (4 x 6 inci), sedangkan untuk ukuran lain margin minimumnya 3 mm. Artinya, sertifikat A4 dengan bingkai atau latar penuh akan punya pinggiran putih tipis, atau tepinya terpotong bila file tidak disesuaikan. Solusinya ada di desain, bukan di printer: buat area penting dan bingkai berjarak minimal 5 mm dari tepi kertas, dan jangan memakai latar warna tua sampai ke ujung. Kalau memang ingin gambar sampai tepi, cetak pada kertas lebih besar lalu potong, atau serahkan ke percetakan. Cek juga pengaturan 'Actual size' atau skala 100 persen di dialog cetak; opsi 'Fit to page' diam-diam mengecilkan isi dan menggeser tata letak."
+    },
+    {
+      "h": "Hitung Jumlah Lembar Sebelum Membeli Kertas",
+      "p": "Rumusnya sederhana: lembar sertifikat = peserta + pembicara dan panitia yang akan menerima + cadangan. Untuk cadangan, aturan praktis kami sepuluh persen, dibulatkan ke atas, karena salah ketik nama dan lembar tercoreng hampir selalu terjadi. Sebagai contoh (angka rekaan untuk latihan, bukan data acara nyata): 120 peserta ditambah 15 pembicara dan panitia menjadi 135 penerima. Sepuluh persennya 13,5, dibulatkan 14, sehingga total 149 lembar. Bulatkan jadi 150 lembar dan beli paket kertas sekaligus, karena kertas dengan gramatur sama dari toko berbeda bisa terasa lain dan membuat hasil tidak seragam. Untuk kartu nama meja, hitungannya lain karena satu lembar memuat beberapa kartu, dibahas di bagian berikutnya. Catat juga dua hal terpisah: jumlah lembar untuk uji coba, minimal lima, dan jumlah kertas tebal yang benar-benar diperlukan. Jangan mencampur kertas uji dan kertas final di satu tumpukan."
+    },
+    {
+      "h": "Kartu Nama Meja: Muat Berapa per Lembar A4?",
+      "p": "Kita hitung dengan angka nyata. Kertas A4 berukuran 210 x 297 mm. Dengan margin minimum 3 mm di tiap sisi, area cetaknya sekitar 204 x 291 mm. Misalkan kartu meja berdiri dibuat dari potongan 20 x 6 cm yang dilipat dua menjadi kartu 10 x 6 cm. Lebar 20 cm masuk ke lebar 20,4 cm, sehingga satu baris cukup satu kartu. Tinggi 6 cm masuk empat kali (240 mm) dari 291 mm, sedangkan lima baris butuh 300 mm dan tidak muat. Hasilnya empat kartu per lembar. Untuk 96 tamu, butuh 24 lembar, ditambah cadangan sepuluh persen menjadi sekitar 27 lembar. Sisakan jarak potong 2 sampai 3 mm antarbaris dan tambahkan garis lipat tipis di tengah kartu. Kalau kartu ingin lebih besar, hitung ulang dengan cara sama; jangan menebak. Ukuran contoh ini bisa kamu ganti sesuai desain panitia."
+    },
+    {
+      "h": "Nama Otomatis dengan Mail Merge di Word",
+      "p": "Mengetik 150 nama satu per satu hampir pasti melahirkan salah ketik. Pakai mail merge. Langkahnya: simpan daftar nama di Excel dengan satu kolom bertajuk Nama dan satu kolom Peran jika diperlukan. Di Word, buka tab Mailings (Surat Menyurat), pilih Select Recipients, lalu Use an Existing List dan tunjuk file Excel tadi. Letakkan kursor di tempat nama pada desain sertifikat, klik Insert Merge Field, pilih Nama. Gunakan Preview Results untuk melihat nama berganti satu per satu, dan periksa nama terpanjang: apakah turun baris atau menabrak ornamen. Untuk kartu meja empat baris, buat tabel empat baris, sisipkan field Nama di baris pertama, lalu di baris berikutnya taruh aturan Next Record sebelum field Nama. Terakhir, Finish and Merge lalu pilih Edit Individual Documents agar kamu bisa mengecek hasil gabungan sebelum mencetak. Simpan juga satu salinan PDF sebagai cadangan jika laptop bermasalah."
+    },
+    {
+      "h": "Uji 5 Lembar: Waktu, Kering, dan Tahan Gosok",
+      "p": "Jangan langsung mencetak seratus lembar. Cetak lima lembar terlebih dahulu dengan pengaturan final, lalu lakukan empat pemeriksaan. Satu, hidupkan stopwatch dan catat total waktu lima lembar. Dua, periksa warna dan teks kecil seperti tanda tangan atau tanggal: apakah ada garis horizontal atau warna yang pudar. Tiga, tunggu sepuluh menit, lalu gosok teks dengan jari bersih di bagian pinggir; tinta yang melebar menandakan kertas kurang cocok atau kurang kering. Empat, teteskan sedikit air di sudut lembar uji yang tidak dipakai; sertifikat yang akan dipegang banyak tangan sebaiknya tidak luntur. Halaman penuh warna bisa lebih lambat daripada angka brosur, yang dihitung dengan uji standar pabrikan. Karena itu, hasil ujimu lebih jujur daripada angka spesifikasi. Catat hasilnya di kertas kecil agar keputusan menambah waktu atau mengganti kertas tidak berdasarkan perasaan."
+    },
+    {
+      "h": "Berapa Lama Mencetak 150 Lembar?",
+      "p": "Mulai dari angka resmi dulu. Halaman produk Epson L3210 mencantumkan kecepatan ISO A4 hingga 10 gambar per menit hitam putih dan 5 gambar per menit warna. Sertifikat berwarna berarti 12 detik per lembar secara teori, jadi 150 lembar sekitar 30 menit. Itu batas terbaik, bukan janji. Cara memakai hasil ujimu: bagi total waktu uji dengan lima untuk mendapat waktu per lembar, lalu kalikan jumlah lembar. Contoh: jika lima lembar memakan 1 menit 20 detik (80 detik), maka 150 lembar butuh sekitar 40 menit. Tambahkan waktu mengisi kertas, karena nampan unit itu menurut halaman yang sama memuat sampai 100 lembar kertas biasa 80 g/m2, jadi 150 lembar perlu dua kali isi. Kertas tebal biasanya muat lebih sedikit; isi sedikit demi sedikit saja. Kalau waktu totalnya mendekati tenggat, bagi pekerjaan menjadi dua sesi, malam sebelum acara dan pagi hari."
+    },
+    {
+      "h": "Jadwal H-3 sampai Hari Acara, dan Hitungan Biayanya",
+      "p": "Susun mundur dari hari acara. H-3: desain final dan data nama dikunci, panitia lain memeriksa ejaan. H-2: printer tiba, uji lima lembar, cetak seluruh sertifikat. H-1: cetak kartu meja, cetak cadangan sepuluh persen, simpan semuanya di map tertutup. Hari H: bawa PDF di flashdisk dan ponsel untuk jaga-jaga. Jika perlu printer hanya untuk kebutuhan ini, sewa tiga hari dari H-2 sampai hari acara sudah cukup. Di daftar harga Techpora, Epson L3210 Rp100.000 per hari, sehingga tiga hari 3 x Rp100.000. Paket mingguannya Rp500.000, baru lebih murah bila kamu memakainya lebih dari lima hari. HP Smart Tank 215 Rp125.000 per hari. Kedua unit itu bisa print, scan, dan copy, jadi daftar hadir yang ditulis tangan bisa langsung dipindai. Antar ke Jakarta, Bekasi, Depok, dan Tangerang, biaya antar menyesuaikan jarak. Detail ketersediaan dan syarat dikonfirmasi lewat WhatsApp."
+    },
+    {
+      "h": "Enam Kesalahan yang Paling Bikin Panik",
+      "p": "Pertama, mencetak sebelum nama diperiksa orang kedua. Kedua, memakai kertas yang belum diuji, padahal satu merek bisa meresap lebih cepat dari yang lain. Ketiga, menumpuk lembar basah, sehingga tinta berpindah ke lembar di atasnya; tebar dulu sampai kering. Keempat, memakai mode draft untuk hasil final, yang cepat tetapi warnanya pucat. Kelima, lupa memeriksa ukuran kertas di dialog cetak sehingga printer memotong tepi. Keenam, tidak punya jalur cadangan, misalnya file PDF dan alamat tempat cetak terdekat. Kalau kamu belum punya printer atau unitmu bermasalah, sewa harian lebih tenang daripada berebut antrean di H-1. Panduan lain di blog ini membantu mengurai penyebab printer yang menolak mencetak dan cara menghemat tinta tank. Satu catatan terakhir untuk laptop yang menjalankan mail merge: pastikan Word dan Excel tersedia di perangkat yang kamu pakai, dan tanyakan ke admin lebih dulu bila memakai unit sewa."
+    }
+  ],
+  "cta": {
+    "heading": "Cek Printer untuk Acaramu",
+    "body": "Kirim tanggal acara, jumlah lembar yang akan dicetak, dan alamat antar lewat WhatsApp 0821-7798-4041 untuk cek stok printer. Detail syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa printer untuk cetak sertifikat. Tanggal acara: ... Jumlah lembar: ... Ukuran kertas: ... Alamat antar: ...",
+    "internalPath": "/sewa-printer-jakarta",
+    "internalLabel": "Lihat halaman sewa printer Jakarta"
+  },
+  "related": [
+    "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+    "hemat-tinta-printer-tank-7-kebiasaan-boros",
+    "printer-tidak-mau-mencetak-diagnosis-per-gejala"
+  ],
+  "keywords": [
+    "cetak sertifikat sendiri",
+    "kartu nama meja acara",
+    "mail merge sertifikat word",
+    "printer untuk acara akhir tahun",
+    "margin printer inkjet",
+    "waktu cetak sertifikat"
+  ],
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "Antar ke Jakarta, Bekasi, Depok, dan Tangerang",
+      "to": "/sewa-laptop-event-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "HP Smart Tank 215",
+      "to": "/sewa-printer-jakarta"
+    }
+  ]
+}

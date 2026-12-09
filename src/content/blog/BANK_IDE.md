@@ -46,4 +46,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa
 - [ ] Kuota habis saat unggah tugas: hitung lama unggah dari ukuran file dan kecepatan, plus cara mengecilkan PDF dan video — sore Jumat
 - [ ] Teks lagu dan susunan acara di proyektor 4:3: ukuran huruf minimum diuji dari kursi paling belakang, templat slide siap salin — sore Rabu
-- [ ] Printer untuk kartu nama meja dan sertifikat acara akhir tahun: hitung jumlah lembar, waktu cetak dari uji 5 lembar, dan cadangan kertas tebal — pagi Rabu (giliran printer)
+- [x] Printer untuk kartu nama meja dan sertifikat acara akhir tahun: hitung jumlah lembar, waktu cetak dari uji 5 lembar, dan cadangan kertas tebal — pagi Rabu (giliran printer) (terbit sore Rabu 9 Des 2026: cetak-sertifikat-kartu-meja-printer-acara)
+- [ ] Cetak undangan dan name tag tamu dari daftar Excel: tata letak label per lembar A4, uji geser posisi, dan cadangan jika printer menolak kertas label — sore Rabu
+- [ ] Scan tumpukan dokumen untuk laporan akhir tahun atau arsip RT: urutan scan, resolusi cukup, penamaan file, dan menggabung jadi satu PDF — sore Rabu
