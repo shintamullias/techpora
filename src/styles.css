@@ -209,3 +209,19 @@
   .adm input, .adm select, .adm textarea { font-size: 16px; }
   .adm main { overflow-x: clip; }
 }
+
+/* ===== Beranda (redesign Des 2026): label sewa ===== */
+@font-face { font-family: "Bricolage Grotesque"; src: url("/fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+.tp-home {
+  --tp-blue: #1e6feb; --tp-navy: #0b1f3a; --tp-cyan: #22c3e6; --tp-paper: #f3f6fa; --tp-line: #d9e1ec; --tp-mute: #50607a;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--tp-navy); background: #fff;
+}
+.tp-home .tp-display { font-family: "Bricolage Grotesque", "Plus Jakarta Sans", sans-serif; font-optical-sizing: auto; letter-spacing: -0.035em; }
+.tp-home :focus-visible { outline: 3px solid var(--tp-cyan); outline-offset: 3px; border-radius: 6px; }
+.tp-tag { transform-origin: 50% 0; transform: rotate(-9deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .tp-tag { animation: tp-swing 1.6s cubic-bezier(.3,1.6,.5,1) .35s both; }
+  @keyframes tp-swing { 0% { transform: rotate(18deg); opacity: 0 } 25% { opacity: 1 } 100% { transform: rotate(-9deg); opacity: 1 } }
+}
+.tp-outline-num { -webkit-text-stroke: 1.5px var(--tp-blue); color: transparent; }
