@@ -570,75 +570,74 @@ function Index() {
     { id: "proyektor", label: "Proyektor", icon: ProjectorIcon },
   ];
 
-  const unitCount = products.length;
-  const startPrice =
-    products
-      .filter((p) => p.category === "Laptop")
-      .map((p) => p.daily)
-      .sort((a, b) => parseInt(a.replace(/\D/g, "")) - parseInt(b.replace(/\D/g, "")))[0] ||
-    "Rp79.000";
-  const catCopy: Record<Category, { h: string; p: string }> = {
-    Laptop: {
-      h: "untuk kuliah, kerja, dan acara",
-      p: "Dari HP 14s untuk tugas harian sampai MacBook untuk desain dan editing. Semua sudah dicek sebelum diserahkan.",
-    },
-    Printer: {
-      h: "untuk ujian, kantor, dan acara",
-      p: "Print, scan, dan copy dalam satu unit tinta isi ulang — hemat untuk cetak banyak di tempat.",
-    },
-    Proyektor: {
-      h: "yang tetap terang di ruang rapat",
-      p: "Seminar, presentasi, kelas, sampai nobar. Kabel HDMI ikut dalam paket.",
-    },
-  };
+  const [tab, setTab] = useState<Category>("Laptop");
+  const shown = products.filter((p) => p.category === tab);
+  const toNum = (s: string) => parseInt(s.replace(/\D/g, ""), 10) || 0;
+  const startPrice = Math.min(
+    ...products.filter((p) => p.category === "Laptop").map((p) => toNum(p.daily)),
+  );
+  const rb = (n: number) => `Rp${Math.round(n / 1000)}rb`;
+  const W = "mx-auto max-w-6xl px-5 sm:px-8";
+  const H2 = "tp-display text-[2rem] font-semibold leading-[1.08] sm:text-5xl";
 
   return (
     <div className="tp-home min-h-screen">
       {/* NAV */}
-      <header className="sticky top-0 z-50 w-full border-b border-[var(--tp-line)] bg-white/90 backdrop-blur-xl">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <a href="#beranda" className="flex items-center gap-2">
-            <img src={logoAsset.url} alt="Techpora.id" className="h-12 w-auto" />
+      <header className="sticky top-0 z-50 w-full border-b border-[var(--tp-line)] bg-white/92 backdrop-blur-xl">
+        <div className={`${W} flex h-16 items-center justify-between`}>
+          <a href="#beranda" aria-label="Techpora.id beranda">
+            <img src={logoAsset.url} alt="Techpora.id" className="h-11 w-auto" />
           </a>
-          <nav className="hidden items-center gap-6 lg:flex" aria-label="Navigasi utama">
-            {navLinks.map((l) => (
+          <nav className="hidden items-center gap-7 md:flex" aria-label="Navigasi utama">
+            {[
+              ["#katalog", "Unit & harga"],
+              ["#cara", "Cara sewa"],
+              ["#area", "Area"],
+              ["/blog", "Blog"],
+              ["#faq", "FAQ"],
+            ].map(([h, l]) => (
               <a
-                key={l.href}
-                href={l.href}
-                className="text-sm font-medium text-[var(--tp-mute)] transition-colors hover:text-[var(--tp-blue)]"
+                key={h}
+                href={h}
+                className="text-sm font-medium text-[var(--tp-mute)] hover:text-[var(--tp-navy)]"
               >
-                {l.label}
+                {l}
               </a>
             ))}
           </nav>
-          <div className="hidden lg:block">
-            <button
-              onClick={() => openBooking()}
-              className="inline-flex items-center gap-2 rounded-full bg-[var(--tp-navy)] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[var(--tp-blue)]"
-            >
-              <MessageCircle className="h-4 w-4" />
-              Chat WhatsApp
-            </button>
-          </div>
           <button
-            className="inline-flex h-10 w-10 items-center justify-center rounded-md lg:hidden"
+            onClick={() => openBooking()}
+            className="hidden rounded-full bg-[var(--tp-blue)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--tp-navy)] md:inline-flex"
+          >
+            Chat WhatsApp
+          </button>
+          <button
+            className="inline-flex h-10 w-10 items-center justify-center md:hidden"
             onClick={() => setMenuOpen((v) => !v)}
             aria-label="Buka menu"
+            aria-expanded={menuOpen}
           >
             {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
         {menuOpen && (
-          <div className="border-t border-[var(--tp-line)] bg-white lg:hidden">
-            <div className="mx-auto flex max-w-7xl flex-col px-4 py-3">
-              {navLinks.map((l) => (
+          <div className="border-t border-[var(--tp-line)] bg-white md:hidden">
+            <div className={`${W} flex flex-col py-2`}>
+              {[
+                ["#katalog", "Unit & harga"],
+                ["#cara", "Cara sewa"],
+                ["#area", "Area layanan"],
+                ["/blog", "Blog"],
+                ["#faq", "FAQ"],
+                ["#lokasi", "Lokasi"],
+              ].map(([h, l]) => (
                 <a
-                  key={l.href}
-                  href={l.href}
+                  key={h}
+                  href={h}
                   onClick={() => setMenuOpen(false)}
-                  className="border-b border-[var(--tp-line)] py-3 text-base font-medium last:border-0"
+                  className="border-b border-[var(--tp-line)] py-3.5 text-base font-medium last:border-0"
                 >
-                  {l.label}
+                  {l}
                 </a>
               ))}
               <button
@@ -646,9 +645,8 @@ function Index() {
                   setMenuOpen(false);
                   openBooking();
                 }}
-                className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--tp-blue)] py-3 text-sm font-semibold text-white"
+                className="my-3 rounded-full bg-[var(--tp-blue)] py-3 text-sm font-semibold text-white"
               >
-                <MessageCircle className="h-4 w-4" />
                 Chat WhatsApp
               </button>
             </div>
@@ -657,47 +655,52 @@ function Index() {
       </header>
 
       <main>
-        {/* HERO — bidang biru, judul raksasa, label sewa */}
-        <section id="beranda" className="relative overflow-hidden bg-[var(--tp-blue)] text-white">
-          <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-12 sm:px-6 sm:pt-16 lg:px-8 lg:pb-0 lg:pt-20">
-            <p className="max-w-md text-base font-medium text-white/85 sm:text-lg">
-              Laptop, printer &amp; proyektor siap pakai — harian, mingguan, bulanan.
-            </p>
-            <h1 className="tp-display relative z-10 mt-4 text-[clamp(3.6rem,13.5vw,11.5rem)] font-extrabold leading-[0.84]">
-              Sewa Laptop
-              <span className="block text-[var(--tp-navy)]">Jakarta</span>
-            </h1>
-
-            <div className="relative mt-6 grid gap-8 lg:-mt-24 lg:grid-cols-12 lg:items-end">
-              <div className="relative z-10 lg:col-span-4 lg:pb-16">
-                <p className="max-w-sm text-base leading-relaxed text-white/85">
-                  Untuk mahasiswa, freelancer, kantor, dan acara. Ambil di Rawamangun atau kami
-                  antar ke lokasimu.
-                </p>
-                <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:w-fit lg:flex-col">
-                  <button
-                    onClick={() => openBooking()}
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-semibold text-[var(--tp-navy)] transition-colors hover:bg-[var(--tp-cyan)]"
-                  >
-                    <MessageCircle className="h-5 w-5" />
-                    Cek ketersediaan
-                  </button>
-                  <a
-                    href="#laptop"
-                    className="inline-flex items-center justify-center rounded-full border border-white/40 px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white/10"
-                  >
-                    Lihat unit &amp; harga
-                  </a>
-                </div>
-                <a
-                  href={`tel:${PHONE.replace(/-/g, "")}`}
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-white/80 hover:text-white"
+        {/* HERO */}
+        <section id="beranda" className="pb-16 pt-10 sm:pb-24 sm:pt-16">
+          <div className={`${W} grid items-center gap-10 lg:grid-cols-[1fr_1.05fr] lg:gap-14`}>
+            <div>
+              <p className="text-sm font-semibold text-[var(--tp-blue)]">
+                Techpora.id · Rawamangun, Jakarta Timur
+              </p>
+              <h1 className="tp-display mt-4 text-[2.9rem] font-semibold leading-[1.02] sm:text-6xl lg:text-[4.4rem]">
+                Sewa Laptop Jakarta, siap pakai hari ini
+              </h1>
+              <p className="mt-5 max-w-md text-[1.05rem] leading-relaxed text-[var(--tp-mute)]">
+                Laptop, printer, dan proyektor untuk kuliah, kerja, dan acara. Sewa harian,
+                mingguan, atau bulanan — ambil sendiri atau kami antar.
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <button
+                  onClick={() => openBooking()}
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--tp-blue)] px-7 py-3.5 text-base font-semibold text-white hover:bg-[var(--tp-navy)]"
                 >
-                  <Phone className="h-4 w-4" /> {PHONE}
+                  <MessageCircle className="h-5 w-5" /> Cek ketersediaan
+                </button>
+                <a
+                  href="#katalog"
+                  className="inline-flex items-center justify-center rounded-full border border-[var(--tp-line)] px-7 py-3.5 text-base font-semibold hover:border-[var(--tp-navy)]"
+                >
+                  Lihat unit &amp; harga
                 </a>
               </div>
+              <dl className="mt-10 grid max-w-md grid-cols-3 border-t border-[var(--tp-line)] pt-6">
+                {[
+                  [rb(startPrice), "mulai / hari"],
+                  [String(products.length), "pilihan unit"],
+                  ["3 kota", "Jabodetabek, Bandung, Jogja"],
+                ].map(([a, b]) => (
+                  <div key={b}>
+                    <dt className="sr-only">{b}</dt>
+                    <dd className="tp-display text-2xl font-semibold">{a}</dd>
+                    <dd className="mt-0.5 text-xs leading-snug text-[var(--tp-mute)]">{b}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
 
-              <div className="relative lg:col-span-8">
+            {/* panel studio */}
+            <div className="relative">
+              <div className="tp-studio relative aspect-[5/4] overflow-hidden rounded-[32px]">
                 <img
                   src="/units/macbook.png"
                   alt="MacBook Air M1 siap disewa di Techpora Jakarta"
@@ -705,278 +708,192 @@ function Index() {
                   height={704}
                   fetchPriority="high"
                   decoding="async"
-                  className="relative z-0 ml-auto w-[92%] max-w-[760px] drop-shadow-[0_40px_40px_rgba(11,31,58,0.35)]"
+                  className="absolute z-10 left-1/2 top-[54%] w-[84%] -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_34px_30px_rgba(5,20,50,0.45)]"
                 />
-                {/* label sewa tergantung */}
-                <div className="tp-tag absolute left-[0%] top-[-14%] z-10 w-[118px] sm:left-[6%] sm:top-[-6%] sm:w-[170px] lg:left-[4%] lg:top-[2%] lg:w-[190px]">
-                  <svg
-                    viewBox="0 0 2 90"
-                    className="mx-auto block h-14 w-[2px] sm:h-20"
+                <span className="absolute bottom-5 left-5 rounded-full bg-white/15 px-3.5 py-1.5 text-xs font-medium text-white backdrop-blur">
+                  MacBook Air M1 · Rp250rb/hari
+                </span>
+              </div>
+              <div className="tp-tag absolute -top-5 left-5 w-[108px] sm:left-auto sm:right-10 sm:w-[132px]">
+                <div className="relative rounded-[16px] rounded-t-[40px] bg-[var(--tp-cyan)] px-4 pb-4 pt-8 text-[var(--tp-navy)] shadow-[0_16px_28px_rgba(11,31,58,0.28)]">
+                  <span
+                    className="absolute left-1/2 top-3 h-3.5 w-3.5 -translate-x-1/2 rounded-full bg-white"
                     aria-hidden="true"
-                  >
-                    <line
-                      x1="1"
-                      y1="0"
-                      x2="1"
-                      y2="90"
-                      stroke="white"
-                      strokeWidth="2"
-                      strokeDasharray="3 4"
-                    />
-                  </svg>
-                  <div className="relative rounded-[18px] rounded-t-[46px] bg-[var(--tp-cyan)] px-5 pb-5 pt-9 text-[var(--tp-navy)] shadow-[0_18px_30px_rgba(11,31,58,0.3)]">
-                    <span
-                      className="absolute left-1/2 top-3 h-4 w-4 -translate-x-1/2 rounded-full bg-[var(--tp-blue)] ring-4 ring-white/70"
-                      aria-hidden="true"
-                    />
-                    <span className="block text-sm font-semibold">Mulai</span>
-                    <span className="tp-display block text-3xl font-extrabold leading-none sm:text-5xl">
-                      {startPrice.replace("Rp", "Rp").replace(".000", "rb")}
-                    </span>
-                    <span className="mt-1 block text-sm font-semibold">per hari</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* pita fakta */}
-          <div className="border-t border-white/20 bg-[var(--tp-navy)]">
-            <div className="mx-auto grid max-w-7xl grid-cols-2 divide-white/10 px-4 text-sm sm:px-6 md:grid-cols-4 md:divide-x lg:px-8">
-              {[
-                [`${unitCount} pilihan unit`, "laptop, printer, proyektor"],
-                ["Harian sampai bulanan", "makin lama makin hemat"],
-                ["Diantar atau ambil sendiri", "basis Rawamangun, Jakarta Timur"],
-                ["Dicek sebelum diserahkan", "baterai, layar, port, aplikasi"],
-              ].map(([a, b]) => (
-                <div key={a} className="py-4 md:px-5 md:first:pl-0">
-                  <div className="font-semibold text-white">{a}</div>
-                  <div className="text-white/60">{b}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* KENAPA */}
-        <section id="kenapa-kami" className="bg-white py-20 sm:py-28">
-          <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-            <div className="lg:col-span-5">
-              <h2 className="tp-display text-4xl font-bold leading-[1.02] sm:text-6xl">
-                Tinggal buka, langsung kerja.
-              </h2>
-              <p className="mt-5 max-w-md text-lg leading-relaxed text-[var(--tp-mute)]">
-                Setiap unit keluar dari Rawamangun dalam keadaan bersih, baterai sehat, dan aplikasi
-                dasar sudah terpasang. Kamu tidak perlu menyiapkan apa-apa.
-              </p>
-            </div>
-            <ul className="lg:col-span-7">
-              {[
-                {
-                  icon: ShieldCheck,
-                  t: "Dicek sebelum diserahkan",
-                  d: "Layar, keyboard, baterai, port, dan Wi-Fi diperiksa satu per satu. OS dan aplikasi dasar sudah terpasang.",
-                },
-                {
-                  icon: Zap,
-                  t: "Admin cepat membalas",
-                  d: "Tanya stok, harga, atau rekomendasi unit langsung lewat WhatsApp, setiap hari.",
-                },
-                {
-                  icon: Truck,
-                  t: "Diantar ke lokasimu",
-                  d: "Jakarta, Bekasi, Depok, Tangerang. Gratis ongkir area Jakarta untuk sewa minimal mingguan.",
-                },
-                {
-                  icon: Clock,
-                  t: "Sewa sesuai kebutuhan",
-                  d: "Satu hari untuk sidang, satu minggu untuk acara, atau bulanan untuk proyek panjang.",
-                },
-              ].map((w) => (
-                <li
-                  key={w.t}
-                  className="grid grid-cols-[44px_1fr] gap-5 border-t border-[var(--tp-line)] py-7 last:border-b"
-                >
-                  <span className="mt-1 inline-flex h-11 w-11 items-center justify-center rounded-full bg-[var(--tp-paper)] text-[var(--tp-blue)]">
-                    <w.icon className="h-5 w-5" />
+                  />
+                  <span className="block text-xs font-semibold">Mulai</span>
+                  <span className="tp-display block text-[1.9rem] font-bold leading-none sm:text-4xl">
+                    {rb(startPrice)}
                   </span>
-                  <div>
-                    <h3 className="tp-display text-2xl font-semibold">{w.t}</h3>
-                    <p className="mt-1.5 max-w-xl leading-relaxed text-[var(--tp-mute)]">{w.d}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
+                  <span className="mt-1 block text-xs font-semibold">per hari</span>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
-        {/* PRODUK per kategori */}
-        {cats.map((cat, ci) => {
-          const items = products.filter((p) => p.category === cat.label);
-          return (
-            <section
-              key={cat.id}
-              id={cat.id}
-              className={`py-20 sm:py-24 ${ci % 2 === 0 ? "bg-[var(--tp-paper)]" : "bg-white"}`}
-            >
-              <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                <div className="grid gap-4 lg:grid-cols-12 lg:items-end">
-                  <h2 className="tp-display text-4xl font-bold leading-[1.02] sm:text-5xl lg:col-span-7">
-                    Sewa {cat.label.toLowerCase()}
-                    <span className="block text-[var(--tp-blue)]">{catCopy[cat.label].h}</span>
-                  </h2>
-                  <p className="max-w-md text-[var(--tp-mute)] lg:col-span-5 lg:justify-self-end">
-                    {catCopy[cat.label].p}
-                  </p>
+        {/* JAMINAN */}
+        <section className="border-y border-[var(--tp-line)] bg-[var(--tp-paper)]">
+          <ul className={`${W} grid gap-6 py-10 sm:grid-cols-2 lg:grid-cols-4`}>
+            {[
+              {
+                i: ShieldCheck,
+                t: "Dicek sebelum diserahkan",
+                d: "Layar, baterai, keyboard, port, dan Wi-Fi.",
+              },
+              { i: Zap, t: "Siap pakai", d: "OS dan aplikasi dasar sudah terpasang." },
+              { i: Truck, t: "Diantar ke lokasimu", d: "Jakarta, Bekasi, Depok, Tangerang." },
+              { i: Clock, t: "Harian sampai bulanan", d: "Makin lama sewa, makin hemat." },
+            ].map((x) => (
+              <li key={x.t} className="flex gap-3.5">
+                <x.i className="mt-0.5 h-5 w-5 flex-shrink-0 text-[var(--tp-blue)]" />
+                <div>
+                  <div className="font-semibold">{x.t}</div>
+                  <div className="text-sm text-[var(--tp-mute)]">{x.d}</div>
                 </div>
-                <div className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-                  {items.map((u) => {
-                    const img = getUnitImage(u.name);
-                    return (
-                      <article key={u.name} className="group flex flex-col">
-                        <div
-                          className={`relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[28px] p-8 ${ci % 2 === 0 ? "bg-white" : "bg-[var(--tp-paper)]"}`}
-                        >
-                          {img ? (
-                            <img
-                              src={img}
-                              alt={`${u.name} — sewa ${u.category.toLowerCase()} Techpora`}
-                              width={800}
-                              height={600}
-                              loading="lazy"
-                              className={`max-h-full w-auto object-contain transition-transform duration-500 group-hover:scale-[1.03] ${hasWhiteBackdrop(u.name) ? "mix-blend-multiply" : ""}`}
-                            />
-                          ) : (
-                            <cat.icon className="h-16 w-16 text-[var(--tp-blue)]/40" />
-                          )}
-                          <span className="absolute bottom-4 left-4 rounded-full bg-[var(--tp-cyan)] px-3.5 py-1.5 text-sm font-bold text-[var(--tp-navy)]">
-                            {u.daily}
-                            <span className="font-medium">/hari</span>
-                          </span>
-                          {u.featured && (
-                            <span className="absolute right-4 top-4 rounded-full bg-[var(--tp-navy)] px-3 py-1 text-xs font-semibold text-white">
-                              Premium
-                            </span>
-                          )}
-                        </div>
-                        <h3 className="tp-display mt-5 text-2xl font-semibold">{u.name}</h3>
-                        {u.specs && <p className="mt-1 text-sm text-[var(--tp-mute)]">{u.specs}</p>}
-                        <dl className="mt-4 grid grid-cols-2 gap-3 border-t border-[var(--tp-line)] pt-4 text-sm">
-                          {u.weekly && (
-                            <div>
-                              <dt className="text-[var(--tp-mute)]">Mingguan</dt>
-                              <dd className="font-semibold">{u.weekly}</dd>
-                            </div>
-                          )}
-                          {u.monthly && (
-                            <div>
-                              <dt className="text-[var(--tp-mute)]">Bulanan</dt>
-                              <dd className="font-semibold text-[var(--tp-blue)]">{u.monthly}</dd>
-                            </div>
-                          )}
-                        </dl>
-                        <button
-                          onClick={() => openBooking(u.name)}
-                          className="mt-5 inline-flex items-center justify-center gap-2 rounded-full border-2 border-[var(--tp-navy)] px-5 py-3 text-sm font-semibold transition-colors hover:bg-[var(--tp-navy)] hover:text-white"
-                        >
-                          <MessageCircle className="h-4 w-4" />
-                          Cek ketersediaan {u.name}
-                        </button>
-                      </article>
-                    );
-                  })}
-                </div>
-              </div>
-            </section>
-          );
-        })}
+              </li>
+            ))}
+          </ul>
+        </section>
 
-        {/* CARA SEWA — urutan nyata */}
+        {/* KATALOG */}
+        <section id="katalog" className="scroll-mt-16 py-20 sm:py-28">
+          <span id="laptop" className="block scroll-mt-20" />
+          <span id="printer" className="block scroll-mt-20" />
+          <span id="proyektor" className="block scroll-mt-20" />
+          <div className={W}>
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+              <h2 className={H2}>Unit &amp; harga sewa</h2>
+              <div
+                role="tablist"
+                aria-label="Kategori unit"
+                className="inline-flex w-full rounded-full bg-[var(--tp-paper)] p-1 sm:w-auto"
+              >
+                {cats.map((c) => (
+                  <button
+                    key={c.id}
+                    role="tab"
+                    aria-selected={tab === c.label}
+                    onClick={() => setTab(c.label)}
+                    className={`flex-1 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors sm:flex-none ${tab === c.label ? "bg-white text-[var(--tp-navy)] shadow-sm" : "text-[var(--tp-mute)] hover:text-[var(--tp-navy)]"}`}
+                  >
+                    {c.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <p className="mt-4 max-w-xl text-[var(--tp-mute)]">
+              Harga per unit. Ongkir antar dihitung sesuai jarak; gratis area Jakarta untuk sewa
+              minimal mingguan.
+            </p>
+
+            <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-6 lg:grid-cols-3">
+              {shown.map((u) => {
+                const img = getUnitImage(u.name);
+                return (
+                  <article key={u.name} className="flex flex-col">
+                    <div className="relative aspect-[4/3] rounded-[20px] bg-[var(--tp-paper)] sm:rounded-[24px]">
+                      <div className="absolute inset-4 sm:inset-7">
+                        {img ? (
+                          <img
+                            src={img}
+                            alt={`${u.name} — sewa ${u.category.toLowerCase()} Techpora`}
+                            width={800}
+                            height={600}
+                            loading="lazy"
+                            className="h-full w-full object-contain"
+                          />
+                        ) : (
+                          <LaptopIcon className="m-auto h-14 w-14 text-[var(--tp-blue)]/40" />
+                        )}
+                      </div>
+                      {u.featured && (
+                        <span className="absolute right-3 top-3 rounded-full bg-[var(--tp-navy)] px-2.5 py-1 text-[10px] font-semibold text-white sm:text-[11px]">
+                          Premium
+                        </span>
+                      )}
+                    </div>
+                    <h3 className="tp-display mt-4 text-base font-semibold leading-tight sm:text-xl">
+                      {u.name}
+                    </h3>
+                    {u.specs && (
+                      <p className="mt-1 text-xs text-[var(--tp-mute)] sm:text-sm">{u.specs}</p>
+                    )}
+                    <p className="mt-2">
+                      <span className="text-base font-bold sm:text-lg">{u.daily}</span>
+                      <span className="text-xs text-[var(--tp-mute)] sm:text-sm">/hari</span>
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-[var(--tp-mute)] sm:text-sm">
+                      {u.weekly && (
+                        <span className="block sm:inline">
+                          Mingguan{" "}
+                          <span className="font-semibold text-[var(--tp-navy)]">{u.weekly}</span>
+                        </span>
+                      )}
+                      {u.weekly && u.monthly && (
+                        <span className="mx-2 hidden text-[var(--tp-line)] sm:inline">|</span>
+                      )}
+                      {u.monthly && (
+                        <span className="block sm:inline">
+                          Bulanan{" "}
+                          <span className="font-semibold text-[var(--tp-blue)]">{u.monthly}</span>
+                        </span>
+                      )}
+                    </p>
+                    <button
+                      onClick={() => openBooking(u.name)}
+                      aria-label={`Cek ketersediaan ${u.name}`}
+                      className="mt-auto inline-flex items-center justify-center rounded-full border border-[var(--tp-navy)] px-4 py-2.5 text-sm font-semibold hover:bg-[var(--tp-navy)] hover:text-white [margin-top:max(1rem,auto)]"
+                    >
+                      Sewa unit ini
+                    </button>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* CARA SEWA */}
         <section id="cara" className="bg-[var(--tp-navy)] py-20 text-white sm:py-28">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h2 className="tp-display max-w-2xl text-4xl font-bold leading-[1.02] sm:text-6xl">
-              Dari chat sampai unit di tanganmu
-            </h2>
-            <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
+          <div className={W}>
+            <h2 className={H2}>Cara sewa di Techpora</h2>
+            <ol className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
               {steps.map((s) => (
                 <li key={s.n} className="border-t border-white/20 pt-5">
-                  <span className="tp-display block text-6xl font-extrabold text-[var(--tp-cyan)]">
+                  <span className="tp-display text-4xl font-semibold text-[var(--tp-cyan)]">
                     {Number(s.n)}
                   </span>
-                  <h3 className="mt-3 text-lg font-semibold">{s.title}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-white/65">{s.desc}</p>
+                  <h3 className="mt-3 font-semibold">{s.title}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-white/65">{s.desc}</p>
                 </li>
               ))}
             </ol>
           </div>
         </section>
 
-        {/* PERBANDINGAN */}
-        <section id="perbandingan" className="bg-white py-20 sm:py-28">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-            <h2 className="tp-display max-w-2xl text-4xl font-bold leading-[1.02] sm:text-5xl">
-              Apa yang kamu dapat di Techpora
-            </h2>
-            <div className="mt-12 overflow-x-auto">
-              <table className="w-full min-w-[560px] border-collapse text-left text-sm sm:text-base">
-                <thead>
-                  <tr className="border-b-2 border-[var(--tp-navy)]">
-                    <th className="py-4 pr-4 font-semibold text-[var(--tp-mute)]">Aspek</th>
-                    <th className="py-4 pr-4 font-bold text-[var(--tp-blue)]">Techpora</th>
-                    <th className="py-4 font-semibold text-[var(--tp-mute)]">
-                      Umumnya di rental lain
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {comparison.map((c) => (
-                    <tr key={c.title} className="border-b border-[var(--tp-line)] align-top">
-                      <td className="py-5 pr-4 font-semibold">{c.title}</td>
-                      <td className="py-5 pr-4">
-                        <span className="inline-flex gap-2">
-                          <Check className="mt-0.5 h-4 w-4 flex-shrink-0 text-[var(--tp-blue)]" />
-                          {c.us}
-                        </span>
-                      </td>
-                      <td className="py-5 text-[var(--tp-mute)]">{c.them}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
         {/* AREA */}
-        <section id="area" className="bg-[var(--tp-paper)] py-20 sm:py-28">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
-              <h2 className="tp-display text-4xl font-bold leading-[1.02] sm:text-6xl lg:col-span-7">
-                Sewa laptop di Jabodetabek, Bandung &amp; Jogja
-              </h2>
-              <div className="flex flex-wrap gap-3 lg:col-span-5 lg:justify-self-end">
-                <a
-                  href="/sewa-laptop-jakarta"
-                  className="rounded-full bg-[var(--tp-blue)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--tp-navy)]"
-                >
-                  Sewa laptop Jakarta
-                </a>
-                <a
-                  href="/rental-laptop-jakarta"
-                  className="rounded-full border-2 border-[var(--tp-navy)] px-5 py-2 text-sm font-semibold hover:bg-white"
-                >
-                  Rental laptop Jakarta
-                </a>
-              </div>
-            </div>
-            <ul className="mt-12 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+        <section id="area" className="py-20 sm:py-28">
+          <div className={W}>
+            <h2 className={H2}>Area layanan</h2>
+            <p className="mt-4 max-w-xl text-[var(--tp-mute)]">
+              Basis di Rawamangun, Jakarta Timur. Unit juga tersedia di Bandung dan Jogja.
+            </p>
+            <ul className="mt-10 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
               {areaLayanan.map((a) => (
-                <li key={a.area} className="border-t border-[var(--tp-line)]">
-                  <a href={`/${a.slug}`} className="group block py-5">
-                    <h3 className="tp-display text-2xl font-semibold transition-colors group-hover:text-[var(--tp-blue)]">
-                      {a.area}
-                    </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-[var(--tp-mute)]">{a.desc}</p>
+                <li key={a.slug} className="border-t border-[var(--tp-line)]">
+                  <a
+                    href={`/${a.slug}`}
+                    className="group flex items-start justify-between gap-4 py-4"
+                  >
+                    <span>
+                      <span className="block font-semibold group-hover:text-[var(--tp-blue)]">
+                        Sewa laptop {a.area}
+                      </span>
+                      <span className="mt-0.5 line-clamp-2 block text-sm text-[var(--tp-mute)]">
+                        {a.desc}
+                      </span>
+                    </span>
+                    <ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[var(--tp-line)] group-hover:text-[var(--tp-blue)]" />
                   </a>
                 </li>
               ))}
@@ -984,78 +901,63 @@ function Index() {
           </div>
         </section>
 
-        {/* ULASAN — arahkan ke ulasan asli di Google */}
-        <section id="review" className="bg-[var(--tp-cyan)] py-16 text-[var(--tp-navy)] sm:py-20">
-          <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+        {/* ULASAN + BLOG */}
+        <section id="review" className="bg-[var(--tp-paper)] py-20 sm:py-28">
+          <div className={`${W} grid gap-12 lg:grid-cols-[1fr_1.4fr]`}>
             <div>
-              <div className="flex gap-1" aria-hidden="true">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="h-6 w-6 fill-[var(--tp-navy)] text-[var(--tp-navy)]" />
-                ))}
-              </div>
-              <h2 className="tp-display mt-3 text-3xl font-bold leading-tight sm:text-5xl">
-                Baca ulasan penyewa kami di Google Maps
-              </h2>
-            </div>
-            <a
-              href={MAPS_REVIEWS_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[var(--tp-navy)] px-7 py-3.5 text-base font-semibold text-white hover:bg-[var(--tp-blue)]"
-            >
-              <Star className="h-5 w-5" /> Buka ulasan Google
-            </a>
-          </div>
-        </section>
-
-        {/* BLOG */}
-        <section id="blog-highlights" className="bg-white py-20 sm:py-28">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-wrap items-end justify-between gap-4">
-              <h2 className="tp-display max-w-2xl text-4xl font-bold leading-[1.02] sm:text-5xl">
-                Panduan sebelum kamu menyewa
-              </h2>
-              <Link
-                to="/blog"
-                className="text-sm font-semibold text-[var(--tp-blue)] underline-offset-4 hover:underline"
+              <h2 className={H2}>Kata penyewa kami</h2>
+              <p className="mt-4 max-w-sm text-[var(--tp-mute)]">
+                Ulasan asli dari pelanggan Techpora ada di Google Maps.
+              </p>
+              <a
+                href={MAPS_REVIEWS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--tp-navy)] px-6 py-3 text-sm font-semibold text-white hover:bg-[var(--tp-blue)]"
               >
-                Semua artikel
-              </Link>
+                <Star className="h-4 w-4" /> Baca ulasan di Google
+              </a>
             </div>
-            <div className="mt-10 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-              {posts
-                .slice(0, 3)
-                .map(
-                  (p: { slug: string; title: string; description: string; category: string }) => (
+            <div>
+              <div className="flex items-baseline justify-between">
+                <h3 className="tp-display text-2xl font-semibold">Panduan sebelum menyewa</h3>
+                <Link
+                  to="/blog"
+                  className="text-sm font-semibold text-[var(--tp-blue)] hover:underline"
+                >
+                  Semua artikel
+                </Link>
+              </div>
+              <ul className="mt-4">
+                {posts.slice(0, 4).map((p: { slug: string; title: string; category: string }) => (
+                  <li key={p.slug} className="border-t border-[var(--tp-line)]">
                     <Link
-                      key={p.slug}
                       to="/blog/$slug"
                       params={{ slug: p.slug }}
-                      className="group block border-t-2 border-[var(--tp-navy)] py-6"
+                      className="group flex items-start justify-between gap-4 py-4"
                     >
-                      <span className="text-sm font-semibold text-[var(--tp-blue)]">
-                        {p.category}
+                      <span>
+                        <span className="block text-xs font-semibold text-[var(--tp-blue)]">
+                          {p.category}
+                        </span>
+                        <span className="mt-1 block font-semibold leading-snug group-hover:text-[var(--tp-blue)]">
+                          {p.title}
+                        </span>
                       </span>
-                      <h3 className="tp-display mt-2 text-xl font-semibold leading-snug group-hover:text-[var(--tp-blue)]">
-                        {p.title}
-                      </h3>
-                      <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[var(--tp-mute)]">
-                        {p.description}
-                      </p>
+                      <ArrowRight className="mt-5 h-4 w-4 flex-shrink-0 text-[var(--tp-line)] group-hover:text-[var(--tp-blue)]" />
                     </Link>
-                  ),
-                )}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="bg-[var(--tp-paper)] py-20 sm:py-28">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-            <h2 className="tp-display text-4xl font-bold leading-[1.02] sm:text-5xl lg:col-span-4 lg:self-start lg:sticky lg:top-24">
-              Pertanyaan yang sering masuk
-            </h2>
-            <div className="lg:col-span-8">
+        <section id="faq" className="py-20 sm:py-28">
+          <div className={`${W} grid gap-10 lg:grid-cols-[1fr_1.6fr]`}>
+            <h2 className={`${H2} lg:sticky lg:top-24 lg:self-start`}>Pertanyaan umum</h2>
+            <div>
               {faqData.map((f, i) => {
                 const open = openFaq === i;
                 return (
@@ -1065,13 +967,13 @@ function Index() {
                       aria-expanded={open}
                       className="flex w-full items-center justify-between gap-4 py-5 text-left"
                     >
-                      <span className="text-base font-semibold sm:text-lg">{f.q}</span>
+                      <span className="font-semibold">{f.q}</span>
                       <ChevronDown
-                        className={`h-5 w-5 flex-shrink-0 text-[var(--tp-blue)] transition-transform ${open ? "rotate-180" : ""}`}
+                        className={`h-5 w-5 flex-shrink-0 text-[var(--tp-mute)] transition-transform ${open ? "rotate-180" : ""}`}
                       />
                     </button>
                     {open && (
-                      <div className="pb-6 leading-relaxed text-[var(--tp-mute)]">{f.a}</div>
+                      <div className="pb-5 pr-8 leading-relaxed text-[var(--tp-mute)]">{f.a}</div>
                     )}
                   </div>
                 );
@@ -1080,137 +982,113 @@ function Index() {
           </div>
         </section>
 
-        {/* LOKASI */}
-        <section id="lokasi" className="bg-white py-20 sm:py-28">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:items-center lg:px-8">
-            <div className="lg:col-span-5">
-              <h2 className="tp-display text-4xl font-bold leading-[1.02] sm:text-5xl">
-                Sewa laptop Jakarta, dari Rawamangun
-              </h2>
-              <p className="mt-5 leading-relaxed text-[var(--tp-mute)]">
-                Ambil sendiri di lokasi kami atau minta diantar ke area Jakarta dan sekitarnya.
-              </p>
-              <address className="mt-6 flex items-start gap-3 not-italic">
-                <MapPin className="mt-1 h-5 w-5 flex-shrink-0 text-[var(--tp-blue)]" />
-                <span>
-                  <span className="block font-semibold">Techpora.id — Sewa Laptop Jakarta</span>
-                  <span className="text-[var(--tp-mute)]">{ADDRESS}</span>
-                </span>
-              </address>
-              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                <a
-                  href={MAPS_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[var(--tp-navy)] px-6 py-3 text-sm font-semibold hover:bg-[var(--tp-paper)]"
-                >
-                  <MapPin className="h-4 w-4" /> Buka di Google Maps
-                </a>
+        {/* LOKASI + CTA */}
+        <section id="lokasi" className="pb-20 sm:pb-28">
+          <div className={W}>
+            <div className="grid overflow-hidden rounded-[32px] bg-[var(--tp-blue)] text-white lg:grid-cols-2">
+              <div id="kontak" className="p-8 sm:p-12">
+                <h2 className="tp-display text-[2rem] font-semibold leading-[1.08] sm:text-5xl">
+                  Butuh unit untuk besok?
+                </h2>
+                <p className="mt-4 max-w-sm text-white/85">
+                  Kirim tanggal dan kebutuhanmu. Admin cek stok dan bantu pilihkan unit.
+                </p>
                 <button
                   onClick={() => openBooking()}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--tp-blue)] px-6 py-3 text-sm font-semibold text-white hover:bg-[var(--tp-navy)]"
+                  className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 font-semibold text-[var(--tp-navy)] hover:bg-[var(--tp-cyan)] sm:w-auto"
                 >
-                  <MessageCircle className="h-4 w-4" /> Cek ketersediaan
+                  <MessageCircle className="h-5 w-5" /> Cek ketersediaan
                 </button>
+                <address className="mt-10 flex gap-3 border-t border-white/20 pt-6 text-sm not-italic text-white/85">
+                  <MapPin className="mt-0.5 h-5 w-5 flex-shrink-0" />
+                  <span>
+                    <span className="block font-semibold text-white">
+                      Techpora.id — Sewa Laptop Jakarta
+                    </span>
+                    {ADDRESS}
+                    <br />
+                    <a
+                      href={MAPS_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-block font-semibold text-white underline underline-offset-4"
+                    >
+                      Buka di Google Maps
+                    </a>
+                  </span>
+                </address>
               </div>
-            </div>
-            <div className="overflow-hidden rounded-[28px] lg:col-span-7">
               <iframe
                 title="Lokasi Techpora.id Sewa Laptop Jakarta"
                 src={MAPS_EMBED}
-                width="100%"
-                height="400"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="h-[400px] w-full border-0"
+                className="h-[320px] w-full border-0 bg-[var(--tp-navy)] lg:h-full"
               />
-            </div>
-          </div>
-        </section>
-
-        {/* CTA AKHIR */}
-        <section id="kontak" className="bg-[var(--tp-blue)] text-white">
-          <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-20 sm:px-6 sm:py-24 lg:flex-row lg:items-end lg:justify-between lg:px-8">
-            <h2 className="tp-display max-w-3xl text-5xl font-extrabold leading-[0.95] sm:text-7xl">
-              Butuh unit untuk besok?
-            </h2>
-            <div className="max-w-sm">
-              <p className="text-lg text-white/85">
-                Kirim tanggal dan kebutuhanmu. Admin cek stok dan rekomendasikan unit yang pas.
-              </p>
-              <button
-                onClick={() => openBooking()}
-                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-7 py-4 text-base font-semibold text-[var(--tp-navy)] hover:bg-[var(--tp-cyan)] sm:w-auto"
-              >
-                <MessageCircle className="h-5 w-5" /> Cek ketersediaan sekarang
-              </button>
             </div>
           </div>
         </section>
       </main>
 
       {/* FOOTER */}
-      <footer className="bg-[var(--tp-navy)] text-white/75">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-3 lg:px-8">
+      <footer className="border-t border-[var(--tp-line)]">
+        <div className={`${W} grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4`}>
           <div>
-            <div className="inline-block rounded-xl bg-white px-3 py-2">
-              <img src={logoAsset.url} alt="Techpora.id" className="h-10 w-auto" />
-            </div>
-            <p className="mt-4 max-w-xs text-sm">
+            <img src={logoAsset.url} alt="Techpora.id" className="h-10 w-auto" />
+            <p className="mt-4 max-w-xs text-sm text-[var(--tp-mute)]">
               Sewa laptop, printer &amp; proyektor di Jakarta, Bandung, dan Jogja.
             </p>
           </div>
           <div>
-            <h4 className="text-sm font-semibold text-white">Kontak</h4>
-            <ul className="mt-4 space-y-3 text-sm">
-              <li className="flex items-center gap-2.5">
-                <MessageCircle className="h-4 w-4 text-[var(--tp-cyan)]" />
-                <button onClick={() => openBooking()} className="hover:text-white">
+            <h4 className="text-sm font-semibold">Kontak</h4>
+            <ul className="mt-4 space-y-2.5 text-sm text-[var(--tp-mute)]">
+              <li>
+                <button onClick={() => openBooking()} className="hover:text-[var(--tp-navy)]">
                   WhatsApp {PHONE}
                 </button>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Instagram className="h-4 w-4 text-[var(--tp-cyan)]" />
+              <li>
                 <a
                   href="https://instagram.com/sewalaptopjakarta.co"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-white"
+                  className="inline-flex items-center gap-1.5 hover:text-[var(--tp-navy)]"
                 >
+                  <Instagram className="h-4 w-4" />
                   @sewalaptopjakarta.co
                 </a>
               </li>
-              <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 text-[var(--tp-cyan)]" />
+              <li>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-white"
+                  className="hover:text-[var(--tp-navy)]"
                 >
                   {ADDRESS}
                 </a>
               </li>
             </ul>
           </div>
-          <div>
-            <h4 className="text-sm font-semibold text-white">Layanan</h4>
-            <ul className="mt-4 grid grid-cols-2 gap-2 text-sm">
+          <div className="lg:col-span-2">
+            <h4 className="text-sm font-semibold">Layanan</h4>
+            <ul className="mt-4 grid grid-cols-2 gap-2.5 text-sm text-[var(--tp-mute)]">
               {[
-                ["/sewa-laptop-jakarta", "Sewa Laptop Jakarta"],
-                ["/sewa-laptop-jakarta-timur", "Laptop Jakarta Timur"],
+                ["/sewa-laptop-jakarta", "Sewa laptop Jakarta"],
+                ["/rental-laptop-jakarta", "Rental laptop Jakarta"],
+                ["/sewa-laptop-jakarta-timur", "Sewa laptop Jakarta Timur"],
+                ["/sewa-laptop-harian-jakarta", "Sewa laptop harian"],
+                ["/sewa-laptop-jakarta-bulanan", "Sewa laptop bulanan"],
+                ["/sewa-laptop-jakarta-pribadi", "Sewa laptop pribadi"],
                 ["/sewa-macbook", "Sewa MacBook"],
-                ["/sewa-printer-jakarta", "Sewa Printer"],
-                ["/sewa-proyektor-jakarta", "Sewa Proyektor"],
-                ["/sewa-laptop-harian-jakarta", "Sewa Laptop Harian"],
-                ["/sewa-laptop-jakarta-bulanan", "Sewa Laptop Bulanan"],
-                ["/sewa-laptop-jakarta-pribadi", "Sewa Laptop Pribadi"],
-                ["/sewa-laptop-skripsi", "Laptop Skripsi"],
-                ["/sewa-laptop-kantor", "Laptop Kantor"],
+                ["/sewa-printer-jakarta", "Sewa printer"],
+                ["/sewa-proyektor-jakarta", "Sewa proyektor"],
+                ["/sewa-laptop-skripsi", "Laptop untuk skripsi"],
+                ["/sewa-laptop-kantor", "Laptop kantor"],
                 ["/blog", "Blog"],
               ].map(([h, l]) => (
                 <li key={h}>
-                  <a href={h} className="hover:text-white">
+                  <a href={h} className="hover:text-[var(--tp-navy)]">
                     {l}
                   </a>
                 </li>
@@ -1218,18 +1096,15 @@ function Index() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-white/10">
-          <div className="mx-auto max-w-7xl px-4 py-5 text-xs text-white/50 sm:px-6 lg:px-8">
-            Copyright © Techpora.id
-          </div>
+        <div className="border-t border-[var(--tp-line)]">
+          <div className={`${W} py-5 text-xs text-[var(--tp-mute)]`}>Copyright © Techpora.id</div>
         </div>
       </footer>
 
-      {/* WhatsApp mengambang */}
       <button
         onClick={() => openBooking()}
         aria-label="Chat WhatsApp"
-        className="fixed bottom-5 right-5 z-50 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105"
+        className="fixed bottom-5 right-5 z-50 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg hover:scale-105"
       >
         <MessageCircle className="h-6 w-6" />
       </button>
