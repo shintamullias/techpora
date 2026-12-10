@@ -49,3 +49,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Printer untuk kartu nama meja dan sertifikat acara akhir tahun: hitung jumlah lembar, waktu cetak dari uji 5 lembar, dan cadangan kertas tebal — pagi Rabu (giliran printer) (terbit sore Rabu 9 Des 2026: cetak-sertifikat-kartu-meja-printer-acara)
 - [ ] Cetak undangan dan name tag tamu dari daftar Excel: tata letak label per lembar A4, uji geser posisi, dan cadangan jika printer menolak kertas label — sore Rabu
 - [ ] Scan tumpukan dokumen untuk laporan akhir tahun atau arsip RT: urutan scan, resolusi cukup, penamaan file, dan menggabung jadi satu PDF — sore Rabu
+- [x] Sewa MacBook untuk pengguna Windows: kamus shortcut, flashdisk NTFS hanya-baca, aturan satu layar eksternal M1, checklist keluar akun sebelum pengembalian — pagi Kamis (terbit 10 Des 2026: sewa-macbook-pengguna-windows-20-menit)
+- [ ] Presentasi dari MacBook ke proyektor kantor: Mirror vs Extend, resolusi yang aman, dan Presenter View Keynote/PowerPoint di satu layar eksternal — troubleshooting berurutan — sore Rabu (giliran proyektor)
+- [ ] Desainer freelance terima revisi klien di file Windows: cek font hilang, profil warna, dan ekspor PDF/X sebelum kirim dari MacBook sewaan — checklist 10 poin — pagi Kamis
