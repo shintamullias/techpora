@@ -1,0 +1,78 @@
+{
+  "slug": "resign-pisahkan-data-laptop-kantor-h7",
+  "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7",
+  "description": "Timeline H-7 sampai hari H sebelum mengembalikan laptop kantor: memetakan akun pribadi, memindahkan file, memutus sinkronisasi, dan serah terima yang rapi.",
+  "category": "Profesional",
+  "date": "2026-12-10",
+  "readMinutes": 8,
+  "intro": "Mulailah seminggu sebelum hari terakhir kerja, bukan di sore hari saat laptop harus diserahkan. Dalam tujuh hari itu kamu punya waktu untuk memetakan akun pribadi yang menempel di laptop kantor, memindahkan file yang memang milikmu, memutus sinkronisasi browser dan kata sandi, lalu keluar dari aplikasi pesan, semuanya tanpa ikut membawa data perusahaan. Panduan ini menyusunnya menjadi jadwal H-7, H-5, H-3, H-1, dan hari H, lengkap dengan daftar tempat data pribadi biasa bersembunyi dan kesalahan yang sering baru disadari setelah laptop sudah kembali ke tim IT.",
+  "sections": [
+    {
+      "h": "Kenapa Dimulai Seminggu Sebelumnya, Bukan di Hari Terakhir",
+      "p": "Hari terakhir kerja hampir selalu padat: serah terima pekerjaan, pamitan, tanda tangan dokumen, dan mungkin acara perpisahan kecil. Kalau urusan data pribadi baru disentuh saat itu, yang terjadi biasanya salah satu dari dua hal. Kamu terburu-buru menghapus apa saja yang terlihat pribadi dan ada yang terlewat, atau kamu menyalin satu folder besar sekaligus ke flashdisk tanpa memeriksa isinya, sehingga file kantor ikut terbawa. Keduanya bisa merepotkan. Data yang terlewat tetap tersimpan di perangkat yang akan dipakai orang lain, sedangkan file kantor yang terbawa bisa menjadi masalah dengan perusahaan. Membagi pekerjaan ini ke beberapa hari membuat setiap langkah kecil dan bisa diperiksa ulang. Ada juga alasan praktis: beberapa akun, seperti aplikasi autentikator atau email pemulihan, butuh waktu untuk dipindahkan dengan benar. Jika ternyata kontrakmu berakhir lebih cepat dari rencana, cukup padatkan jadwal di bawah, urutannya tetap sama."
+    },
+    {
+      "h": "Garis Batas: Mana Milikmu, Mana Milik Kantor",
+      "p": "Sebelum memindahkan apa pun, tentukan dulu garis batasnya. Prinsip umumnya, hasil kerja yang dibuat untuk perusahaan adalah milik perusahaan, meskipun kamu yang membuatnya. Laporan, data pelanggan, berkas proyek, dan templat internal tetap tinggal, walau rasanya sayang ditinggalkan sebagai portofolio. Banyak kontrak kerja memuat klausul kerahasiaan, dan dokumen yang berisi data pribadi orang lain, misalnya daftar pelanggan atau data karyawan, juga terikat aturan pelindungan data pribadi yang di Indonesia diatur dalam UU Nomor 27 Tahun 2022. Yang jelas milikmu adalah foto, dokumen identitas, berkas pajak pribadi, CV, dan file dari kegiatan di luar pekerjaan. Untuk wilayah abu-abu, seperti contoh karya yang ingin dimasukkan ke portofolio, tanyakan secara tertulis ke atasan atau HR dan simpan jawabannya. Kalau perusahaan memblokir port USB atau unggahan ke layanan awan pribadi, jangan mencari jalan pintas; minta bantuan tim IT untuk memindahkan file pribadimu."
+    },
+    {
+      "h": "H-7: Petakan Jejak Akun Pribadi di Laptop",
+      "p": "Hari pertama dipakai untuk membuat daftar, belum menghapus apa pun. Buka satu catatan dan tulis setiap tempat yang menyimpan jejak pribadimu. Tempat yang paling sering ada: profil browser yang tersambung ke akun Google atau Microsoft pribadi, kata sandi yang tersimpan di browser, WhatsApp atau Telegram versi desktop maupun web, aplikasi penyimpanan awan pribadi seperti Google Drive atau Dropbox, akun email pribadi yang ditambahkan ke aplikasi email, Spotify atau aplikasi hiburan lain, serta ekstensi pengelola kata sandi. Lalu periksa folder: Desktop, Downloads, Documents, Pictures, folder tangkapan layar, dan Recycle Bin atau Trash. Jangan lupa pengaturan Windows di bagian akun, karena kadang akun Microsoft pribadi ikut ditambahkan di sana tanpa disadari. Daftar ini menjadi checklist untuk hari-hari berikutnya. Setiap baris nanti dicentang dua kali: saat datanya dipindahkan atau diputus, lalu saat kamu memastikan dari ponsel bahwa sesi di laptop sudah benar-benar berakhir."
+    },
+    {
+      "h": "H-5: Pindahkan File Pribadi Tanpa Ikut Membawa Data Kantor",
+      "p": "Pindahkan file pribadi satu per satu atau per folder kecil, bukan dengan menyalin seluruh Documents sekaligus. Cara ini memang lebih lambat, tetapi memastikan tidak ada file kantor yang ikut terbawa. Tujuannya bisa harddisk eksternal milikmu atau penyimpanan awan pribadi, sesuai aturan perusahaan yang sudah kamu cek sebelumnya. Waspadai file pribadi yang tersimpan di OneDrive atau Google Drive akun kantor: setelah kamu keluar, akses ke akun tersebut biasanya dicabut, jadi pindahkan dari sekarang. Setelah disalin, buka beberapa file di perangkat lain untuk memastikan tidak rusak dan bisa dibaca, terutama foto dan PDF. Baru setelah itu hapus salinannya dari laptop kantor, lalu kosongkan Recycle Bin. Menghapus sebelum memverifikasi adalah urutan terbalik yang paling sering berujung penyesalan. Simpan juga daftar file yang kamu pindahkan; kalau kelak ada pertanyaan dari perusahaan, kamu bisa menunjukkan bahwa yang diambil hanya data pribadi."
+    },
+    {
+      "h": "H-3: Putus Sinkronisasi Browser dan Kata Sandi Tersimpan",
+      "p": "Kata sandi adalah jejak yang paling berisiko jika tertinggal, dan biasanya tersimpan di beberapa lapisan sekaligus. Mulai dari browser: buka setelan profil, matikan sinkronisasi akun pribadi, lalu hapus profil tersebut beserta datanya, bukan sekadar keluar dari akun. Lakukan untuk setiap browser yang pernah kamu pakai, karena banyak orang memakai Chrome sekaligus Edge. Lapisan kedua adalah pengelola kredensial sistem. Di Windows, buka Credential Manager lewat Control Panel dan periksa bagian Windows Credentials serta Web Credentials untuk entri yang terkait akun pribadimu. Di macOS, periksa Keychain Access. Lapisan ketiga adalah ekstensi pengelola kata sandi; keluar dari akunnya, lalu hapus ekstensinya. Terakhir, cek apakah ada akun pribadi yang memakai email kantor sebagai email pemulihan atau login. Akun seperti itu wajib diganti ke email pribadi sekarang, sebelum alamat email kantormu dinonaktifkan dan kode verifikasinya tidak bisa diterima lagi."
+    },
+    {
+      "h": "H-1: Keluar dari Aplikasi Pesan dan Cek dari Ponsel",
+      "p": "Sehari sebelum penyerahan, keluar dari semua aplikasi pesan dan akun yang masih aktif. Untuk WhatsApp, lakukan dari aplikasi di laptop, lalu pastikan lewat ponsel di menu Perangkat Tertaut bahwa laptop kantor sudah tidak terdaftar. Telegram punya daftar sesi aktif di pengaturan Perangkat; akhiri sesi laptop dari sana. Untuk akun Google pribadi, buka halaman pengaturan akun di bagian Keamanan, lihat daftar perangkat, dan keluarkan laptop kantor jika masih muncul. Akun Microsoft pribadi punya daftar perangkat serupa. Pemeriksaan dari ponsel inilah centang kedua di checklist H-7. Langkah ini penting karena keluar dari aplikasi di laptop kadang tidak menutup semua sesi, misalnya jika ada tab browser lain yang masih masuk. Setelah semuanya bersih, restart laptop dan buka lagi browser dan aplikasi tadi. Kalau tidak ada yang otomatis masuk ke akun pribadimu, berarti tahap ini selesai."
+    },
+    {
+      "h": "Hari H: Serah Terima yang Rapi, Tanpa Format Sendiri",
+      "p": "Godaan terbesar di hari terakhir adalah memformat atau mereset laptop agar terasa bersih. Jangan lakukan tanpa izin tertulis dari tim IT. Laptop kantor sering terpasang sistem manajemen perangkat, enkripsi disk seperti BitLocker, atau berisi data kerja yang masih dibutuhkan penggantimu, sehingga reset sepihak bisa menimbulkan masalah baru. Urusan penghapusan menyeluruh adalah wewenang tim IT. Bagianmu adalah memastikan data pribadi sudah keluar dan file kerja tersimpan di tempat yang disepakati, misalnya folder bersama tim. Siapkan kelengkapan fisik: charger, tas, mouse, atau adaptor yang dulu ikut diterima. Foto kondisi laptop dari beberapa sisi sebelum diserahkan. Mintalah bukti serah terima, entah berupa formulir, email konfirmasi, atau tanda tangan di berita acara, yang mencantumkan tanggal dan kelengkapan. Dokumen kecil ini berguna jika kelak ada pertanyaan soal kondisi atau kelengkapan perangkat."
+    },
+    {
+      "h": "Kesalahan yang Sering Baru Disadari Belakangan",
+      "p": "Beberapa masalah baru terasa beberapa minggu setelah laptop dikembalikan. Pertama, kode autentikasi dua langkah. Jika aplikasi autentikator untuk akun pribadi terpasang di ponsel kantor atau terhubung ke email kantor, kamu bisa terkunci dari akunmu sendiri; pindahkan ke perangkat pribadi selagi masih punya akses. Kedua, langganan berbayar yang tagihannya masuk ke email kantor, sehingga pemberitahuan perpanjangan tidak pernah kamu baca lagi. Ketiga, file pribadi yang hanya ada di folder bersama tim dan ikut terkunci saat akunmu dinonaktifkan. Keempat, menghapus file tanpa mengosongkan Recycle Bin, sehingga file tersebut sebenarnya masih ada. Kelima, lupa bahwa ponsel pribadi pernah tersambung lewat Bluetooth atau aplikasi sinkronisasi ponsel seperti Phone Link, yang bisa menyimpan riwayat pesan atau foto. Masukkan kelima hal ini ke checklist H-7, dan sebagian besar penyesalan pasca-resign bisa dihindari."
+    },
+    {
+      "h": "Setelah Laptop Kembali: Siapkan Perangkat Pengganti Lebih Awal",
+      "p": "Begitu laptop kantor diserahkan, ada jeda sampai kamu punya perangkat sendiri atau mendapat laptop dari tempat kerja baru. Jeda ini sering diisi dengan urusan penting: memperbarui portofolio, wawancara daring, atau mengerjakan proyek lepas. Kalau belum berencana membeli, kamu bisa sewa laptop untuk kebutuhan pribadi dan mengatur jadwal antarnya tepat di sore hari penyerahan, supaya tidak ada hari tanpa perangkat. Di Techpora, sewa harian dimulai dari Rp79.000 untuk HP 14s, sedangkan sewa bulanan unit yang sama Rp1.400.000; daftar unit lain seperti Lenovo ThinkPad, ASUS VivoBook, dan MacBook Air M1 tersedia di halaman layanan. Pilih durasi dari perkiraan jeda tersebut. Satu hal yang sama berlaku di laptop sewaan: perlakukan sebagai perangkat sementara sejak hari pertama. Simpan file di penyimpanan pribadi, dan ulangi langkah H-3 serta H-1 di atas sebelum unitnya dikembalikan."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Kantor Diserahkan, Pekerjaanmu Tetap Jalan",
+    "body": "Kirim tanggal penyerahan laptop kantor dan perkiraan berapa lama kamu butuh perangkat lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya baru selesai kerja dan butuh laptop pribadi sementara. Mulai tanggal: ... Perkiraan durasi: harian / mingguan / bulanan. Kebutuhan: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-laptop-jakarta-pribadi",
+    "internalLabel": "Lihat sewa laptop untuk pribadi"
+  },
+  "related": [
+    "sewa-laptop-setelah-resign-masa-transisi",
+    "backup-file-skripsi-aturan-3-2-1",
+    "rental-laptop-jakarta-timur-kantor-sementara"
+  ],
+  "keywords": [
+    "resign laptop kantor",
+    "hapus data pribadi laptop kantor",
+    "checklist sebelum mengembalikan laptop kantor",
+    "logout akun dari laptop kantor",
+    "pindahkan file pribadi sebelum resign"
+  ],
+  "contextLinks": [
+    {
+      "section": 8,
+      "anchor": "sewa laptop untuk kebutuhan pribadi",
+      "to": "/sewa-laptop-jakarta-pribadi"
+    },
+    {
+      "section": 8,
+      "anchor": "sewa bulanan",
+      "to": "/sewa-laptop-jakarta-bulanan"
+    }
+  ]
+}

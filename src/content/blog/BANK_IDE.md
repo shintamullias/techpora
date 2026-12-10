@@ -6,7 +6,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 ## Darurat & masalah nyata
 - [ ] Laptop mati H-1 sidang skripsi: rencana cadangan jam demi jam — timeline penyelamatan file + opsi sewa harian — pagi Jumat
 - [ ] Laptop diservis 2 minggu: hitung biaya sewa vs menunggu vs beli laptop bekas — kalkulator 3 skenario — sore Kamis
-- [ ] Resign dan laptop kantor dikembalikan: cara memindahkan data pribadi dengan aman — checklist backup — sore Kamis
+- [x] Resign dan laptop kantor dikembalikan: cara memindahkan data pribadi dengan aman — checklist backup — sore Kamis (terbit 10 Des 2026: resign-pisahkan-data-laptop-kantor-h7; timeline H-7 s/d hari H)
 - [ ] Webcam tidak terdeteksi saat ujian online: 9 langkah cek di Windows & macOS — troubleshooting — sore Jumat
 - [ ] Proyektor "no signal" saat presentasi: urutan cek kabel, input source, dan pengaturan layar — sore Rabu
 - [ ] Charger laptop hilang saat dinas di Jakarta: opsi darurat yang realistis — panduan cepat — sore Senin
@@ -52,3 +52,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Sewa MacBook untuk pengguna Windows: kamus shortcut, flashdisk NTFS hanya-baca, aturan satu layar eksternal M1, checklist keluar akun sebelum pengembalian — pagi Kamis (terbit 10 Des 2026: sewa-macbook-pengguna-windows-20-menit)
 - [ ] Presentasi dari MacBook ke proyektor kantor: Mirror vs Extend, resolusi yang aman, dan Presenter View Keynote/PowerPoint di satu layar eksternal — troubleshooting berurutan — sore Rabu (giliran proyektor)
 - [ ] Desainer freelance terima revisi klien di file Windows: cek font hilang, profil warna, dan ekspor PDF/X sebelum kirim dari MacBook sewaan — checklist 10 poin — pagi Kamis
+- [ ] Pindah akun autentikator (2FA) ke HP baru sebelum HP lama dijual atau dikembalikan: urutan per layanan dan kode cadangan yang wajib dicetak — checklist — sore Kamis
+- [ ] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis
