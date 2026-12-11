@@ -7,7 +7,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Laptop mati H-1 sidang skripsi: rencana cadangan jam demi jam — timeline penyelamatan file + opsi sewa harian — pagi Jumat
 - [ ] Laptop diservis 2 minggu: hitung biaya sewa vs menunggu vs beli laptop bekas — kalkulator 3 skenario — sore Kamis
 - [x] Resign dan laptop kantor dikembalikan: cara memindahkan data pribadi dengan aman — checklist backup — sore Kamis (terbit 10 Des 2026: resign-pisahkan-data-laptop-kantor-h7; timeline H-7 s/d hari H)
-- [ ] Webcam tidak terdeteksi saat ujian online: 9 langkah cek di Windows & macOS — troubleshooting — sore Jumat
+- [x] Webcam tidak terdeteksi saat ujian online: 9 langkah cek di Windows & macOS — troubleshooting — sore Jumat (terbit 11 Des 2026: kamera-tidak-terdeteksi-ujian-online; 5 lapis pengecekan + uji 15 menit H-1)
 - [ ] Proyektor "no signal" saat presentasi: urutan cek kabel, input source, dan pengaturan layar — sore Rabu
 - [ ] Charger laptop hilang saat dinas di Jakarta: opsi darurat yang realistis — panduan cepat — sore Senin
 
@@ -56,3 +56,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis
 - [ ] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat
 - [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
+- [ ] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat
+- [ ] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat

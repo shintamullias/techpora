@@ -1,0 +1,79 @@
+{
+  "slug": "kamera-tidak-terdeteksi-ujian-online",
+  "title": "Kamera Tak Terdeteksi Saat Ujian Online? Cek 5 Lapis Ini",
+  "description": "Webcam hitam atau tidak ditemukan saat ujian online dan psikotes? Cek berurutan dari tutup lensa, izin Windows, izin browser, aplikasi lain, sampai driver.",
+  "category": "Mahasiswa",
+  "date": "2026-12-11",
+  "readMinutes": 8,
+  "intro": "Saat kamera tidak terdeteksi menjelang ujian online, jangan langsung menginstal ulang driver. Periksa dari lapisan paling luar ke paling dalam: tutup lensa dan tombol kamera, izin kamera di Windows atau macOS, izin kamera di browser, aplikasi lain yang sedang memakai kamera, lalu baru driver. Sebagian besar kasus selesai di tiga lapis pertama dan hanya butuh beberapa menit. Panduan ini menyusun urutan pengecekan itu, cara membaca pesan error yang muncul, uji 15 menit yang sebaiknya dilakukan sehari sebelum ujian, dan batas kapan sebaiknya berhenti mengulik lalu pindah ke perangkat lain.",
+  "sections": [
+    {
+      "h": "Baca Dulu Gejalanya, Karena Penyebabnya Berbeda",
+      "p": "Kamera yang \"tidak jalan\" bisa berarti empat hal yang berbeda, dan masing-masing mengarah ke lapis pengecekan yang lain. Pertama, gambar hitam tetapi kamera terdaftar: biasanya lensa tertutup penutup privasi atau kamera dimatikan lewat tombol. Kedua, sistem ujian bilang tidak ada kamera sama sekali: bisa karena izin di sistem operasi dimatikan, kamera dinonaktifkan, atau driver bermasalah. Ketiga, muncul pesan izin ditolak di browser: hampir pasti urusan pengaturan situs di browser. Keempat, kamera disebut sedang dipakai: ada aplikasi lain, misalnya aplikasi rapat atau perekam layar, yang masih memegang kamera. Di Windows, kode error juga memberi petunjuk. Menurut halaman bantuan Microsoft, kode 0xA00F4244 berarti kamera tidak ditemukan, sedangkan 0xA00F4243 atau 0x80070005 umumnya muncul saat kamera sedang dipakai aplikasi lain. Catat atau tangkap layar pesan yang muncul sebelum mencoba apa pun. Selain membantu menentukan lapis yang dicek, tangkapan layar itu berguna jika nanti kamu perlu melapor ke panitia ujian."
+    },
+    {
+      "h": "Lapis 1: Fisik, dari Penutup Lensa sampai Colokan USB",
+      "p": "Mulailah dari yang paling sederhana karena justru paling sering terlewat. Banyak laptop sekarang punya penutup lensa geser di atas layar, dan posisinya mudah tergeser saat laptop dimasukkan ke tas. Sebagian laptop juga punya tombol kamera di deretan tombol fungsi, kadang perlu ditekan bersama Fn, atau saklar kecil di sisi bodi. Microsoft menyebut ketiga hal ini sebagai langkah awal yang wajib dicek. Pastikan juga kamu tidak menempelkan stiker atau selotip penutup kamera lalu lupa melepasnya. Jika memakai webcam USB eksternal, cabut lalu colokkan ke port lain, sebaiknya langsung ke bodi laptop, bukan lewat hub atau kabel sambungan. Setelah itu lihat lampu indikator di samping kamera: jika menyala ketika aplikasi kamera dibuka, perangkat kerasnya hidup dan masalahnya ada di lapis berikutnya. Jika lampu tidak pernah menyala sama sekali dan semua lapis di bawah sudah dicek, kemungkinan kerusakan perangkat keras makin besar."
+    },
+    {
+      "h": "Lapis 2: Izin Kamera di Windows dan Uji di Aplikasi Camera",
+      "p": "Di Windows 11, buka Settings, pilih Privacy & security, lalu Camera. Ada tiga sakelar yang perlu menyala: Camera access, Let apps access your camera, dan Let desktop apps access your camera. Sakelar terakhir sering terlewat, padahal browser seperti Chrome dan Edge serta aplikasi yang tidak diunduh dari Microsoft Store termasuk aplikasi desktop. Jika sakelar ini mati, kamera bisa normal di satu aplikasi tetapi gagal di browser tempat ujian berjalan. Setelah itu buka aplikasi Camera bawaan Windows dari menu Start. Ini tes pembeda yang paling berguna. Jika gambar muncul di aplikasi Camera tetapi tidak di halaman ujian, masalahnya ada di browser atau aplikasi ujian, jadi lompat ke lapis 3. Jika di aplikasi Camera pun gagal, masalahnya ada di sistem atau perangkat, jadi lanjutkan ke lapis 4 dan 5. Di Windows 11 juga tersedia pemecah masalah kamera di Settings, System, Troubleshoot, Other troubleshooters, yang layak dijalankan sekali."
+    },
+    {
+      "h": "Lapis 3: Izin di Browser dan Kamera yang Terpilih",
+      "p": "Kebanyakan ujian online dan psikotes berjalan di browser, sehingga izin situs menjadi penentu. Klik ikon di sebelah kiri alamat situs, biasanya berbentuk gembok atau ikon pengaturan, lalu pastikan Camera dan Microphone berstatus Allow. Jika sebelumnya kamu pernah menekan Block, browser tidak akan bertanya lagi sampai izin itu diubah manual. Di Chrome, daftar lengkapnya ada di Settings, Privacy and security, Site settings, Camera. Di halaman yang sama periksa kamera mana yang dipilih sebagai bawaan. Laptop yang pernah dipasangi OBS atau aplikasi efek video kadang punya kamera virtual, dan browser bisa memilih kamera virtual itu sehingga layar tampak hitam walau kamera asli sehat. Pilih nama kamera internal atau webcam USB yang benar, lalu muat ulang halaman ujian. Setelah mengubah izin, tutup tab dan buka lagi. Jika penyelenggara mewajibkan browser tertentu atau aplikasi khusus, ikuti petunjuk mereka, karena pengaturan di Chrome tidak berlaku untuk aplikasi lain."
+    },
+    {
+      "h": "Lapis 4: Aplikasi Lain yang Diam-diam Memegang Kamera",
+      "p": "Kamera laptop pada umumnya hanya bisa dipakai oleh satu aplikasi pada satu waktu. Jika sebelum ujian kamu sempat mencoba kamera di Zoom, Teams, Google Meet di tab lain, WhatsApp Desktop, atau aplikasi perekam layar, aplikasi itu bisa masih berjalan di latar belakang dan mengunci kamera. Tutup tab rapat yang masih terbuka, lalu buka Task Manager dengan Ctrl+Shift+Esc dan akhiri proses aplikasi yang biasa memakai kamera. Periksa juga ikon di pojok kanan bawah taskbar, karena banyak aplikasi rapat tetap aktif di sana walau jendelanya sudah ditutup. Setelah itu lakukan restart penuh, bukan sekadar menutup layar laptop. Microsoft menegaskan bahwa mode sleep tidak sama dengan restart, dan pembaruan driver atau sistem sering baru berlaku setelah komputer benar-benar dinyalakan ulang. Kebiasaan yang membantu: pada hari ujian, nyalakan laptop, langsung buka halaman ujian, dan jangan membuka aplikasi rapat apa pun sebelumnya."
+    },
+    {
+      "h": "Lapis 5: Driver, Antivirus, dan Mode Basic Camera",
+      "p": "Jika aplikasi Camera bawaan pun gagal, barulah periksa lapisan terdalam. Buka Device Manager dan cari kamera di bagian Cameras, Imaging devices, atau Sound, video and game controllers. Jika ada tanda panah ke bawah, kamera dalam keadaan dinonaktifkan, jadi klik kanan dan pilih Enable device. Jika masalah muncul setelah pembaruan Windows, buka Properties, tab Driver, lalu pilih Roll Back Driver bila tombolnya aktif. Jika tidak, pilih Uninstall device, kemudian jalankan Scan for hardware changes atau restart agar driver terpasang ulang. Periksa juga antivirus, karena sebagian program keamanan punya fitur pelindung webcam yang memblokir akses kamera. Untuk Windows 11 versi 24H2 ke atas, Microsoft menyediakan opsi Basic camera yang melewati plug-in pabrikan dan akselerasi perangkat keras, berguna saat efek kamera bawaan pabrikan bermasalah. Jangan lakukan langkah ini pada laptop kantor tanpa izin tim IT, terutama bila pengaturannya dikunci oleh kebijakan perusahaan."
+    },
+    {
+      "h": "Kalau Pakai MacBook: Tiga Tempat yang Perlu Dicek",
+      "p": "Di macOS urutannya lebih pendek. Pertama, buka System Settings, pilih Privacy & Security, lalu Camera, dan pastikan browser atau aplikasi ujian yang kamu pakai sudah diberi izin. Jika aplikasinya baru saja diberi izin, macOS biasanya meminta aplikasi itu ditutup dan dibuka lagi, jadi keluar sepenuhnya dengan Cmd+Q, bukan sekadar menutup jendela. Kedua, cek izin situs di browser. Di Chrome caranya sama seperti di Windows, sedangkan di Safari pengaturannya ada di menu Settings, tab Websites, bagian Camera. Ketiga, tutup aplikasi lain yang mungkin memakai kamera, seperti FaceTime, Photo Booth, atau aplikasi rapat. Lampu hijau di samping kamera MacBook menyala saat kamera aktif, jadi jika lampu itu menyala padahal halaman ujian belum dibuka, ada aplikasi lain yang memegangnya. Bila semua sudah benar tetapi gambar tetap tidak muncul, lakukan restart penuh. Bagi yang biasa memakai Windows, tempat menu macOS memang perlu waktu untuk dihafal, jadi lakukan pengecekan ini sehari sebelumnya."
+    },
+    {
+      "h": "Uji 15 Menit Sehari Sebelum Ujian",
+      "p": "Masalah kamera hampir selalu lebih mudah ditangani sehari sebelumnya daripada sepuluh menit sebelum sesi dimulai. Sisihkan 15 menit pada H-1 dengan urutan berikut. Menit 0 sampai 3: restart laptop, lalu buka aplikasi Camera dan pastikan gambar muncul dan lampu indikator menyala. Menit 3 sampai 6: buka situs ujian atau tautan system check dari penyelenggara memakai browser yang mereka minta, lalu izinkan kamera dan mikrofon. Menit 6 sampai 10: jalankan tes perangkat yang tersedia dan rekam pendek suara serta wajah bila ada fiturnya. Menit 10 sampai 13: atur posisi duduk, cahaya dari depan, dan pastikan wajah terlihat jelas. Menit 13 sampai 15: tangkap layar hasil tes dan catat nomor kontak panitia. Setelah lulus uji, jangan memasang aplikasi baru atau menjalankan pembaruan besar sampai ujian selesai. Pastikan juga charger ikut disiapkan, karena tes dengan kamera menyala cenderung menguras baterai lebih cepat."
+    },
+    {
+      "h": "Kapan Berhenti Mengulik dan Pindah Perangkat",
+      "p": "Mengulik driver satu jam sebelum ujian adalah taruhan yang buruk. Patokan sederhana: jika kamera sudah gagal di aplikasi Camera bawaan setelah lapis 1 sampai 4 dicek dan waktu ujian tinggal kurang dari dua jam, beralihlah ke rencana cadangan. Pilihan pertama adalah webcam USB eksternal, karena dengan driver UVC standar umumnya langsung dikenali Windows dan macOS tanpa instalasi tambahan. Pilihan kedua adalah laptop lain yang sudah lulus system check penyelenggara. Sebelum berpindah, baca aturan ujianmu: sebagian penyelenggara mengunci sesi ke satu perangkat atau meminta kamu melapor lebih dulu, jadi kirim tangkapan layar error ke panitia sesuai kanal resminya. Jika laptopmu bermasalah dan ujian masih beberapa hari lagi, sewa laptop untuk satu atau dua hari bisa menjadi jalan tengah sambil laptop utama diperiksa. Unit di layanan sewa laptop untuk ujian online Techpora dicek kamera, mikrofon, baterai, dan Wi-Fi-nya sebelum diserahkan, dan tetap jalankan uji 15 menit di atas begitu unit sampai."
+    }
+  ],
+  "cta": {
+    "heading": "Ujian Sebentar Lagi, Kamera Laptop Tak Bisa Diandalkan?",
+    "body": "Kirim tanggal ujian, jenis tesnya, dan browser atau aplikasi yang diminta penyelenggara lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya butuh laptop untuk ujian online. Tanggal ujian: ... Jenis tes: ... Browser/aplikasi yang diminta: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-laptop-ujian-online",
+    "internalLabel": "Lihat sewa laptop untuk ujian online"
+  },
+  "related": [
+    "persiapan-teknis-wawancara-kerja-online",
+    "sewa-laptop-ujian-online-uas-3-skenario",
+    "sewa-macbook-pengguna-windows-20-menit"
+  ],
+  "keywords": [
+    "kamera tidak terdeteksi saat ujian online",
+    "webcam laptop tidak berfungsi",
+    "cara mengizinkan kamera di browser",
+    "kamera hitam saat psikotes online",
+    "cek kamera sebelum ujian online"
+  ],
+  "contextLinks": [
+    {
+      "section": 8,
+      "anchor": "sewa laptop untuk ujian online",
+      "to": "/sewa-laptop-ujian-online"
+    },
+    {
+      "section": 8,
+      "anchor": "sewa laptop harian",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ],
+  "coverImage": null
+}
