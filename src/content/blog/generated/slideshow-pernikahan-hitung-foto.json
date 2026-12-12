@@ -1,0 +1,75 @@
+{
+  "slug": "slideshow-pernikahan-hitung-foto",
+  "title": "Slideshow Pernikahan: Berapa Foto untuk Putaran 10 Menit?",
+  "description": "Hitung jumlah foto slideshow pernikahan atau syukuran, atur putar berulang di PowerPoint, matikan sleep dan notifikasi, lalu uji 10 menit di lokasi.",
+  "category": "Event",
+  "date": "2026-12-12",
+  "readMinutes": 7,
+  "intro": "Untuk satu putaran slideshow berdurasi 10 menit dengan 7 detik per foto, siapkan sekitar 85 foto. Rumusnya: menit dikali 60, lalu dibagi detik per foto. Angka 7 detik hanya titik awal yang bisa kamu sesuaikan setelah mencoba. Sisanya soal ketahanan: tayangan harus berputar sendiri berjam-jam, laptop tidak boleh tertidur, dan notifikasi pribadi tidak boleh muncul di layar besar. Panduan ini untuk panitia keluarga yang kebagian tugas proyektor di pernikahan, lamaran, atau syukuran.",
+  "sections": [
+    {
+      "h": "Hitung Jumlah Foto Sebelum Mulai Memilih",
+      "p": "Kesalahan yang paling merepotkan adalah meminta semua keluarga mengirim foto tanpa batas, lalu menerima ratusan berkas semalam sebelum acara. Tentukan dulu panjang satu putaran, baru hitung kuotanya. Rumusnya: jumlah foto sama dengan durasi dalam detik dibagi detik per foto. Putaran 5 menit dengan 7 detik per foto butuh sekitar 43 foto, putaran 10 menit sekitar 85 foto, dan putaran 15 menit sekitar 128 foto. Bila resepsi berlangsung tiga jam, putaran 15 menit akan terulang 12 kali, sedangkan putaran 5 menit terulang 36 kali. Tamu datang dan pergi, jadi pengulangan itu wajar. Setelah kuota ketemu, bagi per babak, misalnya masa kecil kedua mempelai, sekolah dan kuliah, masa perkenalan, lalu keluarga besar. Dengan jatah yang jelas, tiap pihak keluarga tahu batas kirimannya dan porsinya terasa adil."
+    },
+    {
+      "h": "Kumpulkan dan Rapikan Foto dalam Satu Folder",
+      "p": "Minta foto dikirim sebagai dokumen atau lewat folder penyimpanan daring, bukan sebagai foto biasa di aplikasi chat, karena pengiriman biasa umumnya memperkecil gambar dan hasilnya tampak pecah di layar besar. Buat satu folder utama, lalu beri nama berkas dengan nomor urut tiga digit diikuti babaknya, misalnya 001-kecil, 002-kecil, dan seterusnya, supaya urutannya tidak teracak saat diimpor. Foto lama hasil cetak bisa dipindai, atau difoto tegak lurus di bawah cahaya siang tanpa lampu kilat. Buang gambar ganda, buram, dan yang orangnya terpotong. Satu aturan sopan yang sering terlupa: tanyakan ke mempelai apakah ada foto atau orang yang tidak ingin ditampilkan. Lebih mudah menghapusnya sekarang daripada menekan tombol lewati di depan tamu undangan. Simpan salinan folder asli di tempat lain sebelum mulai mengedit."
+    },
+    {
+      "h": "Susun di PowerPoint tanpa Menempel Satu per Satu",
+      "p": "Di PowerPoint untuk Windows, buka tab Insert, pilih Photo Album, lalu New Photo Album. Klik File/Disk, pilih semua foto dari folder yang sudah bernomor, atur urutannya bila perlu, kemudian klik Create. Puluhan slide terbentuk dalam sekali langkah. Sebelum mengimpor, samakan ukuran slide dengan layar lewat tab Design, Slide Size: umumnya 16:9 untuk televisi dan proyektor layar lebar, atau 4:3 bila resolusi asli proyektornya demikian, jadi cek dulu spesifikasi unitnya. Foto tegak tidak perlu dipaksa memenuhi layar. Biarkan ada tepi gelap daripada kepala terpotong. Teks cukup untuk judul babak, ditulis besar dan pendek. Jika berkas menjadi berat, pakai fitur Compress Pictures pada tab Picture Format, lalu periksa lagi ketajaman beberapa foto. Di PowerPoint versi Mac, langkah dan menunya bisa berbeda, jadi coba jauh hari."
+    },
+    {
+      "h": "Atur agar Berputar Sendiri sampai Dihentikan",
+      "p": "Tayangan yang berhenti di slide terakhir membuat operator harus siaga sepanjang resepsi. Ada dua pengaturan yang perlu dipasang. Pertama, buka tab Transitions, pada bagian Advance Slide centang After, isi 7 detik, lalu klik Apply To All agar berlaku ke semua slide. Kedua, buka tab Slide Show, pilih Set Up Slide Show, centang Loop continuously until 'Esc', dan pastikan opsi Using timings, if present terpilih. Gunakan satu jenis transisi yang lembut saja. Ingat bahwa lama transisi ikut menambah durasi total, jadi putar sekali penuh sambil menyalakan stopwatch dan sesuaikan jumlah foto bila meleset jauh. Bila ingin musik dari laptop, sisipkan lewat Insert, Audio, lalu pilih Play in Background di tab Playback. Kalau gedung sudah punya pemain musik atau band, lebih aman tayangannya tanpa suara."
+    },
+    {
+      "h": "Matikan Semua yang Bisa Muncul di Layar Besar",
+      "p": "Layar proyektor memperbesar apa pun, termasuk pesan grup keluarga. Di Windows 11, buka Settings, System, Notifications, lalu nyalakan Do not disturb. Setelah itu buka Settings, System, Power & battery, masuk ke pengaturan batas waktu layar dan sleep, kemudian pilih Never untuk kondisi tersambung listrik. Periksa juga screen saver dan set ke None. Tutup aplikasi chat, email, dan sinkronisasi penyimpanan daring, bukan hanya diperkecil. Jalankan pembaruan Windows beberapa hari sebelumnya supaya tidak ada permintaan restart saat tamu sedang makan. Charger wajib tersambung sepanjang acara, dengan kabel yang direkatkan ke lantai agar tidak tersandung. Jika memakai laptop pribadi, buat akun pengguna terpisah khusus acara, sehingga desktop, berkas kerja, dan akun pribadimu tidak ikut terlihat saat ada yang meminjam laptop untuk memutar video."
+    },
+    {
+      "h": "Jadwal H-7 sampai Jam Acara",
+      "p": "H-7: tetapkan durasi putaran, kuota foto per babak, dan satu orang pengumpul. Tanyakan ke pengelola gedung soal layar, meja proyektor, stopkontak, dan pengeras suara, karena tidak semuanya otomatis tersedia. H-5: tutup pengiriman foto. Kiriman yang terlambat masuk daftar cadangan, bukan ke tayangan utama. H-3: susun slide, pasang transisi dan pengulangan, lalu tonton sekali penuh bersama satu anggota keluarga untuk menangkap salah nama. H-2: ekspor juga sebagai video MP4 lewat File, Export, Create a Video sebagai cadangan. H-1: salin berkas presentasi dan videonya ke flashdisk, uji di laptop yang akan dipakai, dan siapkan kabel HDMI serta kabel rol. Pada hari acara, datang sebelum dekorasi selesai menutup jalur kabel. Operator memegang satu lembar catatan berisi tombol penting, nomor penanggung jawab, dan letak berkas cadangan."
+    },
+    {
+      "h": "Uji 10 Menit di Lokasi",
+      "p": "Uji di rumah tidak memberi tahu apa pun soal cahaya gedung. Lakukan pengecekan ini di tempat, dengan lampu seperti saat acara. Menit pertama dan kedua: sambungkan kabel, tekan Windows+P, pilih Duplicate. Menit ketiga sampai keempat: luruskan gambar, atur fokus, dan pastikan tidak ada bagian terpotong. Menit kelima sampai keenam: berdiri di kursi tamu paling belakang, baca judul babak, dan periksa apakah wajah di foto gelap masih terlihat. Bila pudar, redupkan lampu dekat layar, pindahkan layar dari arah jendela, atau perkecil ukuran gambar agar lebih terang. Menit ketujuh sampai kesembilan: biarkan berputar melewati slide terakhir untuk memastikan kembali ke awal. Menit terakhir: coba tombol B untuk menggelapkan layar saat akad, doa, atau sambutan, lalu tekan B lagi untuk melanjutkan. Catat posisi proyektor dengan selotip."
+    },
+    {
+      "h": "Kalau Harus Meminjam atau Menyewa Perangkat",
+      "p": "Hitung kebutuhan dari yang paling sederhana. Jika gedung punya televisi besar di dekat pintu masuk, itu bisa cukup untuk tamu yang lewat tanpa proyektor sama sekali. Untuk layar di ruang resepsi, perhatikan terang proyektor dan pencahayaan ruangan. Di Techpora, sewa proyektor Jakarta mencakup ViewSonic SP3 portabel dengan tarif Rp150.000 per hari untuk ruang kecil, dan Epson EB-E600 3500 lumens dengan tarif Rp200.000 per hari. Bila juga perlu laptop, sewa laptop harian HP 14s Rp79.000, sehingga pasangan EB-E600 dan HP 14s berjumlah Rp279.000 untuk satu hari, di luar biaya antar sesuai jarak. Ingin uji di lokasi sehari sebelumnya? Masukkan hari tambahan itu ke hitungan. Sebelum memesan, tanyakan kelengkapan kabel dan pastikan aplikasi presentasi yang kamu butuhkan tersedia di unitnya. Layar dan pengeras suara pastikan terpisah dengan pengelola gedung."
+    }
+  ],
+  "cta": {
+    "heading": "Kebagian Tugas Proyektor di Acara Keluarga?",
+    "body": "Kirim tanggal acara, ukuran ruangan, dan apakah butuh laptop sekaligus lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya butuh proyektor untuk acara keluarga. Tanggal: ... Ukuran ruangan: ... Perlu laptop juga: ya/tidak. Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-proyektor-jakarta",
+    "internalLabel": "Lihat pilihan sewa proyektor"
+  },
+  "related": [
+    "jarak-proyektor-ke-layar-sewa-jakarta",
+    "cara-menyambung-proyektor-ke-laptop",
+    "rencana-b-presentasi-8-kegagalan-teknis"
+  ],
+  "keywords": [
+    "slideshow foto pernikahan",
+    "cara membuat slideshow pernikahan di powerpoint",
+    "slideshow berulang otomatis",
+    "proyektor untuk acara pernikahan",
+    "berapa foto untuk slideshow"
+  ],
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "sewa proyektor Jakarta",
+      "to": "/sewa-proyektor-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "sewa laptop harian",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ],
+  "coverImage": null
+}

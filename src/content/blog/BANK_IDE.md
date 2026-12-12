@@ -14,7 +14,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 ## Profesi & aktivitas spesifik
 - [x] Laptop untuk admin live shopping: spesifikasi minimum OBS/streaming dan setup 2 layar — pagi Kamis (terbit sore Senin 7 Des 2026: laptop-admin-live-shopping-tes-beban-biaya)
 - [ ] Fotografer pernikahan butuh laptop cadangan untuk tethering & backup kartu memori — sore Senin
-- [ ] Panitia pernikahan/syukuran: menyiapkan slideshow dan proyektor tanpa drama — sore Sabtu
+- [x] Panitia pernikahan/syukuran: menyiapkan slideshow dan proyektor tanpa drama — sore Sabtu (terbit 12 Des 2026: slideshow-pernikahan-hitung-foto; rumus jumlah foto + jadwal H-7 + uji 10 menit)
 - [ ] Musim lapor SPT Tahunan: kebutuhan laptop & printer untuk staf pajak dan UMKM — cek tenggat resmi — pagi Minggu
 - [ ] Guru les privat & bimbel: laptop + proyektor mini untuk kelas kecil di rumah — sore Rabu
 - [ ] Peserta bootcamp coding/data: spesifikasi laptop yang benar-benar dibutuhkan per jenis bootcamp — pagi Kamis
@@ -58,3 +58,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
 - [ ] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat
 - [ ] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat
+- [ ] Nobar atau acara malam tahun baru di gang/halaman: jam mulai agar gambar proyektor terlihat, kabel listrik luar ruang, dan rencana saat hujan — sore Sabtu
+- [ ] Rapat akhir tahun dengan polling dan kuis dari satu laptop: uji koneksi, tampilan QR dari kursi belakang, dan cara cadangan tanpa internet — sore Sabtu
