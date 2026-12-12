@@ -43,7 +43,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Terima laptop sore atau pagi? Pola jam ambil pesanan laptop (bukan kategori lain) dan dampaknya ke hitungan 24 jam — pagi Selasa
 - [ ] Butuh laptop hanya Senin–Jumat selama 3 minggu: bandingkan 3x mingguan, bulanan, dan harian putus-sambung beserta ongkos antar bolak-balik — pagi Selasa
 - [x] Tugas besar kelompok di Bandung: menggabungkan file tanpa kacau — tabel pemilik bagian, pola nama file, jadwal H-5 — sore Selasa (terbit 8 Des 2026: tugas-besar-kelompok-bandung-gabung-file)
-- [ ] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa
+- [x] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa (terbit pagi Sabtu 12 Des 2026: sewa-laptop-jogja-presentasi-kelompok-gantian; hitungan patungan per anggota + naskah serah-terima)
 - [ ] Kuota habis saat unggah tugas: hitung lama unggah dari ukuran file dan kecepatan, plus cara mengecilkan PDF dan video — sore Jumat
 - [ ] Teks lagu dan susunan acara di proyektor 4:3: ukuran huruf minimum diuji dari kursi paling belakang, templat slide siap salin — sore Rabu
 - [x] Printer untuk kartu nama meja dan sertifikat acara akhir tahun: hitung jumlah lembar, waktu cetak dari uji 5 lembar, dan cadangan kertas tebal — pagi Rabu (giliran printer) (terbit sore Rabu 9 Des 2026: cetak-sertifikat-kartu-meja-printer-acara)
@@ -54,3 +54,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Desainer freelance terima revisi klien di file Windows: cek font hilang, profil warna, dan ekspor PDF/X sebelum kirim dari MacBook sewaan — checklist 10 poin — pagi Kamis
 - [ ] Pindah akun autentikator (2FA) ke HP baru sebelum HP lama dijual atau dikembalikan: urutan per layanan dan kode cadangan yang wajib dicetak — checklist — sore Kamis
 - [ ] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis
+- [ ] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat
+- [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
