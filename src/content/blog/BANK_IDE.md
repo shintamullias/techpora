@@ -60,3 +60,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat
 - [ ] Nobar atau acara malam tahun baru di gang/halaman: jam mulai agar gambar proyektor terlihat, kabel listrik luar ruang, dan rencana saat hujan — sore Sabtu
 - [ ] Rapat akhir tahun dengan polling dan kuis dari satu laptop: uji koneksi, tampilan QR dari kursi belakang, dan cara cadangan tanpa internet — sore Sabtu
+- [x] Sewa pribadi: pilih 2 dokumen pendukung mana yang dititipkan tanpa mengganggu agenda (SIM, paspor, KTM, tiket Nataru) — matriks coret per dokumen + pesan siap salin — pagi Minggu (terbit 13 Des 2026: sewa-laptop-pribadi-pilih-dokumen-jaminan)
+- [ ] Sewa melewati libur Natal–Tahun Baru: tentukan jam terima dan kembali bila jadwal mudik berubah, plus daftar yang harus disepakati soal perpanjangan — pagi Minggu
+- [ ] Pindah kos atau keluar kota saat masa sewa masih berjalan: apa yang harus dikabarkan ke penyedia dan cara membawa unit dengan aman di kereta — sore Minggu
