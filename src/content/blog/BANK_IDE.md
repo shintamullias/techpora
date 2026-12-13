@@ -63,3 +63,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Sewa pribadi: pilih 2 dokumen pendukung mana yang dititipkan tanpa mengganggu agenda (SIM, paspor, KTM, tiket Nataru) — matriks coret per dokumen + pesan siap salin — pagi Minggu (terbit 13 Des 2026: sewa-laptop-pribadi-pilih-dokumen-jaminan)
 - [ ] Sewa melewati libur Natal–Tahun Baru: tentukan jam terima dan kembali bila jadwal mudik berubah, plus daftar yang harus disepakati soal perpanjangan — pagi Minggu
 - [ ] Pindah kos atau keluar kota saat masa sewa masih berjalan: apa yang harus dikabarkan ke penyedia dan cara membawa unit dengan aman di kereta — sore Minggu
+- [x] WFA Nataru dari kampung: kuota hotspot per jam rapat, gladi 20 menit, dan urutan turun kualitas — sore Minggu (terbit 13 Des 2026: wfa-nataru-hitung-kuota-rapat-laptop)
+- [ ] Verifikasi dua langkah dan VPN kantor gagal saat login dari kota lain: apa yang disiapkan sebelum berangkat dan siapa yang dihubungi — troubleshooting — sore Kamis
+- [ ] Tutup buku 4 Januari dari rumah: cara menguji printer dan scanner sewaan untuk dokumen awal tahun sebelum libur, termasuk tinta dan kertas — checklist — sore Rabu

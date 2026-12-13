@@ -1,0 +1,68 @@
+{
+  "slug": "wfa-nataru-hitung-kuota-rapat-laptop",
+  "title": "WFA 23 Desember dari Kampung: Berapa Kuota per Jam Rapat?",
+  "description": "WFA Nataru jatuh 23 Desember dan 4 Januari. Hitung kuota hotspot per jam rapat video, gladi 20 menit di rumah, dan siapkan laptop sebelum berangkat.",
+  "category": "Profesional",
+  "date": "2026-12-13",
+  "readMinutes": 6,
+  "intro": "Kalau rapat memakai hotspot, siapkan sekitar 2 GB per jam untuk video grup 720p, atau sekitar 0,7 GB per jam untuk 360p. Itu hitungan batas atas dari angka bandwidth yang dipublikasikan Zoom, bukan jaminan pemakaianmu. Imbauan WFA libur Natal dan Tahun Baru jatuh pada 23 Desember 2026 dan 4 Januari 2027, jadi masih ada waktu untuk menghitung, menguji laptop, dan memutuskan rencana cadangan sebelum berangkat.",
+  "sections": [
+    {
+      "h": "Dua Tanggal WFA dan Kalender di Sekitarnya",
+      "p": "Surat Edaran Menteri Ketenagakerjaan Nomor M/11/HK.04/XII/2026, tertanggal 10 Desember 2026, mengimbau perusahaan swasta menerapkan WFA pada Rabu 23 Desember 2026 dan Senin 4 Januari 2027. Sifatnya imbauan, disesuaikan dengan kebutuhan operasional, sehingga jangan membeli tiket sebelum atasan atau HRD mengonfirmasi. WFA juga bukan libur: tugas tetap berjalan, upah dibayar penuh, dan cuti tahunan tidak dipotong. Susunan kalendernya begini. Tanggal 23 WFA, 24 cuti bersama, 25 Natal, lalu 26 dan 27 akhir pekan. Tanggal 28 sampai 31 kembali ke jadwal kerja biasa di kantormu. Kemudian 1 Januari libur, 2 dan 3 akhir pekan, dan 4 Januari WFA. Artinya, orang yang pulang tanggal 22 malam dan baru kembali sesudah tanggal 27 hanya punya satu hari kerja jarak jauh, tetapi hari itu jatuh tepat di depan libur panjang."
+    },
+    {
+      "h": "Rumus Kuota: Ubah Mbps Menjadi GB per Jam",
+      "p": "Rumusnya pendek: jumlahkan kecepatan unggah dan unduh dalam Mbps, kalikan 3.600 detik, bagi 8, lalu bagi 1.000 untuk mendapat GB. Zoom mencantumkan perkiraan puncak rapat grup 720p sekitar 2,6 Mbps unggah dan 1,8 Mbps unduh. Totalnya 4,4 Mbps, atau kira-kira 1,98 GB per jam. Untuk 360p berkualitas tinggi angkanya 1 Mbps dan 0,6 Mbps, totalnya 1,6 Mbps atau 0,72 GB per jam. Suara saja berkisar 60 sampai 80 kbps, sehingga dengan arah unggah dan unduh dihitung, satu jam rapat tanpa video tidak sampai 0,1 GB. Berbagi layar tanpa gambar wajah tambahannya kecil, sekitar 50 sampai 75 kbps. Aplikasi rapat lain dan kondisi jaringan bisa memberi hasil berbeda, jadi perlakukan angka ini sebagai pagu untuk membeli kuota, lalu koreksi dengan hasil ujimu sendiri."
+    },
+    {
+      "h": "Contoh Anggaran untuk Satu Hari Kerja",
+      "p": "Ini contoh, sesuaikan dengan agendamu. Satu jam rapat tim dengan video 720p memakan sekitar 1,98 GB. Dua jam rapat lain diturunkan ke 360p, sekitar 1,44 GB. Satu jam diskusi dengan suara dan berbagi layar, sekitar 0,15 GB. Jumlah empat jam itu kurang lebih 3,6 GB. Tambahkan ruang 30 persen untuk surel, dokumen daring, sambung ulang ketika sinyal putus, dan rapat yang molor, hasilnya sekitar 4,7 GB. Bandingkan dengan empat jam yang semuanya 720p: hampir 8 GB sebelum pekerjaan lain dihitung. Selisihnya datang dari satu keputusan sederhana, yaitu kapan kamera perlu tajam. Periksa juga apakah paketmu membatasi tethering atau memisahkan kuota menurut jam dan aplikasi, sebab angka besar di kemasan belum tentu seluruhnya bisa dipakai laptop."
+    },
+    {
+      "h": "Lima Setelan yang Menahan Kuota",
+      "p": "Pertama, di Windows 11 buka properti jaringan hotspot lalu aktifkan metered connection, sehingga unduhan pembaruan otomatis lebih ditahan. Di macOS, nyalakan Low Data Mode pada detail jaringan Wi-Fi. Kedua, jeda sinkronisasi penyimpanan awan selama rapat; satu folder foto yang tiba-tiba terunggah bisa menghabiskan lebih banyak daripada rapatnya. Ketiga, matikan opsi video HD di aplikasi rapat bila tidak diperlukan. Keempat, tutup tab yang memutar video, termasuk yang tersembunyi di belakang jendela kerja. Kelima, unduh berkas besar, seperti bahan presentasi dan lampiran, selagi masih di Wi-Fi rumah atau kantor. Jangan mematikan pembaruan keamanan secara permanen hanya demi hemat. Tunda saja, lalu jalankan lagi setelah kembali ke jaringan tetap. Catat setelan yang kamu ubah supaya tidak lupa mengembalikannya sesudah 4 Januari."
+    },
+    {
+      "h": "Gladi 20 Menit Hari Minggu, 20 Desember",
+      "p": "Jangan menguji sambungan pertama kali pada pagi WFA. Pada Minggu 20 Desember, matikan Wi-Fi rumah, sambungkan laptop ke hotspot ponsel, lalu buat rapat percobaan 20 menit bersama satu teman. Sebelum mulai, lihat angka pemakaian data: di Windows ada pada menu Data usage di pengaturan jaringan lanjutan, di macOS bisa dilihat lewat tab Network di Activity Monitor. Jalankan 10 menit dengan video dan 10 menit suara plus berbagi layar, lalu catat selisihnya. Kalikan hasil tiap 10 menit dengan enam untuk mendapat angka per jam versimu. Sekalian cek mikrofon, kamera, headset, akses VPN kantor, dan kode verifikasi dua langkah yang mungkin diminta dari lokasi baru. Kalau ada yang gagal, masih tersisa hari kerja Senin dan Selasa untuk meminta bantuan tim IT."
+    },
+    {
+      "h": "Di Kampung: Sinyal, Listrik, dan Rencana Turun Kualitas",
+      "p": "Sinyal di rumah orang tua bisa sangat berbeda antar ruangan. Begitu sampai, coba dekat jendela, teras, dan kamar, lalu pilih titik yang paling stabil, bukan sekadar yang barnya paling penuh. Siapkan urutan mundur sejak awal agar tidak panik saat rapat: turunkan video ke 360p, matikan kamera, hentikan video masuk bila aplikasimu menyediakan, lalu pindah ke panggilan suara lewat ponsel dan kirim bahan lewat chat. Sampaikan urutan itu ke pimpinan rapat sebelum mulai. Untuk listrik, isi penuh laptop dan ponsel malam sebelumnya, bawa charger asli serta stopkontak perpanjangan, dan ingat bahwa ponsel yang menjadi hotspot sambil dipakai akan lebih cepat habis. Simpan dokumen yang harus selesai hari itu agar bisa dibuka luring."
+    },
+    {
+      "h": "Kalau Laptop Kantor Tidak Boleh Dibawa",
+      "p": "Sebagian kantor melarang perangkat keluar dari Jabodetabek atau dari gedung, dan sebagian orang hanya punya komputer meja. Tanyakan dulu apakah akun kerja boleh dibuka di perangkat non-kantor. Bila boleh, sewa bisa menjadi pilihan. Contoh HP 14s dengan tarif harian Rp79.000: hanya untuk 23 Desember dan 4 Januari sebagai dua pesanan terpisah berarti Rp158.000, belum termasuk ongkos antar. Kalau unit dipegang lima hari, 23 sampai 27, hitungan hariannya Rp395.000, masih di bawah paket mingguan Rp450.000. Masa sewa dihitung 24 jam sejak unit diterima, jadi jam terima menentukan jumlah harinya. Antar tersedia untuk Jakarta, Bekasi, Depok, dan Tangerang. Membawa unit ke luar kota wajib ditanyakan dan disepakati lebih dulu, termasuk jadwal kembali saat hari libur. Rinciannya ada di halaman sewa laptop harian Jakarta."
+    },
+    {
+      "h": "Checklist Sebelum Pintu Kos atau Rumah Dikunci",
+      "p": "Gunakan daftar ini pada 22 Desember. Persetujuan WFA sudah tertulis. Kuota hotspot cukup sesuai hitungan, plus cadangan dari operator atau SIM lain bila ada. Hasil gladi tercatat. VPN dan verifikasi dua langkah sudah dicoba. Berkas penting tersimpan luring dan punya salinan di tempat kedua. Laptop dikunci dengan kata sandi, enkripsi bawaan diperiksa, dan kunci pemulihannya disimpan terpisah dari tas. Charger, mouse, headset, dan kabel masuk satu kantong. Tas laptop tetap di tangan atau dekat kaki sepanjang perjalanan, bukan di bagasi. Nomor tim IT kantor tersimpan di ponsel. Terakhir, beri tahu rekan jam kamu bisa dihubungi, terutama bila perjalanan pulang memotong jam kerja. Untuk penyewaan atas nama sendiri, syarat dokumennya berbeda dari sewa kantor, jadi baca dulu halaman sewa laptop Jakarta pribadi."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh Laptop untuk Hari WFA?",
+    "body": "Kirim tanggal pakai, lokasi terima, dan rencana membawa unit. Admin mengonfirmasi stok dan syaratnya lewat WhatsApp 0821-7798-4041.",
+    "waMessage": "Halo Techpora, saya perlu laptop untuk WFA akhir tahun. Tanggal pakai, lokasi terima, dan rencana bawa unit:",
+    "internalPath": "/sewa-laptop-jakarta-pribadi",
+    "internalLabel": "Lihat sewa laptop Jakarta pribadi"
+  },
+  "related": [
+    "kalender-kerja-akhir-tahun-2026-checklist-laptop",
+    "sewa-laptop-wfh-kerja-remote-jakarta",
+    "keamanan-data-laptop-sewaan"
+  ],
+  "keywords": "wfa nataru 2026, kuota zoom per jam, wfa dari kampung halaman, hotspot untuk rapat online, wfa 23 desember",
+  "contextLinks": [
+    {
+      "section": 6,
+      "anchor": "sewa laptop harian Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "sewa laptop Jakarta pribadi",
+      "to": "/sewa-laptop-jakarta-pribadi"
+    }
+  ]
+}
