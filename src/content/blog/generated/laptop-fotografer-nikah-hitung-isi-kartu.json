@@ -1,0 +1,73 @@
+{
+  "slug": "laptop-fotografer-nikah-hitung-isi-kartu",
+  "title": "Laptop Fotografer Nikah: Hitung Isi Kartu Dulu, Baru Spek",
+  "description": "Pilih laptop fotografer pernikahan dari jumlah foto: rumus ruang SSD dan lama salin kartu, syarat Lightroom Classic, port, serta uji tethering H-2.",
+  "category": "Panduan",
+  "date": "2026-12-14",
+  "readMinutes": 6,
+  "intro": "Laptop untuk fotografer pernikahan sebaiknya dipilih dari tugasnya di hari acara, bukan dari nama prosesornya. Hitung dulu berapa gigabyte yang akan masuk, berapa lama menyalinnya, dan lewat port apa kartu serta kamera tersambung. Setelah itu baru cocokkan RAM, ruang SSD, dan versi sistem operasi dengan aplikasi yang kamu pakai. Di bawah ini rumusnya, lengkap dengan uji singkat sebelum hari H.",
+  "sections": [
+    {
+      "h": "Tentukan Dulu Peran Laptop di Hari Acara",
+      "p": "Saat menyiapkan laptop untuk acara, ada tiga peran yang sering tercampur, padahal tuntutannya berbeda. Pertama, tempat salinan cadangan: laptop hanya memindahkan isi kartu memori dan menyimpan file dengan aman. Kedua, layar tethering: kamera tersambung kabel dan hasil jepretan langsung muncul untuk dicek fokus atau diperlihatkan kepada keluarga pengantin, misalnya saat sesi foto pelaminan. Ketiga, meja edit cepat: memilih beberapa foto, memberi preset, lalu mengekspor untuk ditayangkan hari itu juga. Peran pertama terutama butuh ruang kosong dan port yang tepat. Peran kedua butuh aplikasi yang mendukung model kameramu serta kabel yang tidak mudah lepas. Peran ketiga paling berat karena pratinjau, preset, dan ekspor berjalan bersamaan. Tulis peran mana yang benar-benar akan dijalankan dan siapa operatornya. Fotografer yang sendirian biasanya tidak sempat mengedit di tengah acara, jadi jangan membayar kemampuan yang tidak akan terpakai."
+    },
+    {
+      "h": "Rumus Ruang: Frame Kali Ukuran File",
+      "p": "Rumusnya sederhana: kebutuhan ruang = jumlah frame x ukuran file per frame. Ambil ukuran rata-rata dari folder pemotretan lamamu, bukan dari brosur kamera. Sebagai contoh asumsi: 2.000 frame dalam format RAW plus JPEG dengan total 40 MB per frame menghasilkan sekitar 80.000 MB atau 80 GB. Kalau ada dua fotografer dengan jumlah yang sama, angkanya menjadi 160 GB. Setelah itu tambahkan cadangan sekitar 30 persen untuk katalog, pratinjau, dan hasil ekspor, sehingga contoh pertama menjadi 104 GB dan contoh kedua 208 GB. Bandingkan dengan ruang kosong yang terlihat di laptop, bukan kapasitas di label. SSD 256 GB sudah terpakai sebagian oleh sistem dan aplikasi, sehingga skenario dua fotografer bisa tidak muat. Siapkan juga drive eksternal milikmu sendiri sebagai salinan kedua, dan jangan format kartu kamera sebelum dua salinan selesai diperiksa."
+    },
+    {
+      "h": "Rumus Waktu Salin: Jangan Percaya Angka di Kartu",
+      "p": "Lama menyalin = ukuran data dibagi kecepatan nyata. Standar SD menyebut batas antarmuka 104 MB per detik untuk UHS-I dan sampai 312 MB per detik untuk UHS-II, tetapi itu batas atas jalur, bukan janji kecepatan kartu, pembaca kartu, atau drive milikmu. Contoh asumsi: 80 GB dengan kecepatan nyata 80 MB per detik butuh sekitar 1.000 detik, atau hampir 17 menit. Di 40 MB per detik waktunya menjadi sekitar 33 menit. Salinan kedua ke drive eksternal menambah waktu lagi. Cara mendapatkan angkamu sendiri: salin folder 5 GB dari kartu, ukur dengan stopwatch, lalu bagi 5.000 MB dengan jumlah detiknya. Hasil uji ini menentukan kapan kamu mulai menyalin. Lebih baik mencicil saat jeda akad dan resepsi daripada menunggu semua selesai ketika kru sudah ingin pulang dan venue akan ditutup."
+    },
+    {
+      "h": "RAM dan Versi Sistem untuk Lightroom Classic",
+      "p": "Per halaman persyaratan Adobe yang diperiksa pada Desember 2026, Lightroom Classic versi 16 meminta RAM minimal 8 GB dan menyarankan 16 GB atau lebih. Sistem operasinya minimal Windows 11 versi 24H2 atau macOS Sequoia 15, dengan SSD cepat sebagai anjuran. Artinya RAM 8 GB memenuhi syarat minimum saja. Untuk salin dan cek foto masih masuk akal, tetapi edit massal ribuan frame bisa terasa berat. Poin yang sering terlewat justru versi sistem: laptop dengan Windows lama tidak bisa memasang versi terbaru walaupun RAM-nya cukup. Sebelum menyewa atau meminjam, tanyakan versi Windows atau macOS yang terpasang. Pastikan juga kamu boleh memasang aplikasi, punya lisensi sendiri, dan sempat mengunduhnya sebelum hari acara. Jika kamu memakai Capture One atau aplikasi bawaan merek kamera, cek halaman persyaratannya masing-masing karena angkanya tidak sama."
+    },
+    {
+      "h": "Port: Penentu yang Sering Baru Ketahuan di Venue",
+      "p": "Hitung semua yang harus tersambung bersamaan: pembaca kartu, kabel tethering, drive cadangan, charger, dan kadang layar tambahan. MacBook Air M1, misalnya, hanya punya dua port Thunderbolt / USB 4 dan satu colokan headphone, tanpa slot kartu SD menurut spesifikasi Apple. Satu port bisa habis untuk daya, sehingga kamu perlu hub atau pembaca kartu USB-C. Pada laptop Windows, jenis port berbeda antarunit, jadi jangan menebak dari merek. Minta foto sisi kiri dan kanan unit yang akan kamu terima. Untuk tethering, bawa kabel yang cocok dengan port kamera, uji panjangnya, dan ikat di dekat sambungan agar tarikan tidak langsung mengenai soket. Drive yang akan berpindah antara Windows dan Mac lebih aman memakai format exFAT. Ganti format hanya pada drive kosong karena proses itu menghapus seluruh isinya."
+    },
+    {
+      "h": "Mencocokkan Unit dengan Tugas, Bukan Gengsi",
+      "p": "Katalog Techpora memberi beberapa pilihan. HP 14s bertarif Rp79.000 per hari dengan RAM 8 GB, SSD 512GB dan HDD 1TB, sehingga ruangnya paling lapang untuk peran cadangan. Prosesornya AMD A9 yang tergolong lama, jadi jangan menganggapnya mampu menjalankan Lightroom terbaru sebelum menanyakan versi Windows. Acer Aspire 5 i5 bertarif Rp175.000 per hari dengan SSD 256GB. MacBook Air M1 dan MacBook Pro M1 bertarif Rp250.000 per hari, juga dengan RAM 8 GB dan SSD 256GB. Dengan sewa laptop harian selama dua hari, HP 14s menjadi Rp158.000, Aspire 5 Rp350.000, dan MacBook Rp500.000. Kalau tugasnya hanya menampung salinan, selisih harga itu lebih berguna untuk drive cadangan. Kalau kamu sudah hafal alur kerja di macOS dan perlu tethering, MacBook lebih masuk akal daripada belajar sistem baru di hari acara."
+    },
+    {
+      "h": "Uji H-2: Dua Puluh Menit yang Menyelamatkan Hari H",
+      "p": "Lakukan uji ini dengan laptop, kamera, kabel, dan drive yang sama persis dengan yang akan dibawa. Pertama, buka aplikasi dan pastikan akunmu aktif, termasuk saat internet dimatikan. Kedua, cek daftar dukungan tethering: Adobe mencantumkan Canon, Fujifilm, Leica, Nikon, dan Sony, tetapi tiap model punya versi aplikasi minimum. Menurut catatan Adobe, tethering Nikon menyimpan foto hanya ke komputer, bukan ke kartu kamera, jadi rencanakan salinan kedua. Ketiga, jepret 50 frame beruntun dan hitung apakah semuanya masuk. Keempat, cabut lalu pasang lagi kabel untuk mengetahui cara memulihkan sambungan. Kelima, salin folder uji ke drive eksternal dan buka beberapa file RAW dari salinan tersebut. Keenam, jalankan dengan baterai selama sesi uji dan catat penurunannya. Matikan mode tidur otomatis serta pembaruan yang bisa memulai ulang laptop. Satu kegagalan saat H-2 masih bisa diperbaiki, sedangkan kegagalan saat prosesi berlangsung memaksamu mencabut kabel, memotret ke kartu memori, dan merelakan pratinjau langsung."
+    },
+    {
+      "h": "Sebelum Laptop Dikembalikan atau Disimpan",
+      "p": "Pekerjaan belum selesai ketika acara bubar. Pastikan folder foto ada di dua tempat terpisah, lalu cocokkan jumlah file dan total ukurannya dengan isi kartu. Buka acak beberapa RAW dari awal, tengah, dan akhir acara. Baru setelah itu pindahkan dari laptop pinjaman, hapus katalog serta ekspor yang berisi wajah klien, keluar dari akun Adobe, penyimpanan awan, dan pesan instan, lalu kosongkan tempat sampah. Foto pernikahan adalah data pribadi orang lain, sehingga jangan meninggalkannya di perangkat yang akan dipakai penyewa berikutnya. Jadwalkan waktu pengembalian setelah proses salin, bukan tepat setelah resepsi. Kalau menyewa, hitung dari jam unit diterima dan beri ruang untuk uji H-2 serta pemindahan data. Mengambil terlalu mepet sering membuat uji dilewati, padahal justru itulah alasan utama menyiapkan laptop lebih awal."
+    }
+  ],
+  "cta": {
+    "heading": "Siapkan Laptop Cadangan untuk Jadwal Pemotretan",
+    "body": "Kirim tanggal acara, peran laptop, perkiraan ukuran data, dan port yang dibutuhkan lewat WhatsApp 0821-7798-4041. Tanyakan juga versi Windows atau macOS unit yang tersedia.",
+    "waMessage": "Halo Techpora, saya fotografer dan butuh laptop untuk acara. Tanggal, peran (cadangan/tethering/edit), dan perkiraan data:",
+    "internalPath": "/sewa-laptop-jakarta-pribadi",
+    "internalLabel": "Lihat sewa laptop Jakarta untuk pribadi"
+  },
+  "related": [
+    "slideshow-pernikahan-hitung-foto",
+    "sewa-macbook-pengguna-windows-20-menit",
+    "cara-cek-laptop-sewaan-saat-serah-terima"
+  ],
+  "keywords": "laptop untuk fotografer wedding, laptop tethering kamera, backup foto pernikahan, spek laptop Lightroom Classic, sewa laptop fotografer",
+  "contextLinks": [
+    {
+      "section": 5,
+      "anchor": "sewa laptop harian",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 4,
+      "anchor": "MacBook Air M1",
+      "to": "/sewa-macbook"
+    },
+    {
+      "section": 0,
+      "anchor": "laptop untuk acara",
+      "to": "/sewa-laptop-event-jakarta"
+    }
+  ]
+}

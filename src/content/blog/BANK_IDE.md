@@ -13,7 +13,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 
 ## Profesi & aktivitas spesifik
 - [x] Laptop untuk admin live shopping: spesifikasi minimum OBS/streaming dan setup 2 layar — pagi Kamis (terbit sore Senin 7 Des 2026: laptop-admin-live-shopping-tes-beban-biaya)
-- [ ] Fotografer pernikahan butuh laptop cadangan untuk tethering & backup kartu memori — sore Senin
+- [x] Fotografer pernikahan butuh laptop cadangan untuk tethering & backup kartu memori — sore Senin (terbit 14 Des 2026: laptop-fotografer-nikah-hitung-isi-kartu; rumus ruang & waktu salin + uji H-2)
 - [x] Panitia pernikahan/syukuran: menyiapkan slideshow dan proyektor tanpa drama — sore Sabtu (terbit 12 Des 2026: slideshow-pernikahan-hitung-foto; rumus jumlah foto + jadwal H-7 + uji 10 menit)
 - [ ] Musim lapor SPT Tahunan: kebutuhan laptop & printer untuk staf pajak dan UMKM — cek tenggat resmi — pagi Minggu
 - [ ] Guru les privat & bimbel: laptop + proyektor mini untuk kelas kecil di rumah — sore Rabu
@@ -69,3 +69,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Ambil & kembalikan laptop di Rawamangun naik LRT: batas kereta 20.00 vs hitungan 24 jam + ongkos 4 perjalanan — pagi Senin (terbit 14 Des 2026: sewa-laptop-jakarta-timur-naik-lrt)
 - [ ] Datang dari Bekasi/Depok naik KRL lalu LRT dari Manggarai untuk ambil laptop: bandingkan total ongkos & waktu dengan biaya antar (cek rute & jam terbaru) — pagi Senin
 - [ ] Laptop sewaan kehujanan di perjalanan musim hujan: apa yang dilakukan 10 menit pertama, apa yang jangan, dan cara melapor dengan video bukti — troubleshooting — sore Senin
+- [ ] Cek versi Windows/macOS sebelum pinjam atau sewa laptop: aplikasi mana yang menolak sistem lama dan cara melihat versinya dalam 1 menit — sore Senin
+- [ ] Videografer acara: hitung ukuran rekaman per jam dari bitrate kamera sebelum memilih laptop untuk memindahkan dan memotong klip — sore Senin
