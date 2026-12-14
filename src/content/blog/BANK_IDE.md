@@ -66,3 +66,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] WFA Nataru dari kampung: kuota hotspot per jam rapat, gladi 20 menit, dan urutan turun kualitas — sore Minggu (terbit 13 Des 2026: wfa-nataru-hitung-kuota-rapat-laptop)
 - [ ] Verifikasi dua langkah dan VPN kantor gagal saat login dari kota lain: apa yang disiapkan sebelum berangkat dan siapa yang dihubungi — troubleshooting — sore Kamis
 - [ ] Tutup buku 4 Januari dari rumah: cara menguji printer dan scanner sewaan untuk dokumen awal tahun sebelum libur, termasuk tinta dan kertas — checklist — sore Rabu
+- [x] Ambil & kembalikan laptop di Rawamangun naik LRT: batas kereta 20.00 vs hitungan 24 jam + ongkos 4 perjalanan — pagi Senin (terbit 14 Des 2026: sewa-laptop-jakarta-timur-naik-lrt)
+- [ ] Datang dari Bekasi/Depok naik KRL lalu LRT dari Manggarai untuk ambil laptop: bandingkan total ongkos & waktu dengan biaya antar (cek rute & jam terbaru) — pagi Senin
+- [ ] Laptop sewaan kehujanan di perjalanan musim hujan: apa yang dilakukan 10 menit pertama, apa yang jangan, dan cara melapor dengan video bukti — troubleshooting — sore Senin
