@@ -41,7 +41,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Operator proyektor di gereja/masjid/aula RT: cek lumens vs ukuran ruang dan jam terang — daftar periksa 10 menit sebelum acara — sore Rabu
 - [ ] Laptop untuk analisis data mahasiswa (Excel besar, SPSS, Python): kapan RAM 8 GB mulai tersendat dan tes sederhananya — sore Senin
 - [ ] Terima laptop sore atau pagi? Pola jam ambil pesanan laptop (bukan kategori lain) dan dampaknya ke hitungan 24 jam — pagi Selasa
-- [ ] Butuh laptop hanya Senin–Jumat selama 3 minggu: bandingkan 3x mingguan, bulanan, dan harian putus-sambung beserta ongkos antar bolak-balik — pagi Selasa
+- [x] Butuh laptop hanya Senin–Jumat selama 3 minggu: bandingkan 3x mingguan, bulanan, dan harian putus-sambung beserta ongkos antar bolak-balik — pagi Selasa (terbit 15 Des 2026: sewa-laptop-senin-jumat-3-minggu; 4 cara pesan + titik impas ongkos per unit)
 - [x] Tugas besar kelompok di Bandung: menggabungkan file tanpa kacau — tabel pemilik bagian, pola nama file, jadwal H-5 — sore Selasa (terbit 8 Des 2026: tugas-besar-kelompok-bandung-gabung-file)
 - [x] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa (terbit pagi Sabtu 12 Des 2026: sewa-laptop-jogja-presentasi-kelompok-gantian; hitungan patungan per anggota + naskah serah-terima)
 - [ ] Kuota habis saat unggah tugas: hitung lama unggah dari ukuran file dan kecepatan, plus cara mengecilkan PDF dan video — sore Jumat
@@ -71,3 +71,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Laptop sewaan kehujanan di perjalanan musim hujan: apa yang dilakukan 10 menit pertama, apa yang jangan, dan cara melapor dengan video bukti — troubleshooting — sore Senin
 - [ ] Cek versi Windows/macOS sebelum pinjam atau sewa laptop: aplikasi mana yang menolak sistem lama dan cara melihat versinya dalam 1 menit — sore Senin
 - [ ] Videografer acara: hitung ukuran rekaman per jam dari bitrate kamera sebelum memilih laptop untuk memindahkan dan memotong klip — sore Senin
+- [ ] Sewa bulanan dimulai tanggal berapa? Cocokkan masa sewa dengan tanggal mulai dan akhir kontrak proyek agar tidak membayar hari menganggur — kalender hitung mundur — pagi Selasa
+- [ ] Tim 3 orang dengan jadwal shift: satu laptop sewaan bergantian vs tiga unit — hitungan jam pakai, serah-terima antarshift, dan pemisahan akun — pagi Selasa
