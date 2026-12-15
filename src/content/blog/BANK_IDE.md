@@ -54,7 +54,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Desainer freelance terima revisi klien di file Windows: cek font hilang, profil warna, dan ekspor PDF/X sebelum kirim dari MacBook sewaan — checklist 10 poin — pagi Kamis
 - [ ] Pindah akun autentikator (2FA) ke HP baru sebelum HP lama dijual atau dikembalikan: urutan per layanan dan kode cadangan yang wajib dicetak — checklist — sore Kamis
 - [ ] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis
-- [ ] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat
+- [x] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat (terbit sore Selasa 15 Des 2026: bimbingan-online-dari-kos-jogja-uji-15-menit; uji 15 menit + hitung daya tahan baterai)
 - [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
 - [ ] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat
 - [ ] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat
@@ -73,3 +73,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Videografer acara: hitung ukuran rekaman per jam dari bitrate kamera sebelum memilih laptop untuk memindahkan dan memotong klip — sore Senin
 - [ ] Sewa bulanan dimulai tanggal berapa? Cocokkan masa sewa dengan tanggal mulai dan akhir kontrak proyek agar tidak membayar hari menganggur — kalender hitung mundur — pagi Selasa
 - [ ] Tim 3 orang dengan jadwal shift: satu laptop sewaan bergantian vs tiga unit — hitungan jam pakai, serah-terima antarshift, dan pemisahan akun — pagi Selasa
+- [ ] Revisi skripsi lewat komentar Word dan Google Docs: cara membaca, membalas, dan menandai selesai per komentar dosen tanpa merusak format — checklist — sore Selasa (giliran Bandung)
+- [ ] Mengecilkan PDF skripsi dan lampiran sebelum unggah ke portal kampus: uji ukuran, pilihan kompresi, dan cek keterbacaan tabel — langkah demi langkah — sore Jumat
