@@ -75,3 +75,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Tim 3 orang dengan jadwal shift: satu laptop sewaan bergantian vs tiga unit — hitungan jam pakai, serah-terima antarshift, dan pemisahan akun — pagi Selasa
 - [ ] Revisi skripsi lewat komentar Word dan Google Docs: cara membaca, membalas, dan menandai selesai per komentar dosen tanpa merusak format — checklist — sore Selasa (giliran Bandung)
 - [ ] Mengecilkan PDF skripsi dan lampiran sebelum unggah ke portal kampus: uji ukuran, pilihan kompresi, dan cek keterbacaan tabel — langkah demi langkah — sore Jumat
+- [x] Libur Nataru di Bandung: tanggal terima vs hari kerja, tiga skenario tarif 23 Des–4 Jan dan jam serah terima dekat stasiun — pagi Rabu (giliran Bandung) (terbit 16 Des 2026: sewa-laptop-bandung-libur-nataru)
+- [ ] Datang ke Bandung untuk seminar kampus atau sidang satu hari: susun jadwal mundur dari jam tampil ke jam serah terima laptop, lengkap dengan uji port proyektor ruangan — pagi Rabu (giliran Bandung)
+- [ ] Serah terima sewa jatuh di tanggal merah 2027: cek kalender sebelum memesan harian, contoh geser tanggal terima/kembali di blok libur Maret dan Mei — sore Minggu
