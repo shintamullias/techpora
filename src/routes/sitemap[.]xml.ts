@@ -13,22 +13,26 @@ interface SitemapEntry {
   priority?: string;
 }
 
+// Perbarui saat halaman layanan/area diubah isinya supaya Google merayapi ulang.
+const HALAMAN_DIPERBARUI = "2026-12-16";
+
 export const Route = createFileRoute("/sitemap.xml")({
   server: {
     handlers: {
       GET: async () => {
         const entries: SitemapEntry[] = [
-          { path: "/", changefreq: "weekly", priority: "1.0" },
-          { path: "/sewa-laptop-jakarta", changefreq: "weekly", priority: "0.95" },
-          { path: "/rental-laptop-jakarta", changefreq: "weekly", priority: "0.9" },
-          { path: "/sewa-macbook", changefreq: "monthly", priority: "0.8" },
-          { path: "/sewa-printer-jakarta", changefreq: "monthly", priority: "0.8" },
-          { path: "/sewa-proyektor-jakarta", changefreq: "monthly", priority: "0.8" },
+          { path: "/", changefreq: "weekly", priority: "1.0", lastmod: HALAMAN_DIPERBARUI },
+          { path: "/sewa-laptop-jakarta", changefreq: "weekly", priority: "0.95", lastmod: HALAMAN_DIPERBARUI },
+          { path: "/rental-laptop-jakarta", changefreq: "weekly", priority: "0.9", lastmod: HALAMAN_DIPERBARUI },
+          { path: "/sewa-macbook", changefreq: "monthly", priority: "0.8", lastmod: HALAMAN_DIPERBARUI },
+          { path: "/sewa-printer-jakarta", changefreq: "monthly", priority: "0.8", lastmod: HALAMAN_DIPERBARUI },
+          { path: "/sewa-proyektor-jakarta", changefreq: "monthly", priority: "0.8", lastmod: HALAMAN_DIPERBARUI },
           { path: "/blog", changefreq: "weekly", priority: "0.8" },
           ...areas.map<SitemapEntry>((a) => ({
             path: `/${a.slug}`,
             changefreq: "monthly",
             priority: "0.7",
+            lastmod: HALAMAN_DIPERBARUI,
           })),
           ...posts.map<SitemapEntry>((p) => ({
             path: `/blog/${p.slug}`,

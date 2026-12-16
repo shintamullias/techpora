@@ -5,8 +5,10 @@ import { getUnitImage } from "@/assets/units";
 import { Button } from "@/components/ui/button";
 import type { AreaData } from "@/data/areas";
 import { buildWaSimple, waLink } from "@/lib/wa";
+import { areaLokal } from "@/data/area-lokal";
 
 export function AreaPage({ area }: { area: AreaData }) {
+  const lokal = areaLokal[area.slug];
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* HEADER */}
@@ -58,6 +60,39 @@ export function AreaPage({ area }: { area: AreaData }) {
             </div>
           </div>
         </section>
+
+        {lokal && (
+          <section className="border-b border-border py-14">
+            <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+              <h2 className="text-2xl font-bold sm:text-3xl">Panduan sewa laptop di {area.area}</h2>
+              {lokal.panduan.map((s) => (
+                <div key={s.h} className="mt-8">
+                  <h3 className="text-lg font-semibold">{s.h}</h3>
+                  <p className="mt-2 leading-relaxed text-muted-foreground">{s.p}</p>
+                </div>
+              ))}
+              <h2 className="mt-12 text-2xl font-bold sm:text-3xl">Pertanyaan seputar sewa laptop di {area.area}</h2>
+              <dl className="mt-6 divide-y divide-border border-y border-border">
+                {lokal.faq.map((f) => (
+                  <div key={f.q} className="py-4">
+                    <dt className="font-semibold">{f.q}</dt>
+                    <dd className="mt-1.5 text-muted-foreground">{f.a}</dd>
+                  </div>
+                ))}
+              </dl>
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    mainEntity: lokal.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+                  }),
+                }}
+              />
+            </div>
+          </section>
+        )}
 
         {/* HIGHLIGHTS */}
         <section className="bg-secondary/40 border-b border-border py-14">
