@@ -50,7 +50,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Cetak undangan dan name tag tamu dari daftar Excel: tata letak label per lembar A4, uji geser posisi, dan cadangan jika printer menolak kertas label — sore Rabu
 - [ ] Scan tumpukan dokumen untuk laporan akhir tahun atau arsip RT: urutan scan, resolusi cukup, penamaan file, dan menggabung jadi satu PDF — sore Rabu
 - [x] Sewa MacBook untuk pengguna Windows: kamus shortcut, flashdisk NTFS hanya-baca, aturan satu layar eksternal M1, checklist keluar akun sebelum pengembalian — pagi Kamis (terbit 10 Des 2026: sewa-macbook-pengguna-windows-20-menit)
-- [ ] Presentasi dari MacBook ke proyektor kantor: Mirror vs Extend, resolusi yang aman, dan Presenter View Keynote/PowerPoint di satu layar eksternal — troubleshooting berurutan — sore Rabu (giliran proyektor)
+- [x] Presentasi dari MacBook ke proyektor kantor: Mirror vs Extend, resolusi yang aman, dan Presenter View Keynote/PowerPoint di satu layar eksternal — troubleshooting berurutan — sore Rabu (giliran proyektor) (terbit 16 Des 2026: macbook-ke-proyektor-mirror-atau-extend; urutan 7 langkah + hitungan pita hitam 4:3)
 - [ ] Desainer freelance terima revisi klien di file Windows: cek font hilang, profil warna, dan ekspor PDF/X sebelum kirim dari MacBook sewaan — checklist 10 poin — pagi Kamis
 - [ ] Pindah akun autentikator (2FA) ke HP baru sebelum HP lama dijual atau dikembalikan: urutan per layanan dan kode cadangan yang wajib dicetak — checklist — sore Kamis
 - [ ] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis
@@ -78,3 +78,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Libur Nataru di Bandung: tanggal terima vs hari kerja, tiga skenario tarif 23 Des–4 Jan dan jam serah terima dekat stasiun — pagi Rabu (giliran Bandung) (terbit 16 Des 2026: sewa-laptop-bandung-libur-nataru)
 - [ ] Datang ke Bandung untuk seminar kampus atau sidang satu hari: susun jadwal mundur dari jam tampil ke jam serah terima laptop, lengkap dengan uji port proyektor ruangan — pagi Rabu (giliran Bandung)
 - [ ] Serah terima sewa jatuh di tanggal merah 2027: cek kalender sebelum memesan harian, contoh geser tanggal terima/kembali di blok libur Maret dan Mei — sore Minggu
+- [ ] Ubah slide 16:9 ke 4:3 tanpa gambar gepeng: urutan di PowerPoint dan Google Slides, apa yang harus digeser manual, dan cek dari proyektor — sore Rabu
+- [ ] Printer macet di tengah cetak laporan akhir tahun: cara menarik kertas sesuai arah jalur, halaman mana yang harus diulang, dan cara mencetak sisanya saja — sore Rabu

@@ -1,0 +1,68 @@
+{
+  "slug": "macbook-ke-proyektor-mirror-atau-extend",
+  "title": "MacBook ke Proyektor: Mirror atau Extend? Cek 7 Langkah",
+  "description": "Cara menyambung MacBook ke proyektor: 7 langkah, cek saat tak ada sinyal, pilih Mirror atau Extend, dan hitungan pita hitam di proyektor 4:3.",
+  "category": "Panduan",
+  "date": "2026-12-16",
+  "readMinutes": 6,
+  "intro": "Untuk menyambung MacBook ke proyektor, pasang adaptor yang sesuai, pilih sumber HDMI di proyektor, lalu atur fungsi layar di System Settings bagian Displays. Pakai Extend bila kamu butuh catatan pembicara, dan Mirror bila audiens harus melihat persis layarmu. Panduan ini memakai contoh MacBook Air M1 dan proyektor 4:3, lengkap dengan cara menelusuri layar kosong dan hitungan mengapa muncul pita hitam.",
+  "sections": [
+    {
+      "h": "Sebelum Mencolok: Cocokkan Port dan Bawa Adaptor yang Tepat",
+      "p": "MacBook Air M1 tidak punya lubang HDMI. Yang tersedia hanya dua port Thunderbolt / USB 4 berbentuk USB-C, sehingga sambungan ke HDMI atau VGA harus lewat adaptor yang dibeli atau dibawa terpisah. Proyektor Epson EB-E600, menurut brosur resmi Epson, menerima satu masukan HDMI dan dua masukan VGA. Pilih HDMI bila bisa, karena gambar dan suara berjalan dalam satu kabel. Kalau ruangan hanya menyediakan kabel VGA, siapkan adaptor USB-C ke VGA dan ingat bahwa suara tidak ikut terbawa. Sebelum berangkat, taruh tiga benda dalam satu kantong: adaptor, kabel HDMI, dan charger MacBook. Model MacBook lain bisa punya susunan port berbeda, jadi lihat sisi laptopmu sendiri, jangan mengandalkan ingatan. Bila menyewa, tanyakan sejak awal apakah adaptor tersedia atau harus kamu bawa."
+    },
+    {
+      "h": "Urutan 7 Langkah Menyambung, dari Stopkontak sampai Slide",
+      "p": "Ikuti urutan ini supaya kalau gagal, kamu tahu berhenti di mana. Satu, nyalakan proyektor dan tunggu logo atau layar siapnya muncul. Dua, pasang adaptor ke MacBook, lalu kabel HDMI ke adaptor dan proyektor. Tiga, bila muncul permintaan izin aksesori di layar MacBook, pilih izinkan. Empat, pilih sumber HDMI lewat tombol sumber di proyektor atau remote. Lima, buka menu Apple, System Settings, lalu Displays, dan pastikan nama proyektor atau layar kedua terlihat. Enam, klik nama layar itu dan tentukan fungsinya lewat menu Use as. Tujuh, buka slide dan jalankan dari halaman pertama sambil melihat layar besar, bukan layar laptop. Nama menu bisa sedikit berbeda antarversi macOS. Jika sudah berhasil, jangan cabut apa pun sampai acara selesai."
+    },
+    {
+      "h": "Layar Proyektor Tetap Kosong? Telusuri Tiga Titik Ini",
+      "p": "Mulai dari proyektor. Kalau yang tampil pesan tanpa sinyal, cek apakah sumbernya benar HDMI, bukan VGA, dan apakah kedua ujung kabel tertancap penuh. Titik kedua adalah izin aksesori. Pada MacBook Apple silicon, aksesori USB atau Thunderbolt baru bisa diminta persetujuan; pengaturannya ada di System Settings, Privacy & Security, bagian Accessories. Kalau permintaan izin tadi terlewat atau ditolak, cabut adaptor lalu pasang lagi dalam keadaan MacBook tidak terkunci. Titik ketiga adalah Displays. Bila layar kedua sama sekali tidak muncul di sana, masalahnya ada di jalur fisik: ganti satu komponen setiap kali, mulai dari kabel, lalu adaptor, lalu nyalakan ulang MacBook. Mengganti tiga hal sekaligus membuatmu tidak tahu mana yang rusak, padahal itu penting saat melapor ke pengelola ruangan atau penyedia sewa."
+    },
+    {
+      "h": "Mirror atau Extend: Pilih dari Siapa yang Perlu Melihat Apa",
+      "p": "Mirror menampilkan isi yang sama di layar MacBook dan proyektor. Pilihan ini cocok untuk demo aplikasi, mengisi lembar kerja bersama peserta, atau saat kamu berdiri membelakangi layar dan ingin mengoperasikan sambil melihat laptop saja. Kekurangannya, notifikasi, catatan, dan folder yang kamu buka ikut terlihat. Extend menjadikan proyektor layar kedua: slide di depan audiens, catatan pembicara tetap di laptop. Ini pilihan untuk presentasi berbicara seperti sidang atau pitching. Kalau layar sudah terlanjur bertumpuk dan ingin dipisah, buka Displays, tahan tombol Option, lalu geser salah satu gambar layar ke samping, seperti dijelaskan panduan Apple untuk Keynote. Sebelum mode Extend dipakai di depan orang, latih memindahkan jendela ke layar kedua, karena kursor bisa terasa hilang."
+    },
+    {
+      "h": "Hitungan Bidang Hitam: Layar MacBook Tidak Sama dengan 4:3",
+      "p": "Ini yang sering mengejutkan. Brosur Epson mencantumkan EB-E600 beresolusi asli XGA, yaitu 1024 x 768, dengan rasio 4:3. Layar MacBook Air M1 berasio 16:10. Kalau gambar 16:10 dipaskan utuh ke lebar 1024 piksel, tingginya 1024 x 10 / 16 = 640 piksel. Sisanya 128 piksel menjadi pita hitam, sekitar 17 persen bidang proyektor. Slide 16:9 lebih pendek lagi: 1024 x 9 / 16 = 576 piksel, sehingga 192 piksel atau 25 persen tidak terpakai. Slide 4:3 mengisi 768 piksel penuh. Jadi untuk proyektor seperti ini, buat slide berukuran 4:3 dan tampilkan dalam mode Extend. Hasil Mirror bisa berbeda tergantung resolusi yang dipilih macOS, maka tetap lihat layar besar. Ubah ukuran slide sebelum menata isi, sebab mengubahnya belakangan menggeser gambar dan kotak teks."
+    },
+    {
+      "h": "Catatan Pembicara di Keynote dan PowerPoint",
+      "p": "Di Keynote, matikan mirroring dulu, pilih slide awal, lalu jalankan lewat Play dalam mode layar penuh. Menurut panduan Apple, slide tampil di layar eksternal dan tampilan presenter di Mac. Kalau posisinya terbalik, tekan tombol X sampai benar. Di PowerPoint, buka tab Slide Show dan mulai dari awal dengan Presenter View aktif. Bila catatan malah muncul di proyektor, cari pengaturan layar di bagian atas Presenter View lalu pilih tukar tampilan presenter dan slide; letak tombolnya dapat berbeda di versi Mac. Setelah itu uji tombol panah, Esc, dan pointer. Simpan juga salinan PDF berukuran sama. PDF tidak membawa animasi, tetapi susunan huruf dan gambarnya tidak bergeser bila kamu terpaksa pindah ke komputer lain di ruangan."
+    },
+    {
+      "h": "Suara, Notifikasi, dan Layar Tidur: Tiga Gangguan Kecil",
+      "p": "Sebelum peserta masuk, putar cuplikan video yang akan dipakai. Lewat HDMI, buka System Settings, Sound, lalu pilih keluaran yang diinginkan. Brosur Epson mencantumkan speaker bawaan EB-E600 berupa satu speaker mono 5 watt, sehingga untuk ruangan besar sebaiknya siapkan pengeras suara sendiri dan sambungkan ke MacBook. Berikutnya notifikasi: aktifkan mode Fokus atau Jangan Ganggu, lalu tutup aplikasi pesan. Terakhir, colokkan charger dan atur agar layar tidak mati saat kamu berbicara lama tanpa menyentuh laptop. Setelah acara, kembalikan pengaturan yang tadi diubah. Kalau laptopnya sewaan atau pinjaman, keluarkan akun pribadimu, hapus berkas presentasi yang berisi data sensitif, dan kosongkan folder unduhan sebelum unit berpindah tangan."
+    },
+    {
+      "h": "Uji 10 Menit H-1 dan Cadangan Bila Tetap Gagal",
+      "p": "Kalau unit bisa diterima sehari sebelumnya, lakukan uji pendek dengan perangkat yang sama persis. Menit 1 sampai 3: sambungkan dan pastikan gambar muncul. Menit 4 sampai 5: coba Mirror, lalu Extend. Menit 6 sampai 8: jalankan slide, baca huruf terkecil dari jarak kursi paling belakang, dan putar video. Menit 9: cabut kabel lalu pasang lagi untuk melihat apakah pengaturannya kembali. Menit 10: tulis urutan yang berhasil di selembar kertas. Siapkan cadangan berupa PDF di flashdisk yang bisa dibaca komputer lain. Bila menyewa dari Techpora, tarif harian resmi MacBook Air M1 Rp250.000 dan Epson EB-E600 Rp200.000, di luar ongkos antar; konfirmasi ketersediaan unit dan adaptor lewat WhatsApp 0821-7798-4041."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh MacBook atau Proyektor untuk Presentasi?",
+    "body": "Kirim tanggal, lokasi, ukuran ruangan, dan jenis port yang tersedia lewat WhatsApp 0821-7798-4041. Minta konfirmasi unit, adaptor, dan ongkos antar.",
+    "waMessage": "Halo Techpora, saya mau sewa MacBook dan proyektor untuk presentasi. Tanggal dan lokasi saya:",
+    "internalPath": "/sewa-proyektor-jakarta",
+    "internalLabel": "Lihat sewa proyektor Jakarta"
+  },
+  "related": [
+    "cara-menyambung-proyektor-ke-laptop",
+    "jarak-proyektor-ke-layar-sewa-jakarta",
+    "sewa-macbook-pengguna-windows-20-menit"
+  ],
+  "keywords": "cara menyambung macbook ke proyektor, macbook tidak muncul di proyektor, mirror atau extend mac, presenter view macbook, proyektor 4:3 pita hitam",
+  "contextLinks": [
+    {
+      "section": 0,
+      "anchor": "Lihat unit sewa MacBook",
+      "to": "/sewa-macbook"
+    },
+    {
+      "section": 7,
+      "anchor": "Sewa perangkat untuk acara di Jakarta",
+      "to": "/sewa-laptop-event-jakarta"
+    }
+  ]
+}
