@@ -53,7 +53,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Presentasi dari MacBook ke proyektor kantor: Mirror vs Extend, resolusi yang aman, dan Presenter View Keynote/PowerPoint di satu layar eksternal — troubleshooting berurutan — sore Rabu (giliran proyektor) (terbit 16 Des 2026: macbook-ke-proyektor-mirror-atau-extend; urutan 7 langkah + hitungan pita hitam 4:3)
 - [ ] Desainer freelance terima revisi klien di file Windows: cek font hilang, profil warna, dan ekspor PDF/X sebelum kirim dari MacBook sewaan — checklist 10 poin — pagi Kamis
 - [ ] Pindah akun autentikator (2FA) ke HP baru sebelum HP lama dijual atau dikembalikan: urutan per layanan dan kode cadangan yang wajib dicetak — checklist — sore Kamis
-- [ ] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis
+- [x] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis (terbit 17 Des 2026: laptop-minta-recovery-key-bitlocker; diperluas ke laptop pribadi, peta 5 tempat kunci + uji 10 menit)
 - [x] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat (terbit sore Selasa 15 Des 2026: bimbingan-online-dari-kos-jogja-uji-15-menit; uji 15 menit + hitung daya tahan baterai)
 - [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
 - [ ] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat
@@ -83,3 +83,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Desain spanduk/backdrop di laptop 8 GB: hitung piksel dan MB dari ukuran cetak, mitos skala 1:10, uji 15 menit — pagi Kamis (terbit 17 Des 2026: sewa-laptop-desain-spanduk-hitung-file)
 - [ ] Editor video pendek: hitung GB footage per jam dari bitrate HP, ruang kosong minimum di SSD 256GB, dan urutan pindah file sebelum unit dikembalikan — pagi Kamis
 - [ ] Ekspor file cetak dari laptop pinjaman: font hilang, teks dikonversi ke kurva, tepi lebihan, dan cek hasil PDF 10 poin sebelum dikirim ke percetakan — sore Kamis
+- [ ] Lupa kata sandi akun Microsoft atau PIN Windows di laptop pribadi H-1 tenggat: jalur pemulihan resmi, apa yang menghapus data, dan cara kerja sementara — troubleshooting — sore Kamis
+- [ ] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis
