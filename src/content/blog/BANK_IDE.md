@@ -80,3 +80,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Serah terima sewa jatuh di tanggal merah 2027: cek kalender sebelum memesan harian, contoh geser tanggal terima/kembali di blok libur Maret dan Mei — sore Minggu
 - [ ] Ubah slide 16:9 ke 4:3 tanpa gambar gepeng: urutan di PowerPoint dan Google Slides, apa yang harus digeser manual, dan cek dari proyektor — sore Rabu
 - [ ] Printer macet di tengah cetak laporan akhir tahun: cara menarik kertas sesuai arah jalur, halaman mana yang harus diulang, dan cara mencetak sisanya saja — sore Rabu
+- [x] Desain spanduk/backdrop di laptop 8 GB: hitung piksel dan MB dari ukuran cetak, mitos skala 1:10, uji 15 menit — pagi Kamis (terbit 17 Des 2026: sewa-laptop-desain-spanduk-hitung-file)
+- [ ] Editor video pendek: hitung GB footage per jam dari bitrate HP, ruang kosong minimum di SSD 256GB, dan urutan pindah file sebelum unit dikembalikan — pagi Kamis
+- [ ] Ekspor file cetak dari laptop pinjaman: font hilang, teks dikonversi ke kurva, tepi lebihan, dan cek hasil PDF 10 poin sebelum dikirim ke percetakan — sore Kamis

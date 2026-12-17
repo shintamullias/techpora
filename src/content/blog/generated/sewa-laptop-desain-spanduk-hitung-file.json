@@ -1,0 +1,72 @@
+{
+  "slug": "sewa-laptop-desain-spanduk-hitung-file",
+  "title": "Sewa Laptop Desain Spanduk 3×1 m: Hitung Filenya Dulu",
+  "description": "Sewa laptop desain untuk spanduk atau backdrop? Hitung dulu piksel dan MB filenya, uji 15 menit, dan cek batas jujur RAM 8 GB beserta biayanya.",
+  "category": "Profesional",
+  "date": "2026-12-17",
+  "readMinutes": 6,
+  "intro": "Sebelum memilih sewa laptop desain, hitung dulu ukuran filemu. Spanduk 3 x 1 meter pada 100 ppi berisi sekitar 46,5 juta piksel, kira-kira 186 MB untuk satu layer CMYK yang terisi penuh. Sepuluh layer seperti itu sudah mendekati 1,86 GB. Dari angka tersebut terlihat apakah laptop 8 GB masih masuk akal, atau pekerjaanmu butuh mesin yang lebih besar. Di bawah ini rumus, contoh empat ukuran, uji 15 menit, dan hitungan biayanya.",
+  "sections": [
+    {
+      "h": "Rumus Cepat: dari Meter ke Piksel ke Megabyte",
+      "p": "Ukuran file desain cetak bisa diperkirakan dengan tiga baris hitungan. Pertama, ubah sisi spanduk ke inci: sentimeter dibagi 2,54. Kedua, kalikan dengan ppi, yaitu jumlah piksel per inci pada ukuran cetak asli. Ketiga, kalikan lebar dengan tinggi, lalu kalikan 4 byte untuk mode CMYK 8 bit. Contoh spanduk 300 x 100 cm pada 100 ppi: lebarnya 300 / 2,54 x 100 = 11.811 piksel, tingginya 3.937 piksel. Hasil kalinya sekitar 46,5 juta piksel, atau kira-kira 186 MB untuk satu layer yang terisi penuh. Angka ini data piksel mentah, bukan ukuran file di disk. File tersimpan bisa lebih kecil karena kompresi, sedangkan beban saat diedit bertambah oleh riwayat, mask, dan salinan sementara."
+    },
+    {
+      "h": "Empat Ukuran yang Sering Dipesan, Sudah Dihitung",
+      "p": "Berikut contoh hitungan per satu layer penuh CMYK 8 bit, supaya kamu punya pembanding. Roll up banner 80 x 200 cm pada 100 ppi berisi sekitar 24,8 juta piksel, setara 99 MB. X banner 60 x 160 cm pada 150 ppi sekitar 33,5 juta piksel, setara 134 MB. Spanduk 300 x 100 cm pada 100 ppi sekitar 186 MB. Backdrop 400 x 300 cm pada 100 ppi berisi sekitar 186 juta piksel, setara 744 MB. Sekarang kalikan dengan jumlah layer penuh. Spanduk dengan 10 layer penuh berarti sekitar 1,86 GB data piksel, sedangkan backdrop dengan 10 layer menyentuh 7,4 GB. Layer teks, bentuk vektor, dan objek kecil biasanya jauh lebih ringan daripada foto yang menutupi seluruh bidang, jadi hitung terutama foto latar dan efek besar."
+    },
+    {
+      "h": "Mitos Skala 1:10 Membuat File Pasti Ringan",
+      "p": "Banyak orang membuat spanduk 3 x 1 meter di kanvas 30 x 10 cm lalu merasa laptopnya aman. Itu tergantung resolusinya. Agar setara 100 ppi setelah diperbesar sepuluh kali, kanvas kecil tersebut harus dibuat 1.000 ppi, dan jumlah pikselnya tetap sekitar 46,5 juta. Bebannya sama saja. Kanvas 30 x 10 cm pada 300 ppi memang ringan, hanya sekitar 4,2 juta piksel, tetapi begitu dicetak selebar 3 meter resolusi efektifnya tinggal 30 ppi. Foto wajah dan huruf kecil berisiko terlihat pecah dari dekat. Jadi yang perlu dicatat adalah ppi efektif: ppi kanvas dibagi faktor pembesaran. Tulis angka itu di nama file, misalnya spanduk_300x100_skala10_1000ppi, supaya operator percetakan tidak perlu menebak."
+    },
+    {
+      "h": "Berapa ppi yang Perlu Diminta ke Percetakan",
+      "p": "HP, produsen printer format besar, menyebut minimal 100 dpi untuk cetak berukuran besar, sementara patokan 300 dpi lazim untuk cetakan kecil yang dipegang tangan. Itu titik awal, bukan aturan untuk semua mesin. Jarak pandang dan bahan ikut menentukan, jadi tanyakan syarat file ke percetakanmu sebelum membuka kanvas. Memaksakan 300 ppi pada spanduk 3 x 1 meter menghasilkan 35.433 x 11.811 piksel, sekitar 418 juta piksel atau 1,67 GB per layer penuh. Lebarnya juga melewati batas PSD, yaitu 30.000 piksel per sisi, sehingga Photoshop harus menyimpannya sebagai PSB. Untuk laptop 8 GB, itu pilihan yang berat tanpa alasan yang jelas. Minta juga format akhir yang diterima, mode warna, lebar tepi lebihan, dan posisi lubang tali."
+    },
+    {
+      "h": "Sewa Laptop Desain dengan RAM 8 GB: Batas yang Jujur",
+      "p": "Halaman persyaratan teknis Adobe untuk Photoshop desktop di Windows mencantumkan RAM minimum 8 GB, dengan 16 GB atau lebih sebagai rekomendasi, serta ruang disk minimum 10 GB dan rekomendasi 100 GB. Laptop di katalog Techpora, termasuk Acer Aspire 5 i5 dan MacBook Air M1, ber-RAM 8 GB. Artinya posisinya di batas minimum, bukan di angka yang disarankan. Untuk roll up, X banner, atau spanduk dengan sedikit foto besar, pendekatan hemat layer masih masuk akal dicoba. Untuk backdrop belasan layer foto, komposit berat, atau beberapa aplikasi desain terbuka bersamaan, kamu mungkin butuh mesin 16 GB yang tidak kami tawarkan. Techpora juga tidak punya laptop gaming. Angka untuk Mac tercantum terpisah, jadi cek sesuai sistem dan versi aplikasi yang akan dipakai."
+    },
+    {
+      "h": "Uji 15 Menit Sebelum Mengerjakan File Asli",
+      "p": "Lakukan uji ini begitu unit diterima, sebelum tenggat mengejar. Menit 1 sampai 3: cek sisa ruang disk, lalu pastikan aplikasi desain terpasang dan lisensinya atas akunmu; jangan berasumsi software sudah termasuk dalam sewa. Menit 4 sampai 6: buat kanvas seukuran pesanan pada ppi yang diminta percetakan. Menit 7 sampai 10: tempel foto terbesar, gandakan beberapa kali sesuai jumlah layer yang direncanakan, lalu geser, ubah ukuran, dan beri satu efek. Menit 11 sampai 13: simpan, tutup, buka lagi. Menit 14 sampai 15: ekspor ke format percetakan dan buka hasilnya pada tampilan 100 persen. Kalau setiap geseran tersendat lama atau muncul peringatan scratch disk penuh, kurangi layer atau bicarakan penggantian unit sebelum pekerjaan berjalan."
+    },
+    {
+      "h": "Lima Cara Meringankan File Tanpa Menurunkan Hasil",
+      "p": "Pertama, potong foto sesuai bagian yang benar-benar tampil; piksel di luar kanvas tetap memakan tempat bila disimpan. Kedua, biarkan teks dan logo sebagai vektor selama mungkin, atau kerjakan tata letaknya di aplikasi vektor seperti CorelDRAW atau Illustrator. Ketiga, gabungkan layer dekorasi yang sudah final, tetapi simpan salinan file sebelum digabung. Keempat, tutup tab peramban, aplikasi pesan, dan pemutar video saat mengedit, karena semuanya berbagi RAM yang sama. Kelima, simpan versi bertahap seperti v1, v2, dan final, lalu salin ke penyimpanan cadangan di akhir tiap sesi. Jangan memperbesar foto kecil dari pesan singkat lalu menganggap resolusinya naik. Minta file asli dari pemilik acara sejak awal, termasuk logo dalam format vektor."
+    },
+    {
+      "h": "Contoh Biaya: Dua Hari, Lima Hari, atau Seminggu",
+      "p": "Contoh, bukan pesanan nyata: kamu mengerjakan paket spanduk dan roll up untuk satu acara memakai Acer Aspire 5 i5. Tarif resminya Rp175.000 per hari, Rp1.100.000 per minggu, dan Rp3.000.000 per bulan. Dua hari berarti Rp350.000. Lima hari Rp875.000. Enam hari Rp1.050.000, masih sedikit di bawah mingguan. Pada hari ketujuh, hitungan harian menjadi Rp1.225.000 sehingga paket mingguan lebih hemat. Bila lebih nyaman dengan macOS, MacBook Air M1 bertarif Rp250.000 per hari dan Rp1.500.000 per minggu. Semua angka di luar ongkos antar, yang bergantung jarak; ambil sendiri di Rawamangun bisa jadi pilihan. Sebelum memesan sewa laptop desain, tambahkan satu hari untuk revisi klien, karena revisi sering datang setelah file pertama dikirim."
+    },
+    {
+      "h": "Pesan Siap Salin Sebelum Memesan",
+      "p": "Kirim satu pesan lengkap agar pengecekan unit tidak bolak-balik. Salin ini lalu isi: ukuran cetak terbesar, ppi dari percetakan, jumlah foto besar, aplikasi beserta versinya, tanggal mulai dan selesai, serta lokasi antar atau ambil sendiri. Tambahkan tiga pertanyaan: berapa sisa ruang disk unit, apakah aplikasi boleh dipasang sendiri dengan lisensiku, dan apakah unit dengan port yang kubutuhkan tersedia. Untuk percetakan, kirim pertanyaan terpisah: format file, mode warna, tepi lebihan, dan jam terakhir unggah. Dari jawaban tersebut kamu bisa menilai apakah sewa laptop desain 8 GB cukup untuk pekerjaan ini atau perlu mencari mesin lain. Detail syarat sewa dan jaminan dikonfirmasi lewat WhatsApp 0821-7798-4041 sebelum unit disiapkan."
+    }
+  ],
+  "cta": {
+    "heading": "Kirim Ukuran Desainmu Dulu",
+    "body": "Tulis ukuran cetak, ppi, aplikasi, dan tanggal pakai lewat WhatsApp 0821-7798-4041. Ketersediaan unit dan ongkos antar dikonfirmasi sebelum kamu memesan.",
+    "waMessage": "Halo Techpora, saya mau sewa laptop untuk desain cetak. Ukuran, aplikasi, dan tanggal pakai saya:",
+    "internalPath": "/sewa-laptop-jakarta",
+    "internalLabel": "Lihat sewa laptop Jakarta"
+  },
+  "related": [
+    "sewa-macbook-jakarta-editing-desain",
+    "ram-8gb-atau-16gb-untuk-laptop-kerja-kuliah",
+    "sewa-laptop-content-creator-editing-jakarta"
+  ],
+  "keywords": "sewa laptop desain, sewa laptop untuk desain grafis, laptop untuk desain spanduk, ukuran file spanduk 3x1, resolusi desain backdrop",
+  "contextLinks": [
+    {
+      "section": 4,
+      "anchor": "Lihat unit dan tarif MacBook",
+      "to": "/sewa-macbook"
+    },
+    {
+      "section": 7,
+      "anchor": "Cek sewa laptop harian Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ]
+}
