@@ -57,7 +57,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat (terbit sore Selasa 15 Des 2026: bimbingan-online-dari-kos-jogja-uji-15-menit; uji 15 menit + hitung daya tahan baterai)
 - [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
 - [ ] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat
-- [ ] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat
+- [x] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat (terbit 18 Des 2026: sewa-laptop-cpns-2026-cek-berkas-unggahan; hitung ukuran mentah scan + jadwal Jumat–Senin)
 - [ ] Nobar atau acara malam tahun baru di gang/halaman: jam mulai agar gambar proyektor terlihat, kabel listrik luar ruang, dan rencana saat hujan — sore Sabtu
 - [ ] Rapat akhir tahun dengan polling dan kuis dari satu laptop: uji koneksi, tampilan QR dari kursi belakang, dan cara cadangan tanpa internet — sore Sabtu
 - [x] Sewa pribadi: pilih 2 dokumen pendukung mana yang dititipkan tanpa mengganggu agenda (SIM, paspor, KTM, tiket Nataru) — matriks coret per dokumen + pesan siap salin — pagi Minggu (terbit 13 Des 2026: sewa-laptop-pribadi-pilih-dokumen-jaminan)
@@ -85,3 +85,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Ekspor file cetak dari laptop pinjaman: font hilang, teks dikonversi ke kurva, tepi lebihan, dan cek hasil PDF 10 poin sebelum dikirim ke percetakan — sore Kamis
 - [ ] Lupa kata sandi akun Microsoft atau PIN Windows di laptop pribadi H-1 tenggat: jalur pemulihan resmi, apa yang menghapus data, dan cara kerja sementara — troubleshooting — sore Kamis
 - [ ] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis
+- [ ] Foto dokumen pakai HP jadi PDF rapi untuk lamaran kerja: atur cahaya, luruskan, gabung halaman, dan cek ukuran sebelum kirim surel — langkah 10 menit — pagi Jumat
+- [ ] Seleksi kerja BUMN/swasta dengan tes online bersama: uji kecepatan unggah dan jeda koneksi dari hitungan ukuran soal, plus rencana bila listrik padam — sore Jumat
