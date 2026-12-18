@@ -1,0 +1,74 @@
+{
+  "slug": "mikrofon-putus-putus-psikotes-online",
+  "title": "Suara Putus-putus di Psikotes Online? Uji Rekam 30 Detik",
+  "description": "Mikrofon pelan, putus-putus, atau bergema saat psikotes dan wawancara online? Cek 5 lapis dan lakukan uji rekam 30 detik di Windows atau macOS sebelum tes.",
+  "category": "Mahasiswa",
+  "date": "2026-12-18",
+  "readMinutes": 7,
+  "intro": "Mikrofon yang pelan atau putus-putus saat psikotes dan wawancara online hampir selalu bisa diurai dengan urutan yang sama: pastikan perangkat input yang benar terpilih, izin mikrofon di sistem dan browser aktif, hindari headset Bluetooth yang sinyalnya tipis, periksa format dan driver audio, lalu perbaiki ruangan dan jarak mulut. Panduan ini menyusun lima lapis itu untuk Windows 11 dan macOS, ditambah naskah uji rekam 30 detik yang bisa kamu salin dan nilai sendiri sehari sebelum tes, serta batas waktu kapan sebaiknya berhenti mengulik dan berpindah ke perangkat lain.",
+  "sections": [
+    {
+      "h": "Tiga Keluhan yang Terdengar Sama tapi Sebabnya Beda",
+      "p": "Suara yang bermasalah di tes online sebenarnya punya tiga wajah. Pertama, terlalu pelan: penguji atau sistem perekam hanya menangkap bisikan, biasanya karena mikrofon yang terpilih bukan mikrofon utama atau slider volume input rendah. Kedua, putus-putus: kalimat hilang di tengah, penyebab umumnya koneksi tidak stabil, headset Bluetooth yang sinyalnya tipis, atau komputer sedang terlalu sibuk. Ketiga, bergema atau berdesis: suara dari speaker masuk lagi ke mikrofon, atau ada kipas dan keyboard yang ikut terekam. Menyebut gejalanya dengan tepat menghemat waktu, karena langkah perbaikannya berbeda. Pada psikotes dan wawancara berbasis rekaman, masalah ini lebih licin daripada kamera: layar tampak normal, tetapi rekaman yang dinilai bisa nyaris tidak terdengar dan kamu baru tahu setelah selesai. Karena itu, bagian akhir panduan ini berisi uji rekam 30 detik yang bisa kamu ulang sebelum hari tes."
+    },
+    {
+      "h": "Lapis 1: Perangkat yang Benar-benar Terpilih",
+      "p": "Laptop biasanya punya lebih dari satu input: mikrofon bawaan, mikrofon webcam, headset kabel, headset Bluetooth, bahkan mikrofon virtual dari aplikasi streaming. Di Windows 11, buka Settings, System, Sound, lalu lihat bagian Input dan pilih perangkat di Choose a device for speaking or recording. Menurut halaman bantuan Microsoft, di sinilah kamu juga bisa menekan Start test pada Microphone test, lalu Stop test dan Play untuk mendengar hasilnya, serta menggeser Input volume. Di macOS, buka System Settings, Sound, tab Input, pilih perangkat, lalu perhatikan indikator level yang bergerak saat kamu bicara. Jika indikator diam saat kamu bicara, berarti perangkat yang dipilih bukan yang sedang kamu pakai. Jika indikator bergerak tetapi suara di tes tetap lemah, geser volume input sedikit demi sedikit. Jangan langsung ke maksimum, karena volume terlalu tinggi membuat suara pecah dan menangkap desis latar."
+    },
+    {
+      "h": "Lapis 2: Izin Mikrofon di Sistem dan Browser",
+      "p": "Seperti kamera, mikrofon punya izin berlapis. Di Windows 11, Microsoft menyebut tiga sakelar di Settings, Privacy & security, Microphone: Microphone access, Let apps access your microphone, dan Let desktop apps access your microphone. Sakelar ketiga penting karena browser dan banyak aplikasi tes termasuk aplikasi desktop. Di macOS, izin ada di System Settings, Privacy & Security, Microphone, dan setiap browser atau aplikasi punya sakelarnya sendiri. Setelah itu periksa izin situs di browser: klik ikon di kiri alamat, pastikan Microphone berstatus Allow, lalu muat ulang halaman. Banyak orang menekan Block saat pop-up muncul pertama kali, dan browser tidak bertanya lagi sesudahnya. Periksa juga pemilihan mikrofon di dalam halaman tes atau aplikasi rapat, karena pengaturan di sistem tidak otomatis diikuti oleh aplikasi yang punya pilihan perangkat sendiri."
+    },
+    {
+      "h": "Lapis 3: Headset Bluetooth, Bahan Curiga Nomor Satu",
+      "p": "Headset nirkabel nyaman untuk musik, tetapi memakai mikrofonnya untuk tes online sering menimbulkan masalah. Saat mikrofon aktif, banyak headset berpindah ke mode panggilan yang kualitas suaranya lebih rendah, dan sambungan Bluetooth yang tipis menyebabkan suara terputus-putus di rekaman. Jika kamu mendengar suara dirimu patah-patah, coba tiga hal berurutan. Dekatkan headset ke laptop dan jauhkan dari colokan USB 3 serta router, karena sinyal dapat terganggu di sekitarnya. Tutup aplikasi lain yang memakai Bluetooth. Lalu bandingkan dengan mikrofon bawaan laptop atau headset berkabel. Untuk tes yang direkam dan dinilai, headset berkabel dengan mikrofon dekat mulut adalah pilihan paling tenang, karena tidak bergantung pada baterai dan sinyal. Jika hanya punya satu headset Bluetooth, isi dayanya penuh malam sebelumnya dan uji sambungannya pada jarak duduk yang sama dengan jarak saat tes."
+    },
+    {
+      "h": "Lapis 4: Suara Putus-putus karena Format, Driver, atau Komputer Kewalahan",
+      "p": "Jika semua perangkat sehat tetapi rekaman tetap bergelombang, periksa sisi komputer. Microsoft menjelaskan audio yang terdistorsi atau berderak bisa disebabkan peningkatan audio, format default yang tidak didukung, driver usang atau rusak, atau layanan audio yang berhenti. Langkahnya: di Settings, System, Sound, pilih perangkat, matikan Audio enhancements untuk perangkat itu, lalu uji ulang. Kalau belum membaik, di bagian pengaturan lanjutan perangkat ganti Default format dengan pilihan lain. Setelah itu perbarui driver lewat Device Manager, bagian Sound, video and game controllers, dan restart. Satu hal lain yang tidak butuh menu: tutup tab dan aplikasi berat sebelum tes. Komputer yang memproses unduhan, pembaruan, dan banyak tab sekaligus bisa kehilangan potongan audio. Di Windows, layanan Windows Audio juga dapat dimulai ulang dari services.msc jika suara tiba-tiba hilang di semua aplikasi."
+    },
+    {
+      "h": "Lapis 5: Ruangan, Jarak Mulut, dan Gema",
+      "p": "Tidak semua masalah ada di perangkat. Mikrofon bawaan laptop menangkap semuanya: ketikan, kipas, kulkas, motor lewat, dan suara speaker sendiri. Untuk wawancara atau psikotes berbasis suara, pilih ruangan yang kecil dan berisi benda lunak seperti kasur, sofa, atau tirai, karena dinding polos memantulkan suara dan menimbulkan gema. Duduk dengan jarak sekitar satu jengkal sampai satu lengan dari laptop dan hadapkan wajah ke arah mikrofon, yang biasanya berada di dekat kamera. Jika memakai speaker, gema sering terjadi karena suara pewawancara keluar dari speaker lalu masuk lagi ke mikrofon, jadi pakai headset kabel atau kecilkan volume. Matikan kipas angin dan AC sesaat jika memungkinkan, dan beri tahu orang rumah jam tesmu. Catatan penting: jangan menutup mikrofon dengan tangan atau menempelkan benda ke bodi laptop untuk meredam, karena itu malah menambah suara gesekan."
+    },
+    {
+      "h": "Uji Rekam 30 Detik: Skrip dan Cara Menilainya",
+      "p": "Ini bagian yang bisa kamu salin. Sehari sebelum tes, di tempat dan perangkat yang sama dengan hari tes, rekam 30 detik memakai perekam suara bawaan atau fitur Microphone test. Bacalah naskah ini dengan suara wajar: nama lengkapmu, tanggal dan jam tes, lalu hitung dari satu sampai sepuluh. Sengaja ketik beberapa kata di keyboard di pertengahan rekaman. Putar ulang dengan headset lain atau speaker ponsel, bukan lewat speaker laptop. Nilai empat hal dengan jawaban ya atau tidak: kalimat terdengar utuh tanpa patah, angka satu sampai sepuluh terdengar jelas, ketikan tidak lebih keras dari suaramu, dan tidak ada gema. Jika ada satu jawaban tidak, kembali ke lapis yang sesuai: patah ke lapis 3 atau 4, pelan ke lapis 1, ketikan keras ke lapis 5. Ulangi sampai empat jawabannya ya, lalu jangan mengubah pengaturan apa pun sampai tes selesai."
+    },
+    {
+      "h": "Kapan Berhenti Mengulik dan Pindah Perangkat",
+      "p": "Beri batas waktu agar tidak habis di menu pengaturan. Jika setelah satu jam semua lapis dicek dan uji rekam masih gagal, anggap mikrofon bawaan laptop bermasalah dan ganti jalur: pakai headset berkabel, headset lain yang sudah teruji, atau perangkat lain. Pada hari tes, kalau suara bermasalah di tengah sesi, jangan panik mengubah banyak pengaturan sekaligus. Hubungi panitia atau penguji lewat kanal resmi, jelaskan gejalanya singkat, dan tanyakan apakah boleh berganti perangkat. Kalau laptopmu sudah tua atau sering bermasalah di tes seperti ini, menyewa unit untuk beberapa hari bisa lebih tenang daripada berjudi dengan perangkat yang tidak stabil. Kamu bisa membaca juga panduan persiapan teknis wawancara kerja online dan pengecekan kamera ujian online di blog ini sebagai pelengkap, lalu bandingkan opsi sewa harian bila perangkatmu perlu digantikan sementara."
+    }
+  ],
+  "cta": {
+    "heading": "Perangkat Tes Online Tidak Bisa Diandalkan?",
+    "body": "Kirim tanggal tes, jenis tesnya, dan browser atau aplikasi yang diminta lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya butuh laptop untuk tes/wawancara online. Tanggal tes: ... Jenis tes: ... Browser/aplikasi yang diminta: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-laptop-ujian-online",
+    "internalLabel": "Lihat sewa laptop untuk ujian online"
+  },
+  "related": [
+    "kamera-tidak-terdeteksi-ujian-online",
+    "persiapan-teknis-wawancara-kerja-online",
+    "sewa-laptop-cpns-2026-cek-berkas-unggahan"
+  ],
+  "keywords": [
+    "mikrofon putus-putus saat psikotes online",
+    "mikrofon laptop pelan",
+    "cek mikrofon sebelum wawancara online",
+    "suara bergema saat tes online",
+    "uji rekam mikrofon laptop"
+  ],
+  "contextLinks": [
+    {
+      "section": 8,
+      "anchor": "opsi sewa harian",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "laptop untuk tes online",
+      "to": "/sewa-laptop-ujian-online"
+    }
+  ]
+}

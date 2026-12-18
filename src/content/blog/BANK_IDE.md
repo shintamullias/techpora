@@ -56,7 +56,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Laptop kantor terkunci BitLocker setelah update BIOS: arti layar recovery key, siapa yang memegang kuncinya, dan rencana kerja sementara hari itu — troubleshooting — sore Kamis (terbit 17 Des 2026: laptop-minta-recovery-key-bitlocker; diperluas ke laptop pribadi, peta 5 tempat kunci + uji 10 menit)
 - [x] Mahasiswa Jogja bimbingan online dari kos: cek sinyal, headset, dan latar layar sebelum sesi dosen — daftar uji 15 menit dan rencana bila listrik padam — pagi Jumat (terbit sore Selasa 15 Des 2026: bimbingan-online-dari-kos-jogja-uji-15-menit; uji 15 menit + hitung daya tahan baterai)
 - [ ] Panitia seminar di Jogja menyewa laptop untuk meja registrasi dan operator slide: pembagian unit per peran, cadangan, dan hitungan biaya harian vs paket mingguan — pagi Sabtu (giliran event)
-- [ ] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat
+- [x] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat (terbit 18 Des 2026: mikrofon-putus-putus-psikotes-online; 5 lapis + naskah uji rekam 30 detik)
 - [x] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat (terbit 18 Des 2026: sewa-laptop-cpns-2026-cek-berkas-unggahan; hitung ukuran mentah scan + jadwal Jumat–Senin)
 - [ ] Nobar atau acara malam tahun baru di gang/halaman: jam mulai agar gambar proyektor terlihat, kabel listrik luar ruang, dan rencana saat hujan — sore Sabtu
 - [ ] Rapat akhir tahun dengan polling dan kuis dari satu laptop: uji koneksi, tampilan QR dari kursi belakang, dan cara cadangan tanpa internet — sore Sabtu
@@ -87,3 +87,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis
 - [ ] Foto dokumen pakai HP jadi PDF rapi untuk lamaran kerja: atur cahaya, luruskan, gabung halaman, dan cek ukuran sebelum kirim surel — langkah 10 menit — pagi Jumat
 - [ ] Seleksi kerja BUMN/swasta dengan tes online bersama: uji kecepatan unggah dan jeda koneksi dari hitungan ukuran soal, plus rencana bila listrik padam — sore Jumat
+- [ ] Rekaman jawaban video asinkron (HireVue-style) di psikotes: atur batas waktu menjawab, latar, dan cara uji kirim ulang bila unggahan macet — checklist H-1 — sore Jumat
+- [ ] Sertifikat dan ijazah digital dari kampus: cara memeriksa keaslian, mengunduh ulang, dan menyimpan salinan aman sebelum dipakai melamar — langkah demi langkah — pagi Jumat
