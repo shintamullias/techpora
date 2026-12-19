@@ -1,0 +1,79 @@
+{
+  "slug": "nobar-tahun-baru-proyektor-halaman-jam-mulai",
+  "title": "Nobar Malam Tahun Baru di Halaman: Mulai Jam Berapa?",
+  "description": "Nobar atau acara malam tahun baru di halaman? Hitung terang layar dari lumens, susun jadwal mundur dari senja, atur listrik luar ruang, siapkan rencana hujan",
+  "category": "Event",
+  "date": "2026-12-19",
+  "readMinutes": 7,
+  "intro": "Proyektor di halaman paling sering gagal karena jam mulai, bukan mereknya: matahari Jakarta terbenam sekitar 18.10 WIB pada akhir Desember dan langit masih terang sesudahnya. Artikel ini memberi rumus kecerahan layar (lumens dibagi luas), jadwal mundur dari senja, hitungan watt untuk listrik luar ruang, dan tiga rencana hujan untuk nobar atau acara RT malam tahun baru.",
+  "sections": [
+    {
+      "h": "Jam Mulai Lebih Menentukan daripada Merek Proyektor",
+      "p": "Di halaman atau gang, musuh utama proyektor bukan spesifikasi, melainkan cahaya yang masih tersisa di langit dan lampu sekitar. Matahari Jakarta pada akhir Desember terbenam sekitar pukul 18.10 WIB; menurut data sunrise-sunset.org, tanggal 31 Desember 2026 jatuh pada 18.09, sedangkan 25 Desember pada 18.07. Artinya pukul 18.30 langit masih terang kebiru-biruan dan gambar akan tampak pucat, meski proyektornya mahal. Panduan outdoor dari BenQ Indonesia pun menyarankan menonton sebelum matahari terbenam hanya untuk ruang teduh, dan menyebut sekitar 3000 lumens sebagai titik awal bila terpaksa memutar di siang cerah. Untuk acara malam tahun baru, jalan keluarnya lebih murah: geser jam mulai. Bagian berikut menghitung kecerahan layar, menyusun jadwal mundur dari jam senja, membongkar tiga mitos, lalu membahas listrik dan hujan yang paling sering merusak acara semacam ini."
+    },
+    {
+      "h": "Hitung Terang Layar: Lumens Dibagi Luas Layar",
+      "p": "Ada rumus kasar yang mudah dipakai: cahaya di layar (lux) kira-kira sama dengan lumens proyektor dibagi luas layar dalam meter persegi. Ini angka ideal; pada kenyataannya lampu yang menua dan lensa yang kotor menurunkannya, jadi anggap hasilnya batas atas. Contoh hitungan, bukan pengukuran: layar 16:9 selebar 2 meter tingginya 1,125 meter, luasnya 2,25 m². Proyektor 3500 lumens (seperti Epson EB-E600 dalam daftar Techpora) memberi sekitar 3500 ÷ 2,25 = 1.556 lux. Lebarkan layar menjadi 4 meter, luasnya 9 m², dan terangnya turun menjadi sekitar 389 lux, seperempatnya. Itulah mengapa layar yang dua kali lebih lebar terasa jauh lebih redup. Untuk penonton 30 orang di halaman, layar 2 sampai 3 meter yang terang biasanya lebih nyaman daripada layar raksasa yang pucat. Bandingkan juga dengan cahaya liar: lampu teras yang menyinari layar langsung memangkas kontras, sehingga lampu itu perlu dimatikan atau diarahkan menjauh."
+    },
+    {
+      "h": "Jadwal Mundur dari Senja ke Hari H",
+      "p": "Susun waktu dari belakang, bukan dari jam yang kamu inginkan. Contoh jadwal untuk tanggal 31 Desember dengan matahari terbenam sekitar 18.10: pukul 15.30 pasang tumpuan, layar, dan kabel; pukul 16.30 nyalakan seluruh perangkat dan putar satu video uji; pukul 17.30 cek keputusan hujan (bagian ketujuh); pukul 18.15 sampai 18.45 uji senja dengan penonton yang mau melihat dari baris terjauh; pukul 19.15 mulai tayang bila langit sudah gelap, dan hasil uji senja yang memutuskan, bukan jam di jadwal. Perkiraan kasar saja: sekitar setengah jam sesudah matahari terbenam, langit di wilayah tropis sudah cukup gelap untuk gambar yang jelas, tetapi lampu jalan dan lampu hias tetap perlu diatur. Karena tidak semua halaman sama, tuliskan jam hasil ujimu pada kertas dan tempel di meja operator. Jadwal yang tertulis mencegah debat di menit-menit genting, ketika tamu sudah datang dan acara tinggal menunggu layar menyala."
+    },
+    {
+      "h": "Mitos vs Fakta Soal Proyektor Malam Hari",
+      "p": "Mitos pertama: asal malam, berapa pun lumens pasti jelas. Faktanya, lampu jalan, lampu hias, dan layar yang terlalu lebar tetap menurunkan kontras; hitung lux seperti di bagian kedua. Mitos kedua: layar putih bisa diganti seprai atau dinding apa saja. Panduan BenQ menyebut layar putih tidak mengkilap paling baik, layar terlalu matte mengurangi kejernihan, dan permukaan gelap menyerap cahaya. Seprai bergelombang yang tertiup angin juga membuat gambar bergoyang, jadi regangkan dan ikat di empat sudut. Mitos ketiga: kalau gambar pucat, tinggal naikkan kecerahan laptop. Kecerahan laptop tidak mengubah terang proyektor; yang berguna adalah mengecilkan layar, mematikan lampu liar, menaikkan kontras pada pengaturan proyektor, dan memutar konten yang berlatar gelap. Uji tiga hal itu satu per satu saat senja, bukan menebak. Satu fakta lagi: ruang yang gelap total pun tidak akan menolong bila lensa berdebu, jadi lap lensa dengan kain khusus sebelum memasang."
+    },
+    {
+      "h": "Listrik Luar Ruang: Hitung Watt Sebelum Menyambung",
+      "p": "Rumus dasarnya: watt sama dengan volt dikali ampere, dan listrik rumah di Indonesia umumnya 220 volt. Tambahkan watt tiap perangkat, lalu bandingkan dengan batas pada label kabel rol dan stop kontak. Contoh asumsi, bukan angka perangkat tertentu: proyektor 300 W, laptop 65 W, pengeras suara 100 W, dan lampu kerja 20 W, total 485 W. Bila label kabel rol hanya 500 W, kamu sudah di ambang batas dan tidak boleh menambahkan apa pun. Angka watt sebenarnya ada di label perangkat masing-masing; jangan memakai contoh ini. Beberapa kebiasaan yang aman: urai kabel rol sepenuhnya karena gulungan tertutup bisa panas, jauhkan sambungan dari genangan dan talang, pakai stop kontak bertutup, dan jangan menumpuk colokan bercabang. Bila halaman terbuka dan hujan mungkin turun, tanyakan kepada warga yang paham listrik tentang pemutus arus di sambungan itu. Lebih baik memindahkan sumber ke teras kering daripada menarik kabel panjang melewati genangan."
+    },
+    {
+      "h": "Kabel, Tumpuan, dan Posisi yang Tidak Membahayakan Tamu",
+      "p": "Gang dan halaman dilewati anak-anak, tamu yang membawa makanan, dan orang yang menunggu jam dua belas dengan mata menatap langit. Karena itu jalur kabel perlu dianggap sama pentingnya dengan gambar. Tempatkan proyektor dan meja operator di sisi yang tidak dilalui orang, naikkan kabel di jalur penonton dengan penutup kabel atau lakban tebal, dan tandai tepi jalur dengan kain terang. Pakai tumpuan yang rata: meja lipat atau tripod yang dikunci, bukan tumpukan kardus. Proyektor yang miring memaksa koreksi trapesium yang menurunkan ketajaman; jarak ke layar dan ukuran gambar bisa dihitung dengan panduan jarak proyektor ke layar di blog ini. Siapkan juga satu orang yang bertugas hanya menjaga meja operator, karena laptop dan kabel yang tersenggol anak-anak adalah penyebab gambar mati yang paling mudah dicegah. Kalau memakai laptop, matikan pembaruan otomatis dan mode tidur sebelum acara, lalu pasang pengisi daya agar baterai tidak menjadi penentu."
+    },
+    {
+      "h": "Rencana Hujan: Tiga Pilihan dan Jam Keputusan",
+      "p": "Desember sampai Januari umumnya masuk musim hujan di Jakarta, jadi rencana hujan bukan pesimisme, melainkan bagian dari jadwal. Tentukan jam keputusan, misalnya pukul 17.30, dan baca prakiraan di situs atau aplikasi BMKG pada jam itu. Rencana A: acara tetap di halaman dengan tenda atau terpal yang cukup tinggi, listrik ditempatkan jauh dari tetesan air, dan layar berada di bawah atap. Rencana B: pindahkan seluruh acara ke teras, balai warga, atau garasi yang disepakati sebelumnya, lengkap dengan titik listrik yang sudah diuji. Rencana C: tunda penayangan dan ganti dengan kegiatan yang tidak memerlukan listrik, sementara perangkat disimpan kering. Beri tahu panitia dan tamu lewat pesan grup satu kali saat keputusan jatuh, bukan berkali-kali. Siapkan juga kantong plastik besar dan handuk di meja operator. Bila hujan datang saat acara berlangsung, matikan listrik dari sumbernya lebih dulu, baru angkat perangkat; jangan menarik colokan dengan tangan basah."
+    },
+    {
+      "h": "Tanya Jawab Singkat dan Kapan Menyewa Masuk Akal",
+      "p": "Berapa lumens untuk acara malam? Hitung dari lux: usahakan layar kecil yang terang, bukan layar besar yang pucat. Boleh pakai proyektor mini milik sendiri? Boleh, bila layarnya 1,5 sampai 2 meter dan malam benar-benar gelap. Perlu izin? Sampaikan acara dan jam selesai kepada pengurus RT atau RW, karena keributan malam tahun baru mudah membuat tetangga resah. Bagaimana dengan suara? Lagu dan komentar bisa memakai pengeras suara kecil yang diarahkan ke penonton. Lalu kapan sewa masuk akal? Bila kamu hanya memerlukan proyektor satu malam dan tidak punya, sewa harian lebih masuk akal daripada membeli unit yang jarang dipakai. Techpora memiliki proyektor yang bisa disewa di Rawamangun, Jakarta Timur, dan harga resminya tercantum di halaman layanan proyektor. Konfirmasi ketersediaan unit lewat WhatsApp sebelum menyusun jadwal."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh Proyektor untuk Malam Tahun Baru?",
+    "body": "Kirim tanggal, jumlah penonton, dan perkiraan ukuran layar lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak. Ketersediaan dan syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa proyektor untuk acara malam tahun baru. Tanggal: ... Jumlah penonton: ... Ukuran layar: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-proyektor-jakarta",
+    "internalLabel": "Lihat sewa proyektor Jakarta"
+  },
+  "related": [
+    "jarak-proyektor-ke-layar-sewa-jakarta",
+    "slideshow-pernikahan-hitung-foto",
+    "cara-menyambung-proyektor-ke-laptop"
+  ],
+  "keywords": [
+    "nobar malam tahun baru proyektor",
+    "proyektor outdoor halaman",
+    "berapa lumens proyektor malam hari",
+    "sewa proyektor Jakarta",
+    "acara RT tahun baru proyektor"
+  ],
+  "contextLinks": [
+    {
+      "section": 2,
+      "anchor": "Epson EB-E600",
+      "to": "/sewa-proyektor-jakarta"
+    },
+    {
+      "section": 8,
+      "anchor": "Techpora memiliki proyektor",
+      "to": "/sewa-proyektor-jakarta"
+    },
+    {
+      "section": 8,
+      "anchor": "sewa harian",
+      "to": "/sewa-laptop-event-jakarta"
+    }
+  ]
+}
