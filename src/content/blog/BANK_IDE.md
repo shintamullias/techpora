@@ -59,7 +59,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Mikrofon terdengar putus-putus atau terlalu pelan saat wawancara/psikotes online: cek perangkat input, peredam bising, dan uji rekam 30 detik di Windows & macOS — troubleshooting — sore Jumat (terbit 18 Des 2026: mikrofon-putus-putus-psikotes-online; 5 lapis + naskah uji rekam 30 detik)
 - [x] Daftar CPNS 2026 dari laptop: siapkan ukuran & format file unggahan (pasfoto, ijazah, transkrip) dan cara mengecilkan PDF tanpa buram — cek ketentuan resmi SSCASN — pagi Jumat (terbit 18 Des 2026: sewa-laptop-cpns-2026-cek-berkas-unggahan; hitung ukuran mentah scan + jadwal Jumat–Senin)
 - [ ] Nobar atau acara malam tahun baru di gang/halaman: jam mulai agar gambar proyektor terlihat, kabel listrik luar ruang, dan rencana saat hujan — sore Sabtu
-- [ ] Rapat akhir tahun dengan polling dan kuis dari satu laptop: uji koneksi, tampilan QR dari kursi belakang, dan cara cadangan tanpa internet — sore Sabtu
+- [x] Rapat akhir tahun dengan polling dan kuis dari satu laptop: uji koneksi, tampilan QR dari kursi belakang, dan cara cadangan tanpa internet — sore Sabtu (terbit pagi Sabtu 19 Des 2026: rapat-akhir-tahun-kuis-polling-laptop-proyektor; hitung beban sinyal + QR uji kursi belakang + contoh biaya)
 - [x] Sewa pribadi: pilih 2 dokumen pendukung mana yang dititipkan tanpa mengganggu agenda (SIM, paspor, KTM, tiket Nataru) — matriks coret per dokumen + pesan siap salin — pagi Minggu (terbit 13 Des 2026: sewa-laptop-pribadi-pilih-dokumen-jaminan)
 - [ ] Sewa melewati libur Natal–Tahun Baru: tentukan jam terima dan kembali bila jadwal mudik berubah, plus daftar yang harus disepakati soal perpanjangan — pagi Minggu
 - [ ] Pindah kos atau keluar kota saat masa sewa masih berjalan: apa yang harus dikabarkan ke penyedia dan cara membawa unit dengan aman di kereta — sore Minggu
@@ -89,3 +89,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Seleksi kerja BUMN/swasta dengan tes online bersama: uji kecepatan unggah dan jeda koneksi dari hitungan ukuran soal, plus rencana bila listrik padam — sore Jumat
 - [ ] Rekaman jawaban video asinkron (HireVue-style) di psikotes: atur batas waktu menjawab, latar, dan cara uji kirim ulang bila unggahan macet — checklist H-1 — sore Jumat
 - [ ] Sertifikat dan ijazah digital dari kampus: cara memeriksa keaslian, mengunduh ulang, dan menyimpan salinan aman sebelum dipakai melamar — langkah demi langkah — pagi Jumat
+- [ ] Acara kantor malam hari dengan proyektor di ruang terbuka atau lobi: hitung jarak, tinggi tumpuan, dan cadangan listrik — sketsa denah dan uji 15 menit saat senja — sore Sabtu
+- [ ] Undian doorprize dan pembagian kelompok acak dari satu laptop: templat Excel/Google Sheets tanpa rumus rumit, cara membekukan hasil undian agar tidak berubah, dan cadangan bila file terkunci — pagi Sabtu (giliran event)
