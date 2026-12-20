@@ -7,7 +7,7 @@ threads.json: {"<username>": {"utama": "...", "balasan": ["...", "..."]}, ...}
 Aturan: utama & tiap balasan maks 480 karakter; 1-3 balasan; WA 0821-7798-4041 hanya di balasan terakhir;
 tanpa hashtag; balasan terakhir wajib 1 tautan https://techpora.id/...; teks tiap akun BERBEDA.
 """
-import argparse, json, sys
+import argparse, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from jadwal import call, cek_slot, waktu, utc, ROOT
