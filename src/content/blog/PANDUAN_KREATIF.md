@@ -1,3 +1,5 @@
+> WAJIB (Shinta, 20 Des 2026): baca /KPI.md di root repo sebelum menulis. Tiap artikel harus mengejar satu indikator KPI (halaman terindeks, ranking kata kunci uang, leads) dan lebih baik dari artikel kemarin; tulis indikator yang dikejar di laporan.
+
 # Panduan Kreatif Artikel Techpora (wajib dibaca tiap run artikel)
 
 Permintaan Shinta, 7 Des 2026: tetap 2 artikel per hari, tapi setiap artikel harus UNIK dan punya sudut yang belum
