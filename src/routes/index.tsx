@@ -468,7 +468,11 @@ export const Route = createFileRoute("/")({
             },
           ],
           priceRange: "Rp79.000 - Rp4.500.000",
-          sameAs: ["https://www.instagram.com/sewalaptopjakarta.co"],
+          sameAs: [
+            "https://www.instagram.com/techpora.id",
+            "https://www.instagram.com/sewalaptopjakarta.co",
+            "https://www.tiktok.com/@sewalaptopjakartaa",
+          ],
           hasMap: MAPS_URL,
         }),
       },
