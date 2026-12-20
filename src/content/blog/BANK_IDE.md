@@ -26,7 +26,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Unit apa yang paling sering disewa mahasiswa vs pekerja? (kategori, bukan nama) — pagi Jumat
 
 ## Musiman & kalender (verifikasi tanggal)
-- [ ] Checklist laptop & printer untuk usaha hampers/PO Lebaran 2027 — sore Minggu
+- [x] Checklist laptop & printer untuk usaha hampers/PO Lebaran 2027 — sore Minggu (terbit 20 Des 2026: hampers-lebaran-2027-hitung-cetak-label-kartu; jadwal mundur dari 8 Maret + rumus lembar + uji 5 lembar + hitung sewa Epson L3210)
 - [x] Nobar & acara RT pakai proyektor: lumens, layar, dan jarak yang pas — sore Rabu (terbit pagi Rabu 9 Des 2026: jarak-proyektor-ke-layar-sewa-jakarta; fokus jarak & ukuran layar)
 - [ ] Persiapan perangkat untuk pameran di JIExpo/ICE BSD: booth interaktif, laptop, layar — pagi Sabtu
 - [ ] Awal semester genap: laptop apa yang cukup untuk tiap jurusan (teknik, desain, akuntansi, hukum) — sore Senin
@@ -95,3 +95,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Operator acara RT/gereja/masjid: lembar rundown 1 halaman dengan kolom cue slide, audio, dan cadangan, plus cara serah operator saat bergantian — sore Sabtu
 - [ ] Sewa laptop untuk libur panjang Januari–Maret 2027: peta tanggal merah dan cuti bersama (cek SKB 3 Menteri 2027) vs titik impas harian–mingguan–bulanan per unit resmi — kalender hitung — pagi Minggu
 - [ ] Salah hitung jam kembali: 5 situasi umum (telat 2 jam, macet di tol, kereta terlambat, kantor tutup, unit dititip orang lain) dan kalimat WhatsApp yang tepat untuk memberi kabar lebih awal — panduan — pagi Minggu
+- [ ] Pelanggan UMKM hampers butuh stiker segel dan label halal/komposisi: uji tahan gesek dan basah dari hasil cetak tinta, plus aturan umum label pangan kemasan (cek BPOM/BPJPH) — sore Rabu
+- [ ] Ongkos kirim hampers ke luar kota saat cuti bersama Maret 2027: hitung berat paket dari isi, cara menimbang sendiri, dan batas serah ke kurir (cek ketentuan jasa kirim) — pagi Sabtu
