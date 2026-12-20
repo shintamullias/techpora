@@ -86,3 +86,7 @@ Video editor/konten kreator · desainer grafis · developer/coding · mahasiswa 
 
 ## Caption
 Kalimat 1 = hook + kata kunci SEO. 2–4 kalimat jawaban yang berguna (boleh poin ✔). Ajak tanya: "Kirim aplikasi yang mau kamu pakai, admin bantu pilihkan." Lalu "Chat WhatsApp 0821-7798-4041 (https://wa.me/6282177984041)" dan 4–6 hashtag (#SewaMacbook #SewaMacbookJakarta + yang relevan).
+
+
+## Variasi format Reels (Shinta, 20 Des 2026)
+Ikuti tabel "VARIASI FORMAT VIDEO" di RUTINITAS.md. Reels MacBook tidak boleh memakai format yang sama dua hari berturut-turut; pilih format sesuai topik (A vs B untuk MacBook vs Windows, Hitung biaya untuk sewa vs beli, POV untuk deadline editing, Jawab komentar untuk pertanyaan calon penyewa). Caption menautkan techpora.id/sewa-macbook atau techpora.id/harga-sewa-laptop.

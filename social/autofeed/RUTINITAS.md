@@ -23,7 +23,8 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 - Harga = harga website techpora.id, sama untuk semua brand (brands.json > harga): HP 14s 79rb/450rb/1,4jt; ThinkPad 100rb/650rb/1,5jt; VivoBook & RedmiBook 135rb/850rb/2jt; Acer Aspire 5 175rb/1,1jt/3jt; MacBook Air M1, MacBook Pro M1, MacBook Neo 250rb/1,5jt/4,5jt (harian/mingguan/bulanan).
 - Keunggulan: tanpa deposit; unit dicek, dibersihkan, siap pakai (Office & OS terupdate); antar ke lokasi (Jakarta, Bekasi, Depok, Tangerang; untuk Bogor/Bandung/Jogja tulis "antar atau ambil, detail ongkir lewat WA"); harian–mingguan–bulanan; bisa perorangan, satu unit pun dilayani; untuk event 20–50+ unit seragam diantar & disiapkan di venue; fast response WhatsApp.
 - Gratis ongkir HANYA untuk Jakarta dengan sewa minimal mingguan (pakai hanya di akun Jakarta, selalu dengan syaratnya).
-- Rating 4.9/5 & 128+ ulasan, serta testimoni Sinta P. (Event Organizer) dan Budi H. HANYA untuk akun Techpora Jakarta.
+- HARGA PROMO (Shinta, 20 Des 2026): boleh tulis "mulai Rp49rb/hari" HANYA sebagai setara paket bulanan HP 14s (Rp1,4jt/30 hari). Tarif harian HP 14s tetap 79rb; jangan tulis 49rb sebagai tarif harian.
+- Rating Google Maps Techpora 5,0 (boleh disebut untuk akun Techpora). DILARANG menyebut jumlah ulasan, "4.9/5 & 128+ ulasan", atau testimoni bernama (Sinta P., Budi H.) — data itu tidak valid dan sudah dihapus dari website.
 - DILARANG mengarang: harga lain, promo/diskon, testimoni, jumlah pelanggan, unit yang tidak ada (tidak ada laptop gaming), janji waktu antar di luar daftar ini. Jangan menyebut TransGo atau pesaing.
 
 
@@ -32,6 +33,19 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 |---|---|---|---|
 | @sewalaptopbogorr | RENTOP (gelap + oranye) | Bogor | 15:00 |
 | @sewalaptopjakartaa | Techpora (biru + kuning) | Jakarta | 16:00 |
+**VARIASI FORMAT VIDEO (WAJIB, Shinta 20 Des 2026: "jangan monoton, sesuai konten yang diangkat")** — berlaku untuk TikTok dan Reels (@techpora.macbook). Sebelum menulis naskah, tentukan dulu topik, lalu pilih FORMAT yang paling cocok dengan topik itu:
+| Format | Cocok untuk | Struktur adegan |
+|---|---|---|
+| Mitos vs Fakta | salah paham soal sewa (deposit, KTP, laptop bekas) | hook mitos → layar terbelah merah/hijau → 2–3 fakta → CTA |
+| POV cerita | situasi darurat (laptop mati H-1 sidang, event besok) | teks "POV: ..." → 3 adegan kronologi chibi → solusi → CTA |
+| Hitung biaya | harian vs mingguan vs bulanan, beli vs sewa | kalkulator/angka bergerak → perbandingan batang → kesimpulan |
+| A vs B | MacBook vs Windows, ThinkPad vs VivoBook | layar terbelah, skor per kriteria, pemenang per kebutuhan |
+| Checklist hitung mundur | cek unit saat serah terima, persiapan ujian online | daftar 5→1 dengan centang animasi |
+| Jawab komentar | pertanyaan nyata calon penyewa | stiker komentar ala TikTok → jawaban singkat → CTA |
+| Masalah → solusi | kerja/kuliah terhambat perangkat | sebelum (merah, chaos) → sesudah (rapi) |
+| Pricelist | khusus Senin | sesuai aturan mingguan |
+Aturan: format TIDAK boleh sama dengan video terakhir akun yang sama (cek `python3 riwayat.py`, catat format di `--tag <pilar>:<topik>:<format>`); hook 3 detik pertama berbeda gaya tiap hari (pertanyaan, angka mengejutkan, POV, larangan "jangan sewa laptop sebelum..."); ritme musik dan warna aksen ikut menyesuaikan suasana topik (darurat = cepat & kontras, hitung biaya = tenang & rapi). Akhir video selalu sebut halaman techpora.id yang relevan di caption (mis. techpora.id/harga-sewa-laptop).
+
 TikTok = VIDEO motion graphic (bukan foto), dibuat dengan `video.html` + `render_video.js`, musik orisinal 128 BPM dari `musik.py` (bebas hak cipta).
 
 **VOICE OVER WAJIB (sejak 4 Des 2026)**: setiap adegan diberi `"vo"` (naskah yang diucapkan), dan spec diberi `"suara":"gadis"` + `"vo_rate":"+4%"` (dipakai bila ElevenLabs gagal). `render_video.js` otomatis memanggil `tts.py` (mesin utama ElevenLabs suara "jessica", sejak 7 Des 2026; cadangan otomatis Microsoft id-ID), memanjangkan adegan sesuai narasi, mengecilkan musik saat narasi, dan menampilkan subtitle kata per kata. Contoh lengkap: `contoh/v3_sales_vo.json`. **HEMAT KREDIT ELEVENLABS (WAJIB, permintaan pemilik 7 Des 2026: "super irit kredit"):**
@@ -85,9 +99,10 @@ Jika render video gagal total, cadangannya foto: `--png out/<tgl>/<akunIG>.png` 
 | @sewalaptopcikarang | RENTOP | Cikarang | 13:00 |
 | @renttop.id | RENTOP | Jakarta | 17:30 |
 Tujuannya MEMANCING OBROLAN, bukan iklan. Format per akun: 1 postingan utama + 2 balasan berantai (file `out/<tgl>/threads.json`, lihat contoh).
-- Utama (maks 480 karakter): pertanyaan terbuka/relatable yang gampang dijawab: polling A/B/C, "tim X atau tim Y?", "pernah nggak…", "jujur aja…", cerita singkat, opini ringan yang tidak menyinggung. Bahasa santai (gue/aku/kalian boleh), maks 1 emoji. Tanpa hashtag & link.
+- Utama (maks 480 karakter): pertanyaan terbuka/relatable yang gampang dijawab: polling A/B/C, "tim X atau tim Y?", "pernah nggak…", "jujur aja…", cerita singkat, opini ringan yang tidak menyinggung. Bahasa santai (gue/aku/kalian boleh), maks 1 emoji. Tanpa hashtag & link di postingan utama.
 - Balasan 1: insight/tips berguna yang memperkaya diskusi (bukan jualan).
-- Balasan 2 (terakhir): sambungkan ke layanan secara halus + harga dari daftar fakta + "WA 0821-7798-4041" (WA hanya di sini).
+- Balasan 2 (terakhir): sambungkan ke layanan secara halus + harga dari daftar fakta + "WA 0821-7798-4041" (WA hanya di sini) + WAJIB 1 TAUTAN techpora.id yang nyambung dengan topik (Shinta, 20 Des 2026: Threads cepat terindeks Google, jadi tiap thread menyumbang tautan ke halaman uang/artikel). Ambil dari daftar "TAUTAN THREADS" di bawah, tiap akun beda tautan per hari, rotasi supaya semua halaman kebagian dalam seminggu. Tulis URL lengkap https://techpora.id/... tanpa singkatan.
+- TAUTAN THREADS (pilih yang paling nyambung): halaman uang — /sewa-laptop-jakarta, /harga-sewa-laptop, /sewa-laptop-harian-jakarta, /sewa-laptop-jakarta-bulanan, /sewa-laptop-jakarta-pribadi, /sewa-laptop-mahasiswa-jakarta, /sewa-laptop-skripsi, /sewa-laptop-ujian-online, /sewa-laptop-kantor, /sewa-laptop-event-jakarta, /sewa-macbook, /sewa-printer-jakarta, /sewa-proyektor-jakarta, halaman kota (/sewa-laptop-bogor, /sewa-laptop-bekasi, /sewa-laptop-bandung, /sewa-laptop-depok, /sewa-laptop-tangerang, /sewa-laptop-jogja); atau artikel blog terbaru yang topiknya sama (ambil slug dari https://techpora.id/sitemap.xml, hanya URL /blog/ yang ada di sitemap). Minimal 3 dari 5 akun menautkan halaman uang, sisanya boleh artikel.
 - Topik tiap akun BERBEDA dan relevan dengan kotanya (kampus, kawasan industri, kantor, event). Jangan ulang topik 14 hari terakhir (`python3 riwayat.py`). Hindari politik, SARA, dan topik sensitif.
 - Bank ide (variasikan): umur laptop & perawatan; beli vs sewa; momen laptop ngadat; onboarding karyawan; skripsi & sidang; WFH vs WFO; laptop pinjaman; persiapan event/seminar; baterai & charger; aplikasi wajib kerja/kuliah; MacBook vs Windows untuk kerja; backup file; tips presentasi; ujian online; kerja di kafe.
 - `python3 threads.py out/<tgl>/threads.json --tanggal <besok> --go`
