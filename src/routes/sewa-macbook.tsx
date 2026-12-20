@@ -4,6 +4,7 @@ import logoAsset from "@/assets/techpora-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { buildWaSimple, waLink } from "@/lib/wa";
 import { RENTAL_PRICES, formatRupiah } from "@/data/rental-prices";
+import { ArtikelTerkait } from "@/components/ArtikelTerkait";
 
 const SITE_URL = "https://techpora.id";
 const SLUG = "sewa-macbook";
@@ -278,6 +279,7 @@ function MacbookPage() {
             </a>
           </div>
         </section>
+        <ArtikelTerkait halaman="sewa-macbook" judul="Panduan sewa MacBook" />
       </main>
 
       <footer className="border-t border-border bg-secondary/30 py-10">

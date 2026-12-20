@@ -7,7 +7,7 @@ import type { BlogPost } from "@/data/blog";
 
 export type BlogMeta = Pick<
   BlogPost,
-  "slug" | "title" | "description" | "category" | "date" | "readMinutes" | "related"
+  "slug" | "title" | "description" | "category" | "date" | "updated" | "readMinutes" | "related"
 >;
 
 // Eager TAPI ringan: ambil hanya field metadata dari tiap JSON.
@@ -25,6 +25,7 @@ export const postMeta: BlogMeta[] = Object.entries(metaModules)
       description: post.description,
       category: post.category,
       date: post.date,
+      updated: post.updated,
       readMinutes: post.readMinutes,
       related: post.related,
     };

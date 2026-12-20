@@ -3,7 +3,7 @@
   "title": "Biaya Sewa Laptop per Hari di Jakarta 2026",
   "description": "Berapa biaya sewa laptop per hari di Jakarta? Rincian harga harian, mingguan, bulanan, faktor yang memengaruhi, dan cara memilih yang paling hemat.",
   "category": "Panduan",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Pertanyaan pertama yang muncul saat butuh sewa laptop biasanya sederhana: berapa biayanya per hari? Jawabannya bervariasi tergantung spesifikasi unit, durasi, dan penyedia. Artikel ini menguraikan kisaran biaya sewa laptop di Jakarta, apa saja yang memengaruhinya, dan cara memilih opsi yang paling masuk akal untuk kebutuhanmu.",
   "sections": [
     {
@@ -21,6 +21,14 @@
     {
       "h": "Biaya Tambahan yang Perlu Ditanyakan",
       "p": "Selain tarif sewa, tanyakan sejak awal beberapa hal: apakah ada deposit dan berapa, bagaimana perhitungan biaya antar-jemput, dan bagaimana hitungan keterlambatan. Beberapa penyedia mencantumkan harga murah tapi menambahkan biaya lain di belakang. Di Techpora, sewa tanpa deposit uang — cukup dokumen identitas — dan ongkir antar dihitung transparan per kilometer."
+    },
+    {
+      "h": "Rincian tarif harian per unit",
+      "p": "Di Techpora, tarif harian dimulai dari Rp79 ribu untuk HP 14s, Rp100 ribu untuk ThinkPad, Rp135 ribu untuk ASUS VivoBook, dan Rp250 ribu untuk MacBook. Satu hari dihitung 24 jam sejak jam ambil, jadi ambil pukul 10.00 berarti kembali besok pukul 10.00. Tidak ada deposit uang; jaminan cukup dokumen identitas. Biaya tambahan yang mungkin muncul hanya ongkos antar jika kamu tidak mengambil sendiri di Rawamangun."
+    },
+    {
+      "h": "Cara agar biaya harian tidak membengkak",
+      "p": "Biaya paling sering naik karena telat mengembalikan. Kebijakan Techpora: tiap jam keterlambatan dikenai 15% dari tarif harian, maksimal tiga jam; lewat dari itu dihitung satu hari penuh. Jadi kalau kamu ragu selesai tepat waktu, lebih hemat langsung memperpanjang lewat WhatsApp sebelum jam kembali. Untuk kebutuhan lima hari atau lebih, tanyakan paket mingguan Rp450 ribu yang biasanya lebih murah daripada lima kali tarif harian."
     },
     {
       "h": "Memilih yang Paling Hemat",
@@ -52,5 +60,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

@@ -3,7 +3,7 @@
   "title": "Beli Laptop Bekas atau Sewa? Ini Hitungannya",
   "description": "Perbandingan jujur antara membeli laptop bekas dan menyewa di Jakarta: biaya tersembunyi, risiko, titik impas, dan situasi yang cocok untuk masing-masing.",
   "category": "Panduan",
-  "readMinutes": 6,
+  "readMinutes": 8,
   "intro": "Saat butuh laptop dengan anggaran terbatas, dua pilihan yang paling sering dipertimbangkan adalah membeli unit bekas atau menyewa. Keduanya masuk akal, tapi cocok untuk situasi yang berbeda — dan keputusan yang salah bisa membuatmu keluar uang lebih banyak daripada yang dibayangkan. Artikel ini membandingkan keduanya secara terbuka, termasuk biaya yang biasanya tidak dihitung orang di awal.",
   "sections": [
     {
@@ -27,6 +27,14 @@
       "p": "Membeli lebih masuk akal ketika pemakaianmu harian dan berkelanjutan tanpa titik akhir yang jelas, ketika kamu butuh memasang banyak perangkat lunak dan menyesuaikan sistem sesuai selera, atau ketika kamu menyimpan data yang tidak nyaman berpindah-pindah perangkat. Kalau kamu sudah tahu persis spesifikasi yang dibutuhkan dan berencana memakainya bertahun-tahun, mengeluarkan uang di depan akan lebih murah daripada menyewa terus-menerus."
     },
     {
+      "h": "Risiko tersembunyi laptop bekas",
+      "p": "Laptop bekas murah sering menyimpan masalah yang baru terasa setelah beberapa minggu: baterai yang drop di bawah 60%, SSD yang mulai rusak, atau engsel retak. Biaya ganti baterai dan servis bisa menghabiskan selisih harga yang tadinya terlihat hemat. Saat membeli bekas, kamu juga menanggung waktu untuk mengecek, menawar, dan menjual kembali."
+    },
+    {
+      "h": "Kapan sewa mengalahkan laptop bekas",
+      "p": "Untuk kebutuhan satu sampai tiga bulan, sewa bulanan Rp1,4 juta memberi unit yang sudah dicek, bisa ditukar jika bermasalah, dan tanpa repot menjual kembali. Laptop bekas lebih masuk akal jika kamu butuh lebih dari setahun dan siap merawatnya sendiri. Bandingkan total biaya, bukan hanya harga di awal."
+    },
+    {
       "h": "Jalan Tengah yang Sering Terlewat",
       "p": "Banyak orang memperlakukan ini sebagai pilihan hitam-putih, padahal ada jalan tengah yang praktis: menyewa lebih dulu sambil menabung dan mengamati kebutuhan sesungguhnya. Selama masa itu kamu tetap produktif, tidak terjebak membeli unit yang ternyata terlalu lemah atau terlalu mahal, dan punya waktu memantau harga pasar dengan tenang. Setelah tabunganmu cukup dan kebutuhanmu jelas, keputusan membeli jadi jauh lebih terinformasi. Menyewa dalam kerangka ini bukan pengeluaran sia-sia, melainkan cara membeli waktu untuk mengambil keputusan yang lebih baik."
     }
@@ -41,6 +49,7 @@
   "keywords": "beli laptop bekas atau sewa, sewa laptop vs beli, laptop bekas jakarta, hitungan sewa laptop",
   "date": "2026-07-21",
   "related": [
+    "beli-atau-sewa-laptop-jakarta",
     "panduan-sewa-laptop-pertama-kali",
     "biaya-sewa-laptop-per-hari-jakarta",
     "sewa-laptop-zoom-meeting-online-jakarta"
@@ -56,5 +65,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

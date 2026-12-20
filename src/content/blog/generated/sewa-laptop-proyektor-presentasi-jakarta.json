@@ -3,7 +3,7 @@
   "title": "Sewa Laptop + Proyektor untuk Presentasi Jakarta",
   "description": "Sewa paket laptop dan proyektor untuk presentasi, rapat, atau seminar di Jakarta. Satu penyedia, unit dicek berfungsi, siap antar ke lokasi acara.",
   "category": "Event",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Presentasi yang gagal karena laptop tidak terhubung ke proyektor adalah mimpi buruk yang bisa dicegah. Menyewa laptop dan proyektor dari satu penyedia menghilangkan risiko paling umum: kabel yang tidak cocok, resolusi yang tidak terbaca, atau port yang berbeda. Artikel ini membahas cara menyiapkan paket presentasi yang benar-benar siap pakai, dan hal yang perlu dicek sebelum hari-H.",
   "sections": [
     {
@@ -21,6 +21,14 @@
     {
       "h": "Uji Coba Sebelum Acara",
       "p": "Ambil unit setidaknya sehari sebelumnya dan lakukan uji coba lengkap: sambungkan laptop ke proyektor, tampilkan slide, putar audio bila ada, dan pastikan mode presentasi berfungsi. Cek juga jarak proyektor ke layar untuk ukuran yang pas. Lima belas menit uji coba menghindarkan panik di depan audiens."
+    },
+    {
+      "h": "Paket laptop dan proyektor dalam satu pesanan",
+      "p": "Untuk presentasi, menyewa laptop dan proyektor dari satu tempat mengurangi risiko kabel atau konektor tidak cocok. Laptop mulai Rp79 ribu per hari dan proyektor mulai Rp150 ribu per hari bisa diantar bersama ke lokasi acara."
+    },
+    {
+      "h": "Cek sebelum presentasi dimulai",
+      "p": "Datang lebih awal untuk menyambungkan laptop ke proyektor dan menguji resolusi tampilan. Bawa file presentasi dalam dua salinan, di laptop dan di flashdisk. Siapkan juga adaptor HDMI dan remote presentasi jika ruangannya besar."
     },
     {
       "h": "Koordinasi untuk Acara Besar",
@@ -52,5 +60,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

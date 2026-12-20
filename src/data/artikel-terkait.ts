@@ -1,0 +1,690 @@
+// Dibuat otomatis oleh scripts/artikel-terkait.mjs — jangan diedit manual.
+export type ArtikelTerkait = { slug: string; title: string };
+export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
+  "sewa-laptop-jakarta": [
+    {
+      "slug": "sewa-laptop-jakarta-murah",
+      "title": "Sewa Laptop Jakarta Murah — Harian Tanpa Deposit"
+    },
+    {
+      "slug": "harga-sewa-laptop-jakarta-simulasi-anggaran",
+      "title": "Harga Sewa Laptop Jakarta: Simulasi Anggaran per Unit"
+    },
+    {
+      "slug": "sewa-laptop-ujian-online-uas-3-skenario",
+      "title": "Sewa Laptop Ujian Online UAS: 3 Skenario dan Biayanya"
+    },
+    {
+      "slug": "hitung-biaya-sewa-macbook-jakarta",
+      "title": "Hitung Biaya Sewa MacBook: Harian, Mingguan, Bulanan"
+    },
+    {
+      "slug": "sewa-printer-jakarta-cara-hitung-biaya",
+      "title": "Sewa Printer Jakarta: Cara Hitung Biaya dan Pilih Unit"
+    },
+    {
+      "slug": "biaya-sewa-laptop-per-hari-jakarta",
+      "title": "Biaya Sewa Laptop per Hari di Jakarta 2026"
+    }
+  ],
+  "sewa-laptop-jakarta-selatan": [
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-kantor-stock-opname",
+      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
+      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
+    }
+  ],
+  "sewa-laptop-jakarta-timur": [
+    {
+      "slug": "sewa-laptop-jakarta-timur-naik-lrt",
+      "title": "Naik LRT demi Sewa Laptop Jakarta Timur? Awas Jam 20.00"
+    },
+    {
+      "slug": "sewa-laptop-terdekat-jakarta-timur-5-kriteria",
+      "title": "Sewa Laptop Terdekat di Jakarta Timur: Skor 5 Kriteria"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-ambil-atau-antar",
+      "title": "Sewa Laptop Jakarta Timur: Ambil Sendiri atau Diantar?"
+    },
+    {
+      "slug": "sewa-laptop-umkm-usaha-kecil-jakarta-timur",
+      "title": "Sewa Laptop untuk UMKM di Jakarta Timur"
+    },
+    {
+      "slug": "sewa-laptop-mahasiswa-rawamangun",
+      "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    }
+  ],
+  "sewa-laptop-jakarta-barat": [
+    {
+      "slug": "sewa-laptop-training-banyak-unit-jakarta",
+      "title": "Sewa Laptop Jakarta untuk Training 20 Peserta: Hitungan"
+    },
+    {
+      "slug": "sewa-laptop-event-seminar-pelatihan-jakarta",
+      "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
+    },
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-kantor-stock-opname",
+      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
+    }
+  ],
+  "sewa-laptop-jakarta-utara": [
+    {
+      "slug": "sewa-laptop-event-seminar-pelatihan-jakarta",
+      "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-training-banyak-unit-jakarta",
+      "title": "Sewa Laptop Jakarta untuk Training 20 Peserta: Hitungan"
+    }
+  ],
+  "sewa-laptop-jakarta-pusat": [
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    },
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-kantor-stock-opname",
+      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
+      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
+    }
+  ],
+  "sewa-laptop-tangerang": [
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-kantor-stock-opname",
+      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
+      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
+    }
+  ],
+  "sewa-laptop-bekasi": [
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-kantor-stock-opname",
+      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
+      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
+    }
+  ],
+  "sewa-laptop-depok": [
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    },
+    {
+      "slug": "sewa-laptop-tugas-akhir-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Tugas Akhir & Skripsi Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-sidang-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+    },
+    {
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+    }
+  ],
+  "sewa-laptop-bogor": [
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    },
+    {
+      "slug": "sewa-laptop-tugas-akhir-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Tugas Akhir & Skripsi Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-sidang-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+    },
+    {
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+    }
+  ],
+  "sewa-laptop-bandung": [
+    {
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+    },
+    {
+      "slug": "nugas-di-bandung-saat-hujan-isi-tas-laptop-aman",
+      "title": "Nugas di Bandung Saat Hujan: Isi Tas Agar Laptop Aman"
+    },
+    {
+      "slug": "sewa-laptop-bandung-libur-nataru",
+      "title": "Sewa Laptop Bandung Libur Nataru: Jangan Bayar Hari Kosong"
+    },
+    {
+      "slug": "sewa-laptop-dekat-stasiun-bandung-rencana-ambil-unit",
+      "title": "Sewa Laptop Dekat Stasiun Bandung: Rencana Ambil Unit"
+    },
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+    }
+  ],
+  "sewa-laptop-jogja": [
+    {
+      "slug": "sewa-laptop-jogja-kerja-remote-hitung-durasi",
+      "title": "Sewa Laptop Jogja untuk Kerja Remote: Hitung Durasinya"
+    },
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+    },
+    {
+      "slug": "laptop-libur-semester-dibawa-pulang-atau-ditinggal",
+      "title": "Libur Semester: Laptop Dibawa Pulang atau Ditinggal di Kos?"
+    },
+    {
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    }
+  ],
+  "sewa-laptop-rawamangun": [
+    {
+      "slug": "sewa-laptop-mahasiswa-rawamangun",
+      "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-naik-lrt",
+      "title": "Naik LRT demi Sewa Laptop Jakarta Timur? Awas Jam 20.00"
+    },
+    {
+      "slug": "sewa-laptop-terdekat-jakarta-timur-5-kriteria",
+      "title": "Sewa Laptop Terdekat di Jakarta Timur: Skor 5 Kriteria"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-ambil-atau-antar",
+      "title": "Sewa Laptop Jakarta Timur: Ambil Sendiri atau Diantar?"
+    },
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+    }
+  ],
+  "sewa-laptop-pulogadung": [
+    {
+      "slug": "sewa-laptop-harian-jakarta-timur-per-kawasan",
+      "title": "Sewa Laptop Harian Jakarta Timur: Panduan per Kawasan"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-naik-lrt",
+      "title": "Naik LRT demi Sewa Laptop Jakarta Timur? Awas Jam 20.00"
+    },
+    {
+      "slug": "sewa-laptop-terdekat-jakarta-timur-5-kriteria",
+      "title": "Sewa Laptop Terdekat di Jakarta Timur: Skor 5 Kriteria"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-ambil-atau-antar",
+      "title": "Sewa Laptop Jakarta Timur: Ambil Sendiri atau Diantar?"
+    },
+    {
+      "slug": "sewa-laptop-mahasiswa-rawamangun",
+      "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
+    },
+    {
+      "slug": "sewa-laptop-umkm-usaha-kecil-jakarta-timur",
+      "title": "Sewa Laptop untuk UMKM di Jakarta Timur"
+    }
+  ],
+  "sewa-laptop-cempaka-putih": [
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+    },
+    {
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    },
+    {
+      "slug": "laptop-libur-semester-dibawa-pulang-atau-ditinggal",
+      "title": "Libur Semester: Laptop Dibawa Pulang atau Ditinggal di Kos?"
+    },
+    {
+      "slug": "sewa-laptop-mahasiswa-saat-laptop-diservis",
+      "title": "Sewa Laptop Mahasiswa Jakarta Saat Laptop Diservis"
+    }
+  ],
+  "sewa-laptop-matraman": [
+    {
+      "slug": "sewa-laptop-mahasiswa-rawamangun",
+      "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-naik-lrt",
+      "title": "Naik LRT demi Sewa Laptop Jakarta Timur? Awas Jam 20.00"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-terdekat-jakarta-timur-5-kriteria",
+      "title": "Sewa Laptop Terdekat di Jakarta Timur: Skor 5 Kriteria"
+    },
+    {
+      "slug": "sewa-laptop-harian-jakarta-timur-per-kawasan",
+      "title": "Sewa Laptop Harian Jakarta Timur: Panduan per Kawasan"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-timur-ambil-atau-antar",
+      "title": "Sewa Laptop Jakarta Timur: Ambil Sendiri atau Diantar?"
+    }
+  ],
+  "sewa-laptop-event-jakarta": [
+    {
+      "slug": "sewa-laptop-event-seminar-pelatihan-jakarta",
+      "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-training-banyak-unit-jakarta",
+      "title": "Sewa Laptop Jakarta untuk Training 20 Peserta: Hitungan"
+    },
+    {
+      "slug": "sewa-laptop-proyektor-presentasi-jakarta",
+      "title": "Sewa Laptop + Proyektor untuk Presentasi Jakarta"
+    },
+    {
+      "slug": "meja-registrasi-seminar-hitung-antrean",
+      "title": "Berapa Meja Registrasi Agar Seminar Tak Antre Panjang?"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    },
+    {
+      "slug": "sewa-laptop-hackathon-lomba-coding-jakarta",
+      "title": "Sewa Laptop untuk Hackathon & Lomba Coding"
+    }
+  ],
+  "sewa-laptop-ujian-online": [
+    {
+      "slug": "sewa-laptop-cpns-tes-online-jakarta",
+      "title": "Sewa Laptop untuk Tes CPNS & Seleksi Online"
+    },
+    {
+      "slug": "sewa-laptop-cpns-2026-cek-berkas-unggahan",
+      "title": "Sewa Laptop CPNS 2026: Cek Berkas Unggahan Dulu"
+    },
+    {
+      "slug": "sewa-laptop-ujian-cpns-jakarta",
+      "title": "Sewa Laptop untuk Ujian CPNS, SKD & CAT di Jakarta"
+    },
+    {
+      "slug": "kamera-tidak-terdeteksi-ujian-online",
+      "title": "Kamera Tak Terdeteksi Saat Ujian Online? Cek 5 Lapis Ini"
+    },
+    {
+      "slug": "kalender-2027-tanggal-merah-jadwal-acara-ujian",
+      "title": "Kalender 2027: Peta Tanggal Merah untuk Jadwal Acara"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    }
+  ],
+  "sewa-laptop-skripsi": [
+    {
+      "slug": "sewa-laptop-sidang-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-tugas-akhir-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Tugas Akhir & Skripsi Jakarta"
+    },
+    {
+      "slug": "susunan-slide-sidang-skripsi",
+      "title": "Menyusun PPT Sidang Skripsi 15 Menit dalam 12 Slide"
+    },
+    {
+      "slug": "backup-file-skripsi-aturan-3-2-1",
+      "title": "File Skripsi Hilang? Atur Backup Sebelum Terlambat"
+    },
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    }
+  ],
+  "sewa-laptop-kantor": [
+    {
+      "slug": "sewa-laptop-perusahaan-kantor-jakarta",
+      "title": "Sewa Laptop untuk Perusahaan & Kantor Jakarta"
+    },
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "sewa-laptop-kantor-stock-opname",
+      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    }
+  ],
+  "sewa-laptop-mahasiswa-jakarta": [
+    {
+      "slug": "sewa-laptop-sidang-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
+    },
+    {
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    },
+    {
+      "slug": "sewa-laptop-tugas-akhir-skripsi-jakarta",
+      "title": "Sewa Laptop untuk Tugas Akhir & Skripsi Jakarta"
+    },
+    {
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+    },
+    {
+      "slug": "susunan-slide-sidang-skripsi",
+      "title": "Menyusun PPT Sidang Skripsi 15 Menit dalam 12 Slide"
+    }
+  ],
+  "sewa-laptop-harian-jakarta": [
+    {
+      "slug": "hitung-biaya-sewa-macbook-jakarta",
+      "title": "Hitung Biaya Sewa MacBook: Harian, Mingguan, Bulanan"
+    },
+    {
+      "slug": "biaya-sewa-laptop-per-hari-jakarta",
+      "title": "Biaya Sewa Laptop per Hari di Jakarta 2026"
+    },
+    {
+      "slug": "104-pesanan-lama-sewa-laptop-harian",
+      "title": "104 Pesanan Dibedah: Sewa Laptop Jakarta Harian Berapa Hari?"
+    },
+    {
+      "slug": "sewa-laptop-per-hari-atur-jam-mulai",
+      "title": "Sewa Laptop per Hari: Jam Berapa Sebaiknya Mulai?"
+    },
+    {
+      "slug": "sewa-laptop-harian-jakarta-timur-per-kawasan",
+      "title": "Sewa Laptop Harian Jakarta Timur: Panduan per Kawasan"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-harian-pertanyaan-sebelum-memesan",
+      "title": "Sewa Laptop Jakarta Harian: 8 Pertanyaan Sebelum Memesan"
+    }
+  ],
+  "sewa-laptop-jakarta-bulanan": [
+    {
+      "slug": "sewa-laptop-harian-vs-bulanan-jakarta",
+      "title": "Sewa Laptop Harian vs Bulanan: Mana Lebih Hemat?"
+    },
+    {
+      "slug": "sewa-laptop-setelah-resign-masa-transisi",
+      "title": "Sewa Laptop Saat Masa Transisi Kerja"
+    },
+    {
+      "slug": "sewa-laptop-wfh-kerja-remote-jakarta",
+      "title": "Sewa Laptop untuk WFH & Kerja Remote di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-senin-jumat-3-minggu",
+      "title": "Kerja Senin–Jumat, Perlu Sewa Laptop Jakarta Bulanan?"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
+      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
+    }
+  ],
+  "sewa-laptop-jakarta-pribadi": [
+    {
+      "slug": "kenapa-ktp-ditahan-sewa-laptop",
+      "title": "Kenapa KTP Ditahan Saat Sewa Laptop?"
+    },
+    {
+      "slug": "syarat-sewa-laptop-tanpa-deposit-jakarta",
+      "title": "Syarat Sewa Laptop Tanpa Deposit di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-pribadi-pilih-dokumen-jaminan",
+      "title": "Pilih Dokumen Jaminan Sebelum Sewa Laptop Jakarta Pribadi"
+    },
+    {
+      "slug": "resign-pisahkan-data-laptop-kantor-h7",
+      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
+    },
+    {
+      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
+      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
+    },
+    {
+      "slug": "sewa-laptop-tanpa-dp-deposit-jakarta",
+      "title": "Sewa Laptop Jakarta Tanpa DP & Tanpa Deposit"
+    }
+  ],
+  "sewa-macbook": [
+    {
+      "slug": "sewa-macbook-jakarta-editing-desain",
+      "title": "Sewa MacBook Jakarta untuk Editing & Desain"
+    },
+    {
+      "slug": "sewa-laptop-content-creator-editing-jakarta",
+      "title": "Sewa Laptop & MacBook untuk Content Creator di Jakarta"
+    },
+    {
+      "slug": "sewa-laptop-freelancer-jakarta-hitung-per-proyek",
+      "title": "Sewa Laptop Freelancer Jakarta: Hitung Biaya per Proyek"
+    },
+    {
+      "slug": "macbook-ke-proyektor-mirror-atau-extend",
+      "title": "MacBook ke Proyektor: Mirror atau Extend? Cek 7 Langkah"
+    },
+    {
+      "slug": "sewa-macbook-pengguna-windows-20-menit",
+      "title": "Sewa MacBook, Biasa Pakai Windows? Kuasai 20 Menit Pertama"
+    },
+    {
+      "slug": "sewa-laptop-jogja-kerja-remote-hitung-durasi",
+      "title": "Sewa Laptop Jogja untuk Kerja Remote: Hitung Durasinya"
+    }
+  ],
+  "sewa-printer-jakarta": [
+    {
+      "slug": "hampers-lebaran-2027-hitung-cetak-label-kartu",
+      "title": "Hampers Lebaran 2027: Jadwal dan Hitung Cetak Label"
+    },
+    {
+      "slug": "cetak-sertifikat-kartu-meja-printer-acara",
+      "title": "Cetak 150 Sertifikat Sendiri: Waktu, Kertas, Margin"
+    },
+    {
+      "slug": "printer-tidak-mau-mencetak-diagnosis-per-gejala",
+      "title": "Printer Tidak Mau Mencetak? Diagnosis dari 7 Gejala"
+    },
+    {
+      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
+      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
+    },
+    {
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+    },
+    {
+      "slug": "hemat-tinta-printer-tank-7-kebiasaan-boros",
+      "title": "Hemat Tinta Printer Tank: 7 Kebiasaan yang Menguras"
+    }
+  ],
+  "sewa-proyektor-jakarta": [
+    {
+      "slug": "sewa-laptop-proyektor-presentasi-jakarta",
+      "title": "Sewa Laptop + Proyektor untuk Presentasi Jakarta"
+    },
+    {
+      "slug": "rencana-b-presentasi-8-kegagalan-teknis",
+      "title": "Presentasi Gagal Teknis? 8 Skenario dan Rencana B-nya"
+    },
+    {
+      "slug": "nobar-tahun-baru-proyektor-halaman-jam-mulai",
+      "title": "Nobar Malam Tahun Baru di Halaman: Mulai Jam Berapa?"
+    },
+    {
+      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
+      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
+    },
+    {
+      "slug": "macbook-ke-proyektor-mirror-atau-extend",
+      "title": "MacBook ke Proyektor: Mirror atau Extend? Cek 7 Langkah"
+    },
+    {
+      "slug": "slideshow-pernikahan-hitung-foto",
+      "title": "Slideshow Pernikahan: Berapa Foto untuk Putaran 10 Menit?"
+    }
+  ]
+};

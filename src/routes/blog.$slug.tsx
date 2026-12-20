@@ -114,6 +114,7 @@ export const Route = createFileRoute("/blog/$slug")({
             headline: post.title,
             description: post.description,
             datePublished: post.date,
+            dateModified: post.updated ?? post.date,
             image: cover,
             author: { "@type": "Organization", name: "Techpora.id" },
             publisher: {
@@ -193,7 +194,7 @@ function BlogPostPage() {
           <div className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
             <span className="inline-flex items-center gap-1">
               <Calendar className="h-4 w-4" />
-              {new Date(post.date).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}
+              {post.updated ? "Diperbarui " : ""}{new Date(post.updated ?? post.date).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}
             </span>
             <span className="inline-flex items-center gap-1">
               <Clock className="h-4 w-4" /> {post.readMinutes} menit baca

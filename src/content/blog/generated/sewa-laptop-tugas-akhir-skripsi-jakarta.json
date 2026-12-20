@@ -3,7 +3,7 @@
   "title": "Sewa Laptop untuk Tugas Akhir & Skripsi Jakarta",
   "description": "Sewa laptop untuk mengerjakan skripsi atau tugas akhir di Jakarta. Opsi bulanan hemat, cocok untuk periode bimbingan sampai sidang. Tanpa deposit.",
   "category": "Mahasiswa",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Masa mengerjakan tugas akhir adalah periode yang panjang dan menentukan, dan laptop yang andal jadi kebutuhan pokok selama itu. Bagi mahasiswa yang laptopnya kurang memadai atau sedang bermasalah, menyewa selama periode ini bisa jadi solusi yang lebih ringan daripada membeli baru di saat pengeluaran sedang banyak. Artikel ini membahas cara memilih dan mengatur sewa laptop untuk menemani proses skripsi dari bimbingan sampai sidang.",
   "sections": [
     {
@@ -21,6 +21,14 @@
     {
       "h": "Menyiapkan Unit untuk Sidang",
       "p": "Menjelang sidang, pastikan unit siap untuk presentasi: uji sambungan ke proyektor, cek kamera dan mikrofon bila sidangnya daring, dan buka file presentasimu untuk memastikan tampil benar. Kalau sidang dilakukan di kampus, bawa adaptor yang sesuai dengan proyektor di ruang sidang. Persiapan ini menghindarkanmu dari kendala teknis di momen paling menentukan."
+    },
+    {
+      "h": "Sewa jangka panjang untuk masa pengerjaan",
+      "p": "Mengerjakan skripsi bisa memakan satu sampai tiga bulan. Paket bulanan Rp1,4 juta jauh lebih hemat dibanding sewa harian, dan unit bisa ditukar jika ada masalah. Pilih laptop dengan keyboard nyaman seperti ThinkPad karena kamu akan mengetik berjam-jam."
+    },
+    {
+      "h": "Melindungi naskah dari kehilangan",
+      "p": "Aktifkan sinkronisasi Google Drive atau OneDrive untuk folder skripsi, dan simpan versi bertanggal setiap selesai bab. Jika laptop sewaan harus ditukar, kamu cukup login dan melanjutkan. Untuk hari sidang, lihat panduan sewa laptop sidang skripsi."
     },
     {
       "h": "Dekat Kampus Membantu",
@@ -50,5 +58,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

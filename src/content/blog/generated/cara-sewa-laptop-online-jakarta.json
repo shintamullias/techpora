@@ -4,7 +4,7 @@
   "description": "Panduan cara sewa laptop online di Jakarta: dari pilih unit, verifikasi dokumen, bayar, sampai unit diantar siap pakai. Praktis via WhatsApp.",
   "category": "Panduan",
   "date": "2026-07-18",
-  "readMinutes": 2,
+  "readMinutes": 4,
   "intro": "Menyewa laptop kini tidak perlu datang ke toko. Seluruh prosesnya bisa dilakukan online lewat WhatsApp, dan unit diantar sampai lokasimu. Berikut langkah lengkapnya supaya kamu tahu apa yang perlu disiapkan. Untuk mulai, chat 6282177984041.",
   "sections": [
     {
@@ -22,6 +22,14 @@
     {
       "h": "Menghindari Kesalahan yang Sering Terjadi",
       "p": "Kendala paling umum saat menyewa daring bukan soal pembayaran, melainkan data yang tidak cocok. Pastikan nama pada dokumen identitas dan alamat pengantaran konsisten, karena perbedaan kecil membuat verifikasi tertahan dan pengiriman mundur berjam-jam. Sebutkan juga jam kebutuhanmu, bukan sekadar tanggal — unit yang dibutuhkan pukul delapan pagi harus dijadwalkan berbeda dengan yang dipakai sore hari. Terakhir, simpan seluruh percakapan pemesanan di satu utas WhatsApp yang sama. Ketika muncul pertanyaan soal durasi atau perpanjangan, riwayat chat itu jadi rujukan tercepat bagi kedua pihak."
+    },
+    {
+      "h": "Alur pemesanan dari chat sampai unit di tangan",
+      "p": "Pertama, pilih unit di techpora.id dan tekan tombol sewa; formulir akan menyusun pesan WhatsApp berisi unit, tanggal, dan cara ambil. Kedua, admin mengonfirmasi ketersediaan dan total biaya. Ketiga, kamu mengirim foto identitas untuk verifikasi. Keempat, kamu menerima tautan perjanjian digital untuk ditandatangani dari HP. Terakhir, unit diambil di Rawamangun atau diantar ke alamatmu, lengkap dengan berita acara serah terima."
+    },
+    {
+      "h": "Tips agar proses online cepat selesai",
+      "p": "Siapkan tanggal dan jam pakai yang pasti, alamat lengkap jika minta antar, dan foto KTP yang jelas. Pemesanan yang datanya lengkap biasanya terkonfirmasi dalam hitungan menit. Untuk kebutuhan mendadak di hari yang sama, sebutkan jam paling lambat kamu butuh unit sejak pesan pertama, supaya admin bisa memprioritaskan unit yang siap dan jalur antar yang paling cepat."
     },
     {
       "h": "Yang Perlu Dicek Saat Unit Diterima",
@@ -52,5 +60,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

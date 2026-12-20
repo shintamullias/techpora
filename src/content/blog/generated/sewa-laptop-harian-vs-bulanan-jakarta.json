@@ -4,7 +4,7 @@
   "description": "Bingung pilih sewa laptop harian atau bulanan di Jakarta? Simak cara menghitung mana yang lebih hemat sesuai lama pemakaianmu.",
   "category": "Panduan",
   "date": "2026-07-18",
-  "readMinutes": 2,
+  "readMinutes": 4,
   "intro": "Saat menyewa laptop, salah satu keputusan pertama adalah memilih durasi: harian atau bulanan. Keduanya punya tempat masing-masing, dan memilih yang tepat bisa menghemat cukup banyak. Panduan singkat ini membantumu memutuskan. Untuk konsultasi cepat, chat 6282177984041.",
   "sections": [
     {
@@ -22,6 +22,14 @@
     {
       "h": "Faktor Selain Harga yang Perlu Dipertimbangkan",
       "p": "Selisih biaya memang penting, tetapi bukan satu-satunya. Sewa harian menuntut koordinasi berulang: konfirmasi perpanjangan, penjadwalan antar-jemput, dan risiko unit sudah dipesan orang lain saat kamu ingin memperpanjang. Sewa bulanan menghilangkan semua itu dan memberi kepastian bahwa unit tetap di tanganmu selama periode kerja. Jika pekerjaanmu punya tenggat yang mungkin bergeser, kepastian ini sering lebih berharga daripada selisih beberapa puluh ribu rupiah. Sampaikan perkiraan durasimu ke admin sejak awal agar bisa dibandingkan langsung mana yang lebih menguntungkan."
+    },
+    {
+      "h": "Titik impas harian versus mingguan dan bulanan",
+      "p": "Dengan tarif laptop Rp79 ribu per hari, Rp450 ribu per minggu, dan Rp1,4 juta per bulan, sewa enam hari secara harian sudah setara harga paket mingguan. Untuk kebutuhan lebih dari tiga minggu, paket bulanan hampir selalu paling hemat. Untuk MacBook, tarifnya Rp250 ribu per hari, Rp1,5 juta per minggu, dan Rp4,5 juta per bulan."
+    },
+    {
+      "h": "Memilih paket saat durasi belum pasti",
+      "p": "Kalau belum yakin berapa lama, mulai dengan paket yang lebih pendek lalu perpanjang sebelum jatuh tempo. Hindari terlambat mengembalikan tanpa kabar karena denda keterlambatan dihitung per jam. Perpanjangan cukup lewat WhatsApp dan dicatat di invoice yang sama."
     },
     {
       "h": "Contoh Perhitungan Sederhana",
@@ -52,5 +60,6 @@
       "anchor": "biaya sewa laptop per hari",
       "to": "/blog/biaya-sewa-laptop-per-hari-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

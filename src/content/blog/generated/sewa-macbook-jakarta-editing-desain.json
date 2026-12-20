@@ -3,7 +3,7 @@
   "title": "Sewa MacBook Jakarta untuk Editing & Desain",
   "description": "Sewa MacBook di Jakarta untuk editing video, desain grafis, atau kerja kreatif. Cocok untuk proyek sementara tanpa harus beli. Tanpa deposit uang.",
   "category": "Profesional",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "MacBook jadi pilihan banyak pekerja kreatif karena layarnya, performanya, dan ekosistemnya. Tapi harganya yang tinggi membuat pembelian jadi keputusan besar, terutama bila kebutuhannya hanya untuk satu proyek atau untuk mencoba apakah macOS cocok dengan alur kerjamu. Menyewa MacBook bisa jadi jalan tengah yang masuk akal. Artikel ini membahas kapan menyewa MacBook lebih bijak daripada membeli, dan apa yang perlu diperhatikan.",
   "sections": [
     {
@@ -21,6 +21,14 @@
     {
       "h": "Menjaga MacBook Sewaan",
       "p": "MacBook adalah unit bernilai tinggi, jadi rawat dengan hati-hati. Gunakan tas berbantalan, hindari cairan, dan jangan tinggalkan di tempat berisiko. Karena nilai penggantiannya tinggi, pahami betul ketentuan bila terjadi kerusakan atau kehilangan sebelum menyewa. Foto kondisi unit saat serah terima sebagai perlindungan bersama. Perlakukan seperti barang pinjaman berharga, karena memang begitu adanya."
+    },
+    {
+      "h": "Aplikasi desain yang lancar di MacBook M1",
+      "p": "Figma, Adobe Illustrator, Photoshop, Lightroom, dan Final Cut Pro berjalan lancar di MacBook Air atau Pro M1. Chip M1 hemat daya sehingga editing beberapa jam tanpa charger masih memungkinkan. Sewa MacBook di Techpora Rp250 ribu per hari, Rp1,5 juta per minggu, atau Rp4,5 juta per bulan."
+    },
+    {
+      "h": "Mengatur lisensi dan font",
+      "p": "Login dengan akun Adobe atau Figma milikmu sendiri, lalu keluar sebelum unit dikembalikan. Simpan font khusus proyek di folder proyek agar mudah dipasang ulang. Untuk proyek panjang, paket mingguan memberi ruang revisi tanpa terburu-buru."
     },
     {
       "h": "Sewa MacBook di Jakarta",
@@ -50,5 +58,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

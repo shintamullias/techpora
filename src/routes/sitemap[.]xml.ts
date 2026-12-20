@@ -36,7 +36,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
           ...posts.map<SitemapEntry>((p) => ({
             path: `/blog/${p.slug}`,
-            lastmod: p.date,
+            lastmod: p.updated ?? p.date,
             changefreq: "monthly",
             priority: "0.6",
           })),

@@ -3,7 +3,7 @@
   "title": "Sewa Laptop untuk Tes CPNS & Seleksi Online",
   "description": "Sewa laptop untuk tes CPNS, seleksi kerja, atau ujian online berpengawas di Jakarta. Unit dengan kamera dan koneksi stabil, tanpa deposit.",
   "category": "Panduan",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Tes seleksi berbasis komputer — baik CPNS, seleksi BUMN, maupun rekrutmen swasta — sering mensyaratkan perangkat dengan kamera berfungsi, koneksi stabil, dan spesifikasi minimum tertentu. Bagi yang laptopnya tidak memenuhi syarat atau sedang bermasalah, kegagalan teknis di tengah tes berarti kehilangan kesempatan yang sudah lama dinanti. Menyewa unit yang tepat untuk hari tes bisa jadi keputusan yang menyelamatkan.",
   "sections": [
     {
@@ -23,6 +23,14 @@
       "p": "Datang atau siapkan diri jauh sebelum waktu tes dimulai. Pastikan tempat kamu mengerjakan tenang, pencahayaan cukup untuk kamera, dan koneksi stabil. Tutup semua aplikasi lain. Siapkan charger tercolok sepanjang tes supaya tidak ada risiko kehabisan daya. Persiapan menyeluruh membuatmu bisa fokus pada tesnya, bukan pada perangkatnya."
     },
     {
+      "h": "Cek kesiapan teknis H-1",
+      "p": "Sehari sebelum tes, lakukan simulasi penuh dengan laptop yang akan dipakai: buka situs tes di browser yang disyaratkan, izinkan akses kamera dan mikrofon, uji berbagi layar, dan jalankan tes kecepatan internet. Catat nomor admin rental sehingga jika ada masalah di pagi hari, kamu bisa langsung meminta bantuan atau penukaran unit."
+    },
+    {
+      "h": "Unit yang aman untuk tes berpengawas",
+      "p": "Untuk tes berbasis browser, HP 14s atau ThinkPad sudah memadai asalkan kamera, mikrofon, dan baterai prima. Sewa harian Rp79 ribu sampai Rp100 ribu cukup untuk satu hari tes. Ambil unit sehari sebelumnya agar ada waktu menginstal aplikasi pengawas yang diminta penyelenggara. Lihat juga panduan ujian CPNS untuk persiapan materi dan jadwal."
+    },
+    {
       "h": "Sewa yang Cepat dan Dekat",
       "p": "Untuk kebutuhan seperti ini, kecepatan dan kedekatan penyedia penting — kamu tidak ingin menunggu pengiriman lama menjelang hari tes. Techpora berbasis di Rawamangun, Jakarta Timur, dengan unit yang bisa diambil langsung atau diantar, dan syarat cukup foto dokumen tanpa deposit uang. Sampaikan tanggal tes dan syarat teknisnya, kami bantu siapkan unit yang sesuai."
     }
@@ -35,6 +43,7 @@
     "internalLabel": "Halaman lengkap sewa laptop mahasiswa Jakarta"
   },
   "related": [
+    "sewa-laptop-ujian-cpns-jakarta",
     "panduan-sewa-laptop-pertama-kali",
     "biaya-sewa-laptop-per-hari-jakarta",
     "sewa-laptop-zoom-meeting-online-jakarta"
@@ -52,5 +61,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

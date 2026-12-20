@@ -3,7 +3,7 @@
   "title": "Sewa Laptop untuk Bootcamp Coding di Jakarta",
   "description": "Panduan memilih dan menyewa laptop untuk peserta bootcamp coding di Jakarta: spesifikasi yang benar-benar dibutuhkan, durasi ideal, dan persiapan sebelum kelas.",
   "category": "Profesional",
-  "readMinutes": 6,
+  "readMinutes": 8,
   "intro": "Peserta bootcamp coding sering berada di posisi yang canggung. Kelasnya berlangsung intensif selama beberapa bulan dan jelas butuh perangkat yang layak, tapi membeli laptop baru di awal program adalah pengeluaran besar untuk sesuatu yang belum tentu jadi jalur karier permanen. Menyewa bisa jadi jembatan yang masuk akal — asalkan unit yang disewa benar-benar sanggup mengikuti beban kelasnya. Artikel ini membahas apa yang sebenarnya dibutuhkan, dan apa yang sebenarnya berlebihan.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Mengelola Kode dan Data Selama Masa Sewa",
       "p": "Perlakukan unit sewaan sebagai perangkat sementara sejak hari pertama. Simpan seluruh kodemu di repositori daring seperti GitHub atau GitLab, bukan hanya di penyimpanan lokal. Selain praktik yang memang dianjurkan di dunia kerja, ini membuat perpindahan ke perangkat lain jadi urusan sepele. Hindari menyimpan kredensial dan kunci API di dalam unit; gunakan berkas lingkungan yang tidak ikut tersimpan di repositori. Menjelang pengembalian, keluar dari seluruh akun, hapus riwayat peramban, dan bersihkan folder proyek — prosesnya cepat kalau semua sudah tersimpan di tempat yang benar."
+    },
+    {
+      "h": "Spesifikasi minimum untuk kelas coding",
+      "p": "Bootcamp web development umumnya menjalankan VS Code, Node.js, browser dengan banyak tab, dan kadang Docker. RAM 8 GB adalah batas bawah yang nyaman; untuk Docker atau Android Studio, 16 GB jauh lebih lancar. Tanyakan ke penyelenggara daftar instalasi wajib, lalu kirim ke admin supaya unit disiapkan sebelum hari pertama."
+    },
+    {
+      "h": "Sewa mingguan untuk program intensif",
+      "p": "Bootcamp biasanya berjalan 4 sampai 12 minggu. Paket mingguan laptop Rp450 ribu atau bulanan Rp1,4 juta lebih hemat dibanding tarif harian. Pastikan kamu menyimpan kode di GitHub, bukan hanya di laptop, sehingga pekerjaanmu tetap aman saat unit dikembalikan atau ditukar."
     },
     {
       "h": "Sewa atau Beli untuk Peserta Bootcamp",
@@ -52,5 +60,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

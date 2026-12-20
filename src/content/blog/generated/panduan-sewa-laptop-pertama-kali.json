@@ -3,7 +3,7 @@
   "title": "Panduan Sewa Laptop Pertama Kali di Jakarta",
   "description": "Baru pertama kali menyewa laptop? Panduan lengkap dari memilih unit, syarat, biaya, sampai serah terima — semua yang perlu diketahui pemula.",
   "category": "Panduan",
-  "readMinutes": 7,
+  "readMinutes": 9,
   "intro": "Menyewa laptop untuk pertama kali sering terasa membingungkan: berapa biayanya, apa syaratnya, apakah aman, dan apa yang harus dicek. Padahal prosesnya sederhana kalau tahu urutannya. Panduan ini merangkum semua yang perlu diketahui pemula, dari menentukan kebutuhan sampai mengembalikan unit, supaya pengalaman pertamamu berjalan mulus.",
   "sections": [
     {
@@ -29,6 +29,14 @@
     {
       "h": "Langkah 6: Kembalikan dengan Benar",
       "p": "Menjelang pengembalian, pindahkan seluruh berkasmu ke penyimpanan pribadi lalu hapus dari unit. Keluar dari semua akun. Bersihkan bodi dan pastikan charger serta kelengkapan ikut kembali. Kembalikan tepat waktu untuk menghindari biaya keterlambatan. Unit yang dikembalikan bersih dan lengkap membuat proses cepat dan meninggalkan kesan baik untuk sewa berikutnya."
+    },
+    {
+      "h": "Lima pertanyaan yang perlu dijawab sebelum menyewa",
+      "p": "Untuk apa laptop dipakai, aplikasi apa yang wajib berjalan, berapa lama, di mana kamu akan memakainya, dan siapa yang akan mengambil unit. Jawaban ini menentukan pilihan unit: HP 14s cukup untuk dokumen dan rapat online, ThinkPad lebih tahan untuk kerja seharian, VivoBook untuk multitasking, dan MacBook untuk desain atau editing."
+    },
+    {
+      "h": "Yang terjadi setelah kamu memesan",
+      "p": "Admin mengonfirmasi stok dan harga, kamu mengirim foto identitas, lalu menandatangani perjanjian digital. Saat serah terima, unit dicek bersama dan dicatat. Selama sewa, admin bisa dihubungi jika ada kendala. Saat kembali, unit dicek ulang, lalu kwitansi resmi dikirim. Perpanjangan bisa diajukan lewat chat sebelum jam kembali."
     },
     {
       "h": "Kapan Sewa Lebih Baik daripada Beli",
@@ -59,5 +67,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

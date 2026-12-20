@@ -8,6 +8,7 @@ import { buildWaSimple, waLink } from "@/lib/wa";
 import { areaLokal } from "@/data/area-lokal";
 import { FormPenawaran } from "@/components/FormPenawaran";
 import { WaMelayang } from "@/components/WaMelayang";
+import { ArtikelTerkait } from "@/components/ArtikelTerkait";
 
 const HALAMAN_KORPORAT: Record<string, string> = {
   "sewa-laptop-kantor": "kantor",
@@ -195,6 +196,8 @@ export function AreaPage({ area }: { area: AreaData }) {
         </section>
 
         {HALAMAN_KORPORAT[area.slug] && <FormPenawaran konteks={HALAMAN_KORPORAT[area.slug]} />}
+
+        <ArtikelTerkait halaman={area.slug} judul={`Panduan sewa laptop ${area.area}`} />
 
         <WaMelayang href={waLink(buildWaSimple(undefined, area.area))} />
 

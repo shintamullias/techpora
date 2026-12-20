@@ -4,6 +4,7 @@ import logoAsset from "@/assets/techpora-logo.png.asset.json";
 import { getUnitImage } from "@/assets/units";
 import { Button } from "@/components/ui/button";
 import { buildWaSimple, waLink } from "@/lib/wa";
+import { ArtikelTerkait } from "@/components/ArtikelTerkait";
 
 export const PRODUCT_SITE_URL = "https://techpora.id";
 
@@ -221,6 +222,7 @@ export function ProductPage({ data }: { data: ProductPageData }) {
             </a>
           </div>
         </section>
+        <ArtikelTerkait halaman={data.slug} />
       </main>
 
       <footer className="border-t border-border bg-secondary/30 py-10">

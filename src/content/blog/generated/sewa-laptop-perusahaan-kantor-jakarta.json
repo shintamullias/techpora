@@ -3,7 +3,7 @@
   "title": "Sewa Laptop untuk Perusahaan & Kantor Jakarta",
   "description": "Sewa laptop untuk kebutuhan perusahaan dan kantor di Jakarta: staf tambahan, proyek, pelatihan, dan audit. Beberapa unit, bisa diantar, fleksibel.",
   "category": "Profesional",
-  "readMinutes": 6,
+  "readMinutes": 8,
   "intro": "Perusahaan sering menghadapi kebutuhan laptop yang bersifat sementara: staf kontrak untuk proyek tertentu, karyawan baru yang perangkatnya belum siap, pelatihan dengan banyak peserta, atau tim audit yang datang beberapa minggu. Membeli unit baru untuk kebutuhan sementara seperti ini tidak efisien. Menyewa memberi fleksibilitas tanpa membebani anggaran aset. Artikel ini membahas kapan dan bagaimana perusahaan sebaiknya menyewa laptop.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Fleksibilitas Durasi",
       "p": "Kebutuhan perusahaan sering berubah, jadi fleksibilitas durasi berharga. Sewa bisa diatur harian untuk acara singkat, mingguan untuk proyek pendek, atau bulanan untuk kebutuhan yang lebih panjang. Bila proyek diperpanjang, perpanjangan biasanya mudah diatur selama dikomunikasikan lebih awal. Diskusikan kemungkinan perubahan durasi sejak awal supaya tidak ada kendala di tengah jalan."
+    },
+    {
+      "h": "Dokumen yang dibutuhkan tim pengadaan",
+      "p": "Perusahaan biasanya membutuhkan penawaran harga, invoice, dan kwitansi resmi. Techpora menerbitkan invoice bernomor dan kwitansi elektronik untuk setiap pesanan, sehingga mudah dilampirkan ke laporan keuangan. Untuk pesanan rutin, tim bisa meminta tagihan bulanan."
+    },
+    {
+      "h": "Sewa untuk karyawan baru dan proyek",
+      "p": "Sewa bulanan Rp1,4 juta per unit cocok untuk karyawan kontrak, magang, atau proyek dengan durasi jelas. Perusahaan tidak perlu menanggung penyusutan aset dan bisa menambah atau mengurangi jumlah unit sesuai kebutuhan. Gunakan formulir penawaran di halaman sewa laptop kantor untuk meminta harga jumlah besar."
     },
     {
       "h": "Melayani Kebutuhan Kantor di Jakarta",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

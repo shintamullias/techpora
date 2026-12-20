@@ -3,7 +3,7 @@
   "title": "Cara Cek Laptop Sewaan Saat Serah Terima",
   "description": "Panduan lima menit memeriksa laptop sewaan sebelum menerima unit: bagian yang wajib dicek, cara mendokumentasikan kondisi, dan menghindari perselisihan.",
   "category": "Panduan",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Momen paling menentukan dalam menyewa laptop bukan saat memilih unit, melainkan saat serah terima — dan justru di situ kebanyakan orang paling terburu-buru. Lima menit pengecekan sebelum menerima unit bisa menyelamatkanmu dari perselisihan soal kerusakan yang sebenarnya sudah ada sebelum unit sampai di tanganmu. Panduan ini menjelaskan apa saja yang perlu diperiksa, dan cara mendokumentasikannya dengan benar.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Mendokumentasikan Kondisi dengan Benar",
       "p": "Setelah pengecekan, foto unit dari beberapa sisi dalam keadaan menyala, termasuk foto dekat untuk setiap cacat yang kamu temukan. Foto juga kelengkapan yang kamu terima: charger, tas, mouse, atau apa pun yang dijanjikan. Kirim foto-foto itu ke penyedia lewat percakapan yang sama dengan pemesananmu, dan minta konfirmasi tertulis bahwa itulah kondisi saat serah terima. Riwayat percakapan bertanggal ini adalah bukti paling praktis kalau nanti muncul perbedaan pendapat."
+    },
+    {
+      "h": "Daftar cek lima menit sebelum tanda tangan",
+      "p": "Nyalakan laptop dan tunggu sampai masuk desktop, lalu cek: kondisi fisik dan engsel, semua tombol keyboard di aplikasi Notepad, touchpad, port USB dengan flashdisk, kamera dan mikrofon lewat aplikasi Camera, koneksi WiFi, serta persentase baterai saat charger dicabut. Foto bagian luar dari empat sisi. Di Techpora, hasil pengecekan ini dicatat di Berita Acara Serah Terima digital yang ditandatangani kedua pihak, sehingga kondisi awal unit jelas tercatat."
+    },
+    {
+      "h": "Kenapa dokumentasi melindungi penyewa",
+      "p": "Saat pengembalian, kondisi unit dibandingkan dengan catatan serah terima. Kalau goresan atau kerusakan kecil sudah tercatat di awal, kamu tidak akan diminta menanggungnya. Simpan foto dan salinan berita acara sampai sewa selesai. Jika menemukan masalah setelah unit dibawa pulang, laporkan lewat WhatsApp di hari yang sama agar bisa ditukar atau dicek tanpa perdebatan."
     },
     {
       "h": "Yang Perlu Disepakati Sebelum Kurir Pergi",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

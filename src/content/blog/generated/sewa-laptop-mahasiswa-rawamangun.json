@@ -4,7 +4,7 @@
   "description": "Mahasiswa area Rawamangun butuh laptop? Sewa laptop murah mulai Rp79rb/hari, tanpa deposit, antar ke kampus/kos. Dekat UNJ. Cek via WhatsApp.",
   "category": "Mahasiswa",
   "date": "2026-07-18",
-  "readMinutes": 2,
+  "readMinutes": 4,
   "intro": "Rawamangun dan sekitarnya padat aktivitas mahasiswa — dari kampus UNJ hingga kos-kosan yang mengelilinginya. Kebutuhan laptop untuk tugas, presentasi, dan ujian sering datang mendadak. Techpora berbasis tepat di Rawamangun, jadi pengiriman ke kampus atau kos di area ini termasuk yang paling cepat. Chat 6282177984041 untuk cek unit.",
   "sections": [
     {
@@ -22,6 +22,14 @@
     {
       "h": "Kenapa Lokasi Dekat Kampus Membantu",
       "p": "Kebutuhan mahasiswa jarang bisa direncanakan jauh hari. Tugas kelompok mendadak, laptop yang tiba-tiba mati semalam sebelum presentasi, atau jadwal ujian yang dimajukan membuat kecepatan pengambilan unit sangat menentukan. Karena Techpora berbasis di Rawamangun, mahasiswa di sekitar kampus bisa mengambil unit langsung tanpa menunggu pengiriman, atau menerimanya dalam hitungan menit. Manfaatkan ini dengan menyimpan nomor admin sejak sebelum masa sibuk dimulai, sehingga saat keadaan mendesak kamu tinggal mengirim pesan tanpa perlu mencari-cari kontak lebih dulu."
+    },
+    {
+      "h": "Dekat kampus, bisa diambil hari ini",
+      "p": "Techpora berada di Jl. R. Mangun Muka Raya, Rawamangun, dekat kampus UNJ. Mahasiswa bisa memesan lewat WhatsApp pagi hari lalu mengambil unit di sela jadwal kuliah. Untuk tugas kelompok dan presentasi, HP 14s seharga Rp79 ribu per hari sudah cukup menjalankan Office, Canva, dan Zoom."
+    },
+    {
+      "h": "Paket untuk masa ujian dan skripsi",
+      "p": "Menjelang UAS atau tenggat skripsi, banyak mahasiswa menyewa satu sampai dua minggu. Paket mingguan Rp450 ribu lebih hemat dibanding sewa harian berulang. Simpan dokumen di Google Drive agar tetap aman saat unit dikembalikan."
     },
     {
       "h": "Menyesuaikan Durasi dengan Kalender Akademik",
@@ -51,5 +59,6 @@
       "anchor": "syarat & proses sewa laptop",
       "to": "/blog/panduan-syarat-dan-proses-sewa-laptop-techpora"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

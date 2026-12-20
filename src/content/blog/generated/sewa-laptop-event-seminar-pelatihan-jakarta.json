@@ -4,7 +4,7 @@
   "description": "Butuh banyak unit laptop untuk event, seminar, atau pelatihan di Jakarta? Sewa unit seragam, antar-jemput ke venue, invoice resmi. Cek via WhatsApp.",
   "category": "Event",
   "date": "2026-07-18",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "intro": "Event, seminar, dan pelatihan sering butuh laptop dalam jumlah banyak dengan spesifikasi seragam — untuk booth registrasi, kelas pelatihan, atau workshop. Membeli untuk kebutuhan sesaat jelas tidak efisien. Techpora menyediakan sewa laptop untuk kebutuhan event di Jakarta, lengkap dengan antar-jemput ke venue. Hubungi 6282177984041.",
   "sections": [
     {
@@ -22,6 +22,14 @@
     {
       "h": "Koordinasi Logistik yang Sering Terlewat",
       "p": "Kegagalan teknis saat acara hampir selalu berasal dari hal-hal kecil yang tak sempat diperiksa. Buat daftar sederhana: jumlah unit, jumlah charger, kebutuhan titik listrik, dan siapa yang menerima unit saat tiba di venue. Sepakati jam antar dan jemput secara tertulis, terutama bila venue punya aturan bongkar-muat pada jam tertentu. Sediakan satu unit cadangan untuk acara berskala besar — biayanya kecil dibanding risiko satu peserta tidak kebagian perangkat. Terakhir, uji seluruh unit sekaligus sehari sebelumnya, bukan satu per satu di pagi hari acara."
+    },
+    {
+      "h": "Menyiapkan 10–50 laptop seragam",
+      "p": "Untuk pelatihan, laptop yang seragam memudahkan instruktur karena tampilan dan menu sama di setiap meja. Kirim daftar aplikasi dan akun yang perlu terpasang, jumlah peserta, dan jadwal gladi. Techpora bisa menyiapkan unit dengan pengaturan yang sama, diantar ke lokasi, dan diambil kembali setelah acara."
+    },
+    {
+      "h": "Logistik di hari acara",
+      "p": "Siapkan colokan listrik dan kabel roll untuk setiap baris meja, serta satu atau dua unit cadangan. Tempel nomor pada tiap laptop dan catat siapa memakai nomor berapa untuk memudahkan pengembalian. Untuk acara yang butuh tampilan layar besar, sewa proyektor juga bisa digabung dalam satu pesanan."
     },
     {
       "h": "Menghitung Kebutuhan Unit dengan Tepat",
@@ -52,5 +60,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

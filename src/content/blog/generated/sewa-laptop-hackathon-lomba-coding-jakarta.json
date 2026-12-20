@@ -3,7 +3,7 @@
   "title": "Sewa Laptop untuk Hackathon & Lomba Coding",
   "description": "Persiapan perangkat untuk hackathon dan lomba coding di Jakarta: spesifikasi yang dibutuhkan, waktu persiapan, dan checklist sebelum hari lomba.",
   "category": "Event",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Hackathon dan lomba pemrograman punya karakter yang berbeda dari kegiatan belajar biasa: durasinya padat, tenggatnya ketat, dan tidak ada ruang untuk kendala teknis. Peserta yang perangkatnya bermasalah di tengah lomba praktis kehilangan kesempatan, karena tidak ada waktu memperbaiki. Artikel ini membahas persiapan perangkat untuk peserta yang laptopnya kurang memadai atau sedang bermasalah menjelang hari lomba.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Mengamankan Kode Selama Lomba",
       "p": "Simpan kodemu di repositori daring sejak menit pertama, dan lakukan commit secara berkala — bukan hanya di akhir. Kebiasaan ini bukan sekadar praktik baik; dalam konteks lomba, ini yang menyelamatkanmu bila perangkat bermasalah di tengah jalan. Dengan kode tersimpan di luar, pindah ke perangkat lain hanya soal menarik ulang repositori, bukan mengulang dari nol. Kalau bekerja dalam tim, sepakati struktur folder dan alur cabang sejak awal supaya tidak ada waktu terbuang untuk menyelaraskan pekerjaan."
+    },
+    {
+      "h": "Persiapan tim sebelum lomba",
+      "p": "Satu tim hackathon idealnya punya satu laptop kuat untuk build dan demo, plus laptop pendukung untuk riset dan desain. Pastikan semua anggota bisa login ke repositori yang sama dan alat kolaborasi seperti Figma atau Notion sebelum hari lomba."
+    },
+    {
+      "h": "Durasi sewa yang hemat untuk lomba 24–48 jam",
+      "p": "Lomba yang berlangsung dua hari cukup memakai tarif harian. Ambil unit sehari sebelumnya untuk instalasi, lalu kembalikan setelah demo. Dengan tarif mulai Rp79 ribu per hari, biaya tiga hari tetap jauh lebih murah dibanding risiko laptop pribadi lambat di saat presentasi."
     },
     {
       "h": "Bila Perangkat Bermasalah Menjelang Lomba",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

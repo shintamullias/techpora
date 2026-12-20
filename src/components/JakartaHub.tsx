@@ -15,6 +15,7 @@ import { getUnitImage, hasWhiteBackdrop } from "@/assets/units";
 import { Button } from "@/components/ui/button";
 import { areas } from "@/data/areas";
 import { buildWaSimple, waLink } from "@/lib/wa";
+import { ArtikelTerkait } from "@/components/ArtikelTerkait";
 
 export type JakartaHubVariant = "sewa" | "rental";
 
@@ -522,6 +523,7 @@ export function JakartaHub({ variant }: { variant: JakartaHubVariant }) {
             </div>
           </div>
         </section>
+        <ArtikelTerkait halaman="sewa-laptop-jakarta" judul="Panduan sewa laptop Jakarta" />
       </main>
 
       <footer className="border-t border-border">

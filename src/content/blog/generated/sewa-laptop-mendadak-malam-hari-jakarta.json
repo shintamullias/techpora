@@ -3,7 +3,7 @@
   "title": "Sewa Laptop Mendadak Malam Hari di Jakarta",
   "description": "Laptop rusak malam sebelum deadline? Ini yang bisa dilakukan, cara mendapat unit pengganti cepat di Jakarta, dan hal yang perlu disiapkan agar tidak panik.",
   "category": "Panduan",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Laptop jarang rusak di waktu yang nyaman. Biasanya justru malam sebelum sidang, menjelang tenggat pekerjaan, atau beberapa jam sebelum ujian daring dimulai. Pada jam-jam itu toko sudah tutup, layanan servis belum buka, dan meminjam ke teman berarti membangunkan orang. Artikel ini membahas apa yang realistis dilakukan pada situasi seperti itu, dan bagaimana mendapatkan unit pengganti di Jakarta tanpa kehilangan malam.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Kenapa Lokasi Penyedia Menentukan pada Situasi Mendesak",
       "p": "Pada kondisi biasa, jarak penyedia tidak terlalu berpengaruh. Pada situasi mendesak, justru itu yang paling menentukan. Penyedia yang berbasis di Jakarta Timur bisa menjangkau area Rawamangun, Pulogadung, Cawang, dan sekitarnya jauh lebih cepat dibanding penyedia yang harus menyeberang kota di jam yang tidak ideal. Karena Techpora berbasis di Rawamangun, unit bisa diambil langsung tanpa menunggu pengiriman, atau diantar dalam hitungan menit untuk area terdekat. Simpan nomor admin sejak sebelum kamu membutuhkannya — saat keadaan mendesak, kamu tidak akan sempat mencari-cari kontak."
+    },
+    {
+      "h": "Yang bisa dilakukan saat butuh laptop malam ini",
+      "p": "Kirim pesan WhatsApp dengan jam paling lambat kamu butuh unit, alamat, dan kebutuhan aplikasi. Jika unit tersedia, kamu bisa mengambil langsung di Rawamangun atau meminta antar sesuai jangkauan. Siapkan foto identitas agar verifikasi tidak memakan waktu."
+    },
+    {
+      "h": "Mengurangi risiko kepanikan berikutnya",
+      "p": "Laptop rusak mendadak sering terjadi menjelang tenggat. Simpan nomor rental tepercaya, biasakan menyimpan file di cloud, dan catat aplikasi yang wajib ada. Dengan begitu, jika laptop utama bermasalah lagi, kamu cukup mengirim satu pesan dan pekerjaan bisa lanjut di unit sewaan."
     },
     {
       "h": "Mencegah Kejadian yang Sama Terulang",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

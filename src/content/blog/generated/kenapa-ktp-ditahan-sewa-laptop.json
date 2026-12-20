@@ -4,7 +4,7 @@
   "description": "Penjelasan jujur soal penahanan KTP pada sewa laptop: alasannya, hakmu sebagai penyewa, cara mengamankan diri, dan kapan kartu dikembalikan.",
   "category": "Panduan",
   "date": "2026-07-21",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Salah satu pertanyaan yang paling sering muncul sebelum menyewa laptop adalah soal kartu identitas: kenapa harus ditahan, dan amankah? Pertanyaan itu wajar, dan penyedia yang baik seharusnya menjawabnya dengan terbuka, bukan mengelak. Artikel ini menjelaskan alasan di balik praktik tersebut, apa saja hakmu sebagai penyewa, dan langkah konkret untuk memastikan kartumu kembali dengan aman.",
   "sections": [
     {
@@ -26,6 +26,14 @@
     {
       "h": "Kapan Kartu Dikembalikan",
       "p": "Kartu dikembalikan saat unit diserahkan kembali dan pengecekan kondisi selesai. Pastikan kamu menerimanya di momen yang sama — jangan pulang dulu dengan janji akan dikirim menyusul, karena di situlah kartu paling sering tertunda atau terselip. Kalau pengembalian unit dilakukan lewat kurir, sepakati sejak awal bagaimana kartumu ikut kembali, dan minta konfirmasi tertulis begitu serah terima selesai. Kejelasan lima menit di awal menghemat banyak kerepotan di akhir."
+    },
+    {
+      "h": "Alternatif jaminan selain menahan KTP",
+      "p": "Banyak rental menahan KTP asli karena tidak meminta deposit uang. Di Techpora, verifikasi dilakukan dengan foto identitas dan data kontak, dilengkapi perjanjian sewa digital yang ditandatangani penyewa. Pendekatan ini membuat penyewa tidak kehilangan KTP selama masa sewa, yang penting karena KTP sering dibutuhkan untuk urusan bank, kurir, atau masuk gedung kantor."
+    },
+    {
+      "h": "Hak penyewa yang perlu kamu tanyakan",
+      "p": "Sebelum menyerahkan dokumen apa pun, tanyakan untuk apa dokumen dipakai, berapa lama disimpan, dan bagaimana dikembalikan atau dihapus. Minta bukti tertulis berupa perjanjian atau kwitansi. Rental yang profesional akan menjelaskan kebijakan ini dengan terbuka, termasuk aturan keterlambatan dan kerusakan, sebelum kamu membayar."
     },
     {
       "h": "Cara Techpora Menanganinya",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

@@ -3,7 +3,7 @@
   "title": "Laptop Sewaan Rusak, Siapa yang Tanggung?",
   "description": "Penjelasan pembagian tanggung jawab saat laptop sewaan rusak: mana yang jadi beban penyewa, mana yang ditanggung penyedia, dan cara menghindari sengketa.",
   "category": "Panduan",
-  "readMinutes": 6,
+  "readMinutes": 8,
   "intro": "Pertanyaan ini hampir selalu muncul sebelum orang memutuskan menyewa, dan sering tidak dijawab dengan jelas oleh penyedia. Padahal kejelasan sejak awal justru menenangkan kedua pihak. Artikel ini menguraikan bagaimana tanggung jawab biasanya dibagi saat unit sewaan bermasalah, apa yang termasuk kelalaian dan apa yang tidak, serta langkah praktis supaya kamu tidak terjebak biaya yang tidak seharusnya kamu tanggung.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Membaca Klausul Kerusakan Sebelum Tanda Tangan",
       "p": "Sebelum menyetujui perjanjian, cari tiga hal ini: bagaimana kerusakan wajar dibedakan dari kelalaian, berapa nilai penggantian bila unit hilang, dan siapa yang menanggung biaya bila unit harus diperbaiki di tengah masa sewa. Kalau perjanjiannya tidak menyebutkan hal-hal itu, tanyakan langsung dan minta jawabannya lewat pesan tertulis. Penyedia yang menjawab dengan tenang dan spesifik biasanya memang sudah terbiasa menangani kasus seperti ini. Yang mengambang justru patut kamu pertimbangkan ulang."
+    },
+    {
+      "h": "Membedakan kerusakan wajar dan kelalaian",
+      "p": "Kerusakan karena usia komponen, misalnya kipas berisik atau baterai yang menurun bertahap, umumnya menjadi tanggung jawab pemilik rental. Kerusakan karena kelalaian, seperti terjatuh, terkena air, atau layar tertekan, biasanya ditanggung penyewa. Perjanjian sewa Techpora mencantumkan nilai ganti unit dan proses pengecekan, sehingga kedua pihak tahu batasnya sejak awal."
+    },
+    {
+      "h": "Langkah pertama saat laptop bermasalah",
+      "p": "Hentikan pemakaian, foto kondisinya, lalu hubungi admin lewat WhatsApp sebelum mencoba memperbaiki sendiri atau membawanya ke servis luar. Membuka bodi laptop tanpa izin bisa membuat kerusakan kecil berubah menjadi tanggung jawab penuh penyewa. Untuk masalah perangkat lunak, admin biasanya bisa membantu dari jarak jauh atau menukar unit."
     },
     {
       "h": "Kebiasaan Kecil yang Mencegah Masalah Besar",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

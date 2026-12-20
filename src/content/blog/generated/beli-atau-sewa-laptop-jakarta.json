@@ -4,7 +4,7 @@
   "description": "Bingung beli atau sewa laptop di Jakarta? Simak perbandingan biaya, risiko, dan kapan menyewa lebih masuk akal daripada membeli unit baru.",
   "category": "Panduan",
   "date": "2026-07-18",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "intro": "Setiap kali laptop bermasalah atau ada kebutuhan mendadak, pertanyaannya sama: beli baru atau sewa dulu? Jawabannya tergantung seberapa lama dan seberapa sering kamu memakainya. Panduan singkat ini membantumu memutuskan tanpa buang uang. Kalau condong ke sewa, Techpora melayani seluruh Jakarta — chat 6282177984041.",
   "sections": [
     {
@@ -24,6 +24,14 @@
       "p": "Ada cara sederhana memutuskan tanpa terjebak perasaan. Perkirakan total hari pemakaian dalam satu tahun ke depan, lalu kalikan dengan tarif harian. Jika hasilnya masih jauh di bawah harga unit baru, menyewa lebih masuk akal. Masukkan juga biaya yang sering luput saat membeli: penurunan nilai jual, risiko kerusakan di luar garansi, serta waktu dan tenaga saat harus menjualnya kembali. Sebaliknya, kalau kebutuhanmu harian dan berkelanjutan, membeli akan lebih ekonomis dalam jangka panjang — dan menyewa sebaiknya hanya dipakai sebagai jembatan sambil menabung."
     },
     {
+      "h": "Hitungan sederhana: kapan sewa lebih masuk akal",
+      "p": "Ambil contoh laptop kantoran setara HP 14s. Sewa di Techpora Rp79 ribu per hari, Rp450 ribu per minggu, atau Rp1,4 juta per bulan. Kalau kebutuhanmu hanya dua minggu untuk proyek atau ujian, totalnya sekitar Rp900 ribu dan laptop kembali tanpa beban perawatan. Membeli unit baru di kelas yang sama butuh modal jutaan rupiah di depan, ditambah risiko rusak di luar garansi. Patokan praktisnya: jika pemakaian di bawah tiga bulan atau sifatnya sementara, sewa hampir selalu lebih hemat."
+    },
+    {
+      "h": "Kapan sebaiknya tetap membeli",
+      "p": "Membeli lebih tepat kalau laptop dipakai setiap hari selama bertahun-tahun, berisi data pribadi yang sensitif, atau butuh spesifikasi khusus yang jarang ada di rental. Pada kondisi itu, biaya sewa bulanan yang terus berjalan akan melewati harga beli dalam waktu kurang dari setahun. Banyak pelanggan memakai pola campuran: membeli satu laptop utama, lalu menyewa unit tambahan saat ada lonjakan kebutuhan seperti magang, event, atau karyawan baru yang belum dapat inventaris."
+    },
+    {
       "h": "Situasi yang Sering Salah Diputuskan",
       "p": "Kesalahan yang paling umum adalah membeli unit mahal karena satu kebutuhan besar yang sifatnya sekali jalan — misalnya satu proyek editing atau satu rangkaian ujian. Setelah kebutuhan itu lewat, perangkatnya jarang dipakai dan nilainya terus turun. Sebaliknya, ada juga yang terus menyewa harian selama berbulan-bulan hingga totalnya melampaui harga unit itu sendiri. Kuncinya adalah jujur menaksir durasi: kebutuhan sementara diselesaikan dengan sewa, kebutuhan berkelanjutan diselesaikan dengan membeli, dan sewa bulanan menjadi jembatan yang masuk akal untuk masa transisi di antara keduanya."
     }
@@ -36,6 +44,7 @@
     "internalLabel": "Solusi rental laptop murah dan cepat di Jakarta Timur"
   },
   "related": [
+    "laptop-bekas-atau-sewa-jakarta",
     "panduan-sewa-laptop-pertama-kali",
     "biaya-sewa-laptop-per-hari-jakarta"
   ],
@@ -51,5 +60,6 @@
       "anchor": "perbandingan sewa vs beli laptop",
       "to": "/blog/perbandingan-sewa-vs-beli-laptop-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

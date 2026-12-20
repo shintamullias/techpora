@@ -4,7 +4,7 @@
   "description": "Laptop bermasalah menjelang sidang skripsi? Sewa unit andal di Jakarta untuk revisi dan presentasi sidang. Antar ke kampus atau kos. Cek via WhatsApp.",
   "category": "Mahasiswa",
   "date": "2026-07-18",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "intro": "Tidak ada mimpi buruk yang lebih nyata bagi mahasiswa tingkat akhir selain laptop ngadat tepat menjelang sidang. Menjelang deadline, kamu butuh unit yang bisa diandalkan untuk revisi bab, membuat slide, sampai presentasi di depan penguji. Techpora menyediakan sewa laptop untuk mahasiswa di Jakarta, bisa diantar ke kampus atau kos. Hubungi 6282177984041 sebelum jadwal sidangmu.",
   "sections": [
     {
@@ -22,6 +22,14 @@
     {
       "h": "Checklist Sehari Sebelum Sidang",
       "p": "Luangkan waktu satu jam untuk memastikan semuanya siap. Buka file skripsi dan slide presentasi di unit sewaan, periksa apakah format penomoran, daftar isi, dan tabel tetap rapi — pergeseran tata letak sering terjadi saat file berpindah perangkat. Uji koneksi ke proyektor atau layar eksternal bila sidang berlangsung tatap muka, dan pastikan tampilan tidak terpotong. Simpan salinan file di flashdisk sekaligus cloud sebagai cadangan berlapis. Terakhir, pastikan charger ikut terbawa dan baterai terisi penuh, karena ruang sidang tidak selalu punya colokan di posisi yang nyaman."
+    },
+    {
+      "h": "Fokus pada hari sidang",
+      "p": "Berbeda dengan pengerjaan skripsi yang panjang, sidang hanya butuh laptop yang andal selama satu sampai dua hari. Sewa harian ThinkPad Rp100 ribu cukup untuk presentasi dan demo aplikasi. Ambil unit sehari sebelumnya untuk mengecek file presentasi dan aplikasi demo."
+    },
+    {
+      "h": "Antisipasi pertanyaan penguji",
+      "p": "Siapkan file data, kode, dan dokumen pendukung di laptop dan di flashdisk. Jika skripsimu berupa aplikasi, uji demo dalam kondisi tanpa internet. Untuk masa pengerjaan skripsi yang lebih panjang, lihat panduan sewa laptop tugas akhir."
     },
     {
       "h": "Setelah Sidang Selesai",
@@ -50,5 +58,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

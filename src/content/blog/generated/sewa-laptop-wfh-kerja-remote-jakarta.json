@@ -4,7 +4,7 @@
   "description": "Butuh unit tambahan untuk WFH atau kerja remote sementara di Jakarta? Sewa laptop bulanan lebih hemat, siap Office & meeting online. Cek via WhatsApp.",
   "category": "Profesional",
   "date": "2026-07-18",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "intro": "Kerja remote dan hybrid membuat kebutuhan laptop jadi cair: kadang butuh unit tambahan untuk periode proyek, unit pengganti saat laptop kantor bermasalah, atau perangkat sementara sambil menunggu pengadaan dari kantor. Techpora melayani sewa laptop untuk profesional di Jakarta, dengan opsi bulanan yang lebih hemat. Hubungi 6282177984041.",
   "sections": [
     {
@@ -22,6 +22,14 @@
     {
       "h": "Menyiapkan Ruang Kerja yang Nyaman",
       "p": "Bekerja berjam-jam dengan laptop di atas meja rendah cepat membuat leher dan punggung pegal. Kalau menyewa untuk periode panjang, pertimbangkan menambah dudukan laptop serta keyboard dan mouse terpisah agar posisi layar sejajar mata. Pastikan juga sudut kerjamu punya pencahayaan yang cukup untuk rapat daring, karena kamera bawaan laptop sangat bergantung pada cahaya ruangan. Untuk urusan administrasi, simpan bukti pembayaran dan invoice sejak awal masa sewa — jauh lebih mudah daripada mencarinya saat pengajuan penggantian biaya sudah mendekati tenggat."
+    },
+    {
+      "h": "Perlengkapan agar WFH nyaman",
+      "p": "Selain laptop, siapkan headset dengan mikrofon dan koneksi internet cadangan. Laptop dengan kamera jernih dan baterai awet membuat rapat panjang lebih nyaman. ThinkPad Rp100 ribu per hari atau paket bulanan Rp1,4 juta cocok untuk kerja penuh waktu dari rumah."
+    },
+    {
+      "h": "Keamanan akun kerja di laptop sewaan",
+      "p": "Gunakan profil browser terpisah untuk akun kantor, aktifkan verifikasi dua langkah, dan keluar dari semua akun sebelum unit dikembalikan. Jika kantor memakai VPN, minta tim IT memberi akses sementara khusus perangkat sewaan."
     },
     {
       "h": "Kebutuhan Administrasi untuk Kantor",
@@ -50,5 +58,6 @@
       "anchor": "perbandingan sewa vs beli laptop",
       "to": "/blog/perbandingan-sewa-vs-beli-laptop-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

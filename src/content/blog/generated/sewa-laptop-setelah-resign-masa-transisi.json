@@ -3,7 +3,7 @@
   "title": "Sewa Laptop Saat Masa Transisi Kerja",
   "description": "Baru resign dan laptop kantor dikembalikan? Panduan bertahan produktif di masa transisi kerja tanpa langsung membeli laptop baru.",
   "category": "Profesional",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Ada satu masa yang jarang dibicarakan tapi dialami banyak orang: hari setelah laptop kantor dikembalikan, sementara pekerjaan berikutnya belum dimulai. Padahal justru di masa itu kamu paling butuh perangkat — untuk melamar kerja, mengikuti wawancara daring, mengerjakan proyek lepas, atau sekadar mengurus administrasi yang menumpuk. Membeli laptop baru saat pemasukan sedang tidak pasti bukan keputusan yang nyaman. Artikel ini membahas jalan tengahnya.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Mengelola Data Pribadi di Unit Sementara",
       "p": "Karena unit ini sementara, perlakukan datamu dengan hati-hati sejak hari pertama. Simpan berkas lamaran, portofolio, dan dokumen pribadi di penyimpanan awan atau perangkat eksternal, bukan hanya di dalam unit. Hindari menyimpan kata sandi di peramban. Menjelang pengembalian, keluar dari seluruh akun — terutama surel dan akun rekrutmen — lalu hapus berkas pribadimu. Prosesnya cepat kalau dari awal kamu tidak menaruh semuanya di penyimpanan lokal."
+    },
+    {
+      "h": "Mengembalikan laptop kantor tanpa kehilangan produktivitas",
+      "p": "Setelah resign, laptop kantor biasanya dikembalikan di hari terakhir. Jika kamu masih mengurus freelance, wawancara, atau pekerjaan sampingan, sewa bulanan Rp1,4 juta memberi waktu sampai kamu memutuskan membeli laptop baru atau mendapat inventaris dari kantor berikutnya."
+    },
+    {
+      "h": "Menyiapkan data sebelum berpindah",
+      "p": "Pindahkan file pribadi dan kontak dari laptop kantor ke cloud sebelum mengembalikannya. Dengan begitu, laptop sewaan bisa langsung dipakai melanjutkan pekerjaan. Hindari menyimpan dokumen rahasia perusahaan lama di laptop sewaan."
     },
     {
       "h": "Setelah Pekerjaan Baru Didapat",
@@ -54,5 +62,6 @@
       "anchor": "perbandingan sewa vs beli laptop",
       "to": "/blog/perbandingan-sewa-vs-beli-laptop-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }

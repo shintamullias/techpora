@@ -25,6 +25,7 @@ export type BlogPost = {
   readMinutes: number;
   intro: string;
   sections: BlogSection[];
+  updated?: string; // tanggal konten terakhir diperbarui (YYYY-MM-DD)
   cta: BlogCTA;
   related: string[]; // curated internal linking (slug list)
   // In-body contextual internal links (anchor kaya keyword → money page / hub).

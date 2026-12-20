@@ -3,7 +3,7 @@
   "title": "Cara Merawat Laptop Sewaan Selama Masa Sewa",
   "description": "Panduan praktis merawat laptop sewaan agar tidak kena biaya tambahan: kebiasaan harian, cara membawa, dan hal yang harus dihindari selama masa sewa.",
   "category": "Panduan",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "intro": "Menyewa laptop berarti memegang barang milik orang lain yang nilainya jutaan rupiah. Kabar baiknya, menjaganya tidak rumit — sebagian besar masalah yang berujung biaya tambahan sebenarnya berasal dari kebiasaan kecil yang mudah dihindari. Artikel ini merangkum hal-hal praktis yang membuat unit kembali dalam kondisi baik, dan membuatmu terhindar dari perselisihan saat pengembalian.",
   "sections": [
     {
@@ -25,6 +25,14 @@
     {
       "h": "Yang Sebaiknya Tidak Kamu Lakukan",
       "p": "Beberapa hal sebaiknya dihindari sama sekali. Jangan membongkar unit, mengganti komponen, atau membuka penutup bawah — walau niatnya membantu, tindakan ini hampir selalu memindahkan tanggung jawab kerusakan ke pundakmu. Jangan menghapus atau memasang ulang sistem operasi. Jangan mencabut atau menonaktifkan perangkat lunak yang sudah terpasang dari penyedia. Dan jangan meminjamkan unit ke orang lain — perjanjian sewa mengikat namamu, dan apa pun yang terjadi di tangan orang lain tetap jadi tanggung jawabmu."
+    },
+    {
+      "h": "Kebiasaan kecil yang mencegah biaya ganti rugi",
+      "p": "Kerusakan yang paling sering terjadi pada laptop sewaan bukan karena dipakai berat, melainkan karena tumpahan minuman, engsel dibuka terlalu lebar, dan charger yang ditarik dari kabelnya. Jauhkan gelas dari laptop, angkat laptop dari bodi bawah bukan dari layar, dan cabut charger dari kepalanya. Saat dibawa di tas, pastikan laptop dalam mode sleep atau mati agar tidak panas."
+    },
+    {
+      "h": "Data pribadi dan akun sebelum mengembalikan",
+      "p": "Sebelum unit dikembalikan, keluar dari semua akun: Google, WhatsApp Web, email, dan aplikasi kantor. Hapus file pribadi dari folder Download dan Desktop, lalu kosongkan Recycle Bin. Tim Techpora mereset unit setelah setiap sewa, tetapi membersihkan sendiri tetap lebih aman. Kalau butuh membawa file pulang, salin ke flashdisk atau Google Drive minimal satu jam sebelum jam kembali."
     },
     {
       "h": "Menyiapkan Unit Sebelum Dikembalikan",
@@ -56,5 +64,6 @@
       "anchor": "antar-jemput laptop sewaan",
       "to": "/blog/faq-antar-jemput-laptop-sewaan-ke-lokasi-jakarta"
     }
-  ]
+  ],
+  "updated": "2026-12-20"
 }
