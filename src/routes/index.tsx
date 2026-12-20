@@ -39,6 +39,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 
+import { HARGA_MULAI, KETERANGAN_HARGA_MULAI } from "@/data/rental-prices";
 const WA_NUMBER = "6282177984041";
 const PHONE = "0821-7798-4041";
 const SITE_URL = "https://techpora.id";
@@ -380,7 +381,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Sewa laptop Jakarta harian mulai Rp79rb, tanpa deposit. Laptop, printer & proyektor siap pakai, antar cepat dari Rawamangun untuk mahasiswa, kantor, dan event.",
+          "Sewa laptop Jakarta mulai Rp49rb/hari (paket bulanan), harian Rp79rb, tanpa deposit. Laptop, printer & proyektor siap pakai, antar cepat dari Rawamangun untuk mahasiswa, kantor, dan event.",
       },
       {
         name: "keywords",
@@ -392,7 +393,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Sewa laptop Jakarta harian mulai Rp79rb, tanpa deposit. Laptop, printer & proyektor siap pakai, antar cepat dari Rawamangun untuk mahasiswa, kantor, dan event.",
+          "Sewa laptop Jakarta mulai Rp49rb/hari (paket bulanan), harian Rp79rb, tanpa deposit. Laptop, printer & proyektor siap pakai, antar cepat dari Rawamangun untuk mahasiswa, kantor, dan event.",
       },
       { property: "og:url", content: `${SITE_URL}/` },
       { property: "og:type", content: "website" },
@@ -403,7 +404,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:description",
         content:
-          "Sewa laptop Jakarta harian mulai Rp79rb, tanpa deposit. Laptop, printer & proyektor siap pakai, antar cepat dari Rawamangun untuk mahasiswa, kantor, dan event.",
+          "Sewa laptop Jakarta mulai Rp49rb/hari (paket bulanan), harian Rp79rb, tanpa deposit. Laptop, printer & proyektor siap pakai, antar cepat dari Rawamangun untuk mahasiswa, kantor, dan event.",
       },
       { name: "twitter:image", content: `${SITE_URL}/og-image.jpg` },
     ],
@@ -467,7 +468,7 @@ export const Route = createFileRoute("/")({
               closes: "21:00",
             },
           ],
-          priceRange: "Rp79.000 - Rp4.500.000",
+          priceRange: "Rp49.000 - Rp4.500.000",
           sameAs: [
             "https://www.instagram.com/techpora.id",
             "https://www.instagram.com/sewalaptopjakarta.co",
@@ -577,9 +578,7 @@ function Index() {
   const [tab, setTab] = useState<Category>("Laptop");
   const shown = products.filter((p) => p.category === tab);
   const toNum = (s: string) => parseInt(s.replace(/\D/g, ""), 10) || 0;
-  const startPrice = Math.min(
-    ...products.filter((p) => p.category === "Laptop").map((p) => toNum(p.daily)),
-  );
+  const startPrice = HARGA_MULAI;
   const rb = (n: number) => `Rp${Math.round(n / 1000)}rb`;
   const W = "mx-auto max-w-6xl px-5 sm:px-8";
   const H2 = "tp-display text-[2rem] font-semibold leading-[1.08] sm:text-5xl";
@@ -689,7 +688,7 @@ function Index() {
               </div>
               <dl className="mt-10 grid max-w-md grid-cols-3 border-t border-[var(--tp-line)] pt-6">
                 {[
-                  [rb(startPrice), "mulai / hari"],
+                  [rb(startPrice), "mulai / hari, paket bulanan"],
                   [String(products.length), "pilihan unit"],
                   ["3 kota", "Jabodetabek, Bandung, Jogja"],
                 ].map(([a, b]) => (
@@ -728,7 +727,8 @@ function Index() {
                   <span className="tp-display block text-[1.9rem] font-bold leading-none sm:text-4xl">
                     {rb(startPrice)}
                   </span>
-                  <span className="mt-1 block text-xs font-semibold">per hari</span>
+                  <span className="mt-1 block text-xs font-semibold">per hari*</span>
+                  <span className="mt-0.5 block text-[10px] leading-tight">*{KETERANGAN_HARGA_MULAI}</span>
                 </div>
               </div>
             </div>
@@ -1085,6 +1085,7 @@ function Index() {
                 ["/sewa-laptop-jakarta-bulanan", "Sewa laptop bulanan"],
                 ["/sewa-laptop-jakarta-pribadi", "Sewa laptop pribadi"],
                 ["/sewa-macbook", "Sewa MacBook"],
+                ["/harga-sewa-laptop", "Harga Sewa Laptop"],
                 ["/sewa-printer-jakarta", "Sewa printer"],
                 ["/sewa-proyektor-jakarta", "Sewa proyektor"],
                 ["/sewa-laptop-skripsi", "Laptop untuk skripsi"],

@@ -27,6 +27,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/sewa-macbook", changefreq: "monthly", priority: "0.8", lastmod: HALAMAN_DIPERBARUI },
           { path: "/sewa-printer-jakarta", changefreq: "monthly", priority: "0.8", lastmod: HALAMAN_DIPERBARUI },
           { path: "/sewa-proyektor-jakarta", changefreq: "monthly", priority: "0.8", lastmod: HALAMAN_DIPERBARUI },
+          { path: "/harga-sewa-laptop", changefreq: "weekly", priority: "0.9", lastmod: "2026-12-20" },
           { path: "/blog", changefreq: "weekly", priority: "0.8" },
           ...areas.map<SitemapEntry>((a) => ({
             path: `/${a.slug}`,

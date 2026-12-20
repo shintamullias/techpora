@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as HargaSewaLaptopRouteImport } from './routes/harga-sewa-laptop'
 import { Route as MasukRouteImport } from './routes/masuk'
 import { Route as RentalLaptopJakartaRouteImport } from './routes/rental-laptop-jakarta'
 import { Route as SewaLaptopBandungRouteImport } from './routes/sewa-laptop-bandung'
@@ -56,6 +57,11 @@ const IndexRoute = IndexRouteImport.update({
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HargaSewaLaptopRoute = HargaSewaLaptopRouteImport.update({
+  id: '/harga-sewa-laptop',
+  path: '/harga-sewa-laptop',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MasukRoute = MasukRouteImport.update({
@@ -246,6 +252,7 @@ const ApiPublicPingSitemapRoute = ApiPublicPingSitemapRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/harga-sewa-laptop': typeof HargaSewaLaptopRoute
   '/masuk': typeof MasukRoute
   '/rental-laptop-jakarta': typeof RentalLaptopJakartaRoute
   '/sewa-laptop-bandung': typeof SewaLaptopBandungRoute
@@ -286,6 +293,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/harga-sewa-laptop': typeof HargaSewaLaptopRoute
   '/masuk': typeof MasukRoute
   '/rental-laptop-jakarta': typeof RentalLaptopJakartaRoute
   '/sewa-laptop-bandung': typeof SewaLaptopBandungRoute
@@ -327,6 +335,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/harga-sewa-laptop': typeof HargaSewaLaptopRoute
   '/masuk': typeof MasukRoute
   '/rental-laptop-jakarta': typeof RentalLaptopJakartaRoute
   '/sewa-laptop-bandung': typeof SewaLaptopBandungRoute
@@ -369,6 +378,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/admin'
+    | '/harga-sewa-laptop'
     | '/masuk'
     | '/rental-laptop-jakarta'
     | '/sewa-laptop-bandung'
@@ -409,6 +419,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/admin'
+    | '/harga-sewa-laptop'
     | '/masuk'
     | '/rental-laptop-jakarta'
     | '/sewa-laptop-bandung'
@@ -449,6 +460,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/admin'
+    | '/harga-sewa-laptop'
     | '/masuk'
     | '/rental-laptop-jakarta'
     | '/sewa-laptop-bandung'
@@ -490,6 +502,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRoute: typeof AdminRoute
+  HargaSewaLaptopRoute: typeof HargaSewaLaptopRoute
   MasukRoute: typeof MasukRoute
   RentalLaptopJakartaRoute: typeof RentalLaptopJakartaRoute
   SewaLaptopBandungRoute: typeof SewaLaptopBandungRoute
@@ -542,6 +555,13 @@ declare module '@tanstack/react-router' {
       path: '/admin'
       fullPath: '/admin'
       preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/harga-sewa-laptop': {
+      id: '/harga-sewa-laptop'
+      path: '/harga-sewa-laptop'
+      fullPath: '/harga-sewa-laptop'
+      preLoaderRoute: typeof HargaSewaLaptopRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/masuk': {
@@ -802,6 +822,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRoute,
+  HargaSewaLaptopRoute: HargaSewaLaptopRoute,
   MasukRoute: MasukRoute,
   RentalLaptopJakartaRoute: RentalLaptopJakartaRoute,
   SewaLaptopBandungRoute: SewaLaptopBandungRoute,

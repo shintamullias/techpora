@@ -11,6 +11,7 @@ Lenovo ThinkPad, ASUS VivoBook, Acer Aspire, RedmiBook, dan MacBook Air M1, dan 
 ## Pages
 
 - [Beranda](/): Katalog unit, harga, area layanan, dan FAQ sewa laptop.
+- [Harga Sewa Laptop](/harga-sewa-laptop): Daftar harga harian, mingguan, bulanan semua unit.
 - [Sewa MacBook Jakarta](/sewa-macbook): Halaman khusus rental MacBook untuk desainer, developer, dan kreatif.
 - [Blog](/blog): Tips memilih laptop sewa, panduan event, dan strategi hemat untuk mahasiswa serta profesional.
 
@@ -32,7 +33,7 @@ Lenovo ThinkPad, ASUS VivoBook, Acer Aspire, RedmiBook, dan MacBook Air M1, dan 
 - Nama: Techpora (techpora.id), penyedia sewa laptop, MacBook, printer, dan proyektor.
 - Alamat: Jl. R. Mangun Muka Raya, Rawamangun, Pulo Gadung, Jakarta Timur 13220. Buka 24 jam.
 - WhatsApp: 0821-7798-4041.
-- Harga laptop: mulai Rp79.000/hari (HP 14s), ThinkPad Rp100.000/hari, ASUS VivoBook Rp135.000/hari; paket Rp450.000/minggu, Rp1.400.000/bulan.
+- Harga mulai Rp49.000/hari (setara paket bulanan HP 14s Rp1.400.000). Harian: HP 14s Rp79.000/hari, ThinkPad Rp100.000/hari, ASUS VivoBook Rp135.000/hari; paket Rp450.000/minggu, Rp1.400.000/bulan.
 - Harga MacBook (Air M1, Pro M1): Rp250.000/hari, Rp1.500.000/minggu, Rp4.500.000/bulan.
 - Printer Epson L3210 mulai Rp100.000/hari; proyektor mulai Rp150.000/hari.
 - Tanpa deposit uang; verifikasi identitas dan perjanjian sewa digital.
