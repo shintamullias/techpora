@@ -17,6 +17,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("file"); ap.add_argument("--tanggal", required=True)
     ap.add_argument("--go", action="store_true"); ap.add_argument("--paksa", action="store_true")
+    ap.add_argument("--slot", choices=["siang", "malam"], default="siang", help="malam = jam akun + 8 jam (thread kedua per hari)")
     a = ap.parse_args()
     conf = json.loads((ROOT / "brands.json").read_text()); data = json.loads(Path(a.file).read_text())
     teks_semua = set()
@@ -36,7 +37,10 @@ def main():
         if conf["wa"] not in bagian[-1] or any(conf["wa"] in x for x in bagian[:-1]): sys.exit(f"{u}: WA hanya di balasan terakhir")
         if d["utama"] in teks_semua: sys.exit(f"{u}: teks utama sama dengan akun lain")
         teks_semua.add(d["utama"])
-        t = waktu(a.tanggal, akun["jam"])
+        jam = akun["jam"]
+        if a.slot == "malam":
+            hh, mm = map(int, jam.split(":")); jam = f"{min(hh + 8, 22):02d}:{mm:02d}"
+        t = waktu(a.tanggal, jam)
         try: cek_slot(akun["accountId"], t, a.paksa)
         except SystemExit as e: print(f"⚠️  {u}: {e}"); continue
         print(f"Rencana Threads: @{u} {t:%Y-%m-%d %H:%M} WIB | {len(bagian)} bagian")
