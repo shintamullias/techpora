@@ -245,6 +245,11 @@ function BlogPostPage() {
               </section>
             ))}
           </div>
+          <p className="mt-8 rounded-xl border border-border bg-secondary/40 p-4 text-sm">
+            Cek unit dan harga terbaru di{" "}
+            <a href="/" className="font-semibold text-primary underline underline-offset-2">Techpora — sewa laptop Jakarta</a>
+            {" "}atau lihat <a href="/harga-sewa-laptop" className="font-semibold text-primary underline underline-offset-2">daftar harga sewa laptop</a>.
+          </p>
 
           {/* Contextual CTA — unique per article */}
           <div className="mt-12 grid gap-4 sm:grid-cols-2">
