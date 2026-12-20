@@ -1,5 +1,7 @@
 # Autofeed harian: 8 Instagram (+1 Reels MacBook) + 2 video TikTok + 5 Threads sewa laptop
 
+> WAJIB (Shinta, 20 Des 2026): baca KPI.md di folder ini setiap sesi. Peningkatan harian (langkah 2) dan konten hari ini harus mengejar satu indikator KPI (pengikut @techpora.id, chat WA/leads, tautan ke halaman uang) dan lebih baik dari kemarin; laporkan indikator yang dikejar + perbaikannya.
+
 Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profesional dengan kiblat feeds **@transgo.id**: produk besar di tengah, judul tebal miring dua warna, logo kiri atas, baris 4 ikon keunggulan, tombol WhatsApp di bawah. Satu sesi menyiapkan feeds untuk **BESOK** (6 akun).
 
 ## Akun, brand, jam tayang (WIB) — lihat brands.json
