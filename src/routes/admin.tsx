@@ -24,6 +24,7 @@ import TabAdmin from "@/components/TabAdmin";
 import TabPengaturan from "@/components/TabPengaturan";
 import TabMaintenance from "@/components/TabMaintenance";
 import TabAI from "@/components/TabAI";
+import { TabLeads } from "@/components/TabLeads";
 import PusatNotifikasi from "@/components/PusatNotifikasi";
 import { MfaTantangan, catatMasuk, pasangPencatatGalat } from "@/components/Keamanan";
 import TabKalender, { type Maintenance } from "@/components/TabKalender";
@@ -35,7 +36,13 @@ export const Route = createFileRoute("/admin")({
   component: Dashboard,
 });
 
-type Tab = "beranda" | "kalender" | "pesanan" | "tugas" | "pelanggan" | "unit" | "keuangan" | "piutang" | "voucher" | "laporan" | "whatsapp" | "admin" | "pengaturan" | "maintenance" | "ai";
+const SUMBER_PELANGGAN: [string, string][] = [
+  ["google_organik", "Google (pencarian)"], ["google_maps", "Google Maps"], ["google_ads", "Google Ads"],
+  ["instagram", "Instagram"], ["tiktok", "TikTok"], ["threads", "Threads"], ["pelanggan_lama", "Pelanggan lama"],
+  ["referensi", "Rekomendasi teman"], ["marketplace", "Marketplace"], ["lainnya", "Lainnya"],
+];
+
+type Tab = "beranda" | "kalender" | "pesanan" | "tugas" | "pelanggan" | "unit" | "keuangan" | "piutang" | "voucher" | "laporan" | "whatsapp" | "admin" | "pengaturan" | "maintenance" | "ai" | "leads";
 
 function Dashboard() {
   const nav = useNavigate();
@@ -81,7 +88,7 @@ function Dashboard() {
     const [p, u, o, s, rh, b, tg, pc, vc, by, mt] = await Promise.all([
       supabase.from("pelanggan").select("*").order("dibuat_pada", { ascending: false }),
       supabase.from("unit").select("*").order("urutan"),
-      supabase.from("pesanan").select("id, no_invoice, pelanggan_id, unit_id, durasi_tipe, durasi_jumlah, mulai, jam, jam_selesai, voucher_id, voucher_kode, diskon, selesai, total_hari, antar, alamat, jarak_km, harga_sewa, harga_antar, item, total, status, status_bayar, deposit, deposit_status, deposit_potong, kembali_pada, kembali_catatan, jatuh_tempo_bayar, batal_pada, batal_alasan, batal_oleh, catatan, dibuat_pada, token, ttd_nama, ttd_pada, ttd_setuju, pelanggan(nama, wa), unit(nama, kategori)").order("mulai", { ascending: false }),
+      supabase.from("pesanan").select("id, no_invoice, pelanggan_id, unit_id, durasi_tipe, durasi_jumlah, mulai, jam, jam_selesai, voucher_id, voucher_kode, diskon, selesai, total_hari, antar, alamat, jarak_km, harga_sewa, harga_antar, item, total, status, status_bayar, deposit, deposit_status, deposit_potong, kembali_pada, kembali_catatan, jatuh_tempo_bayar, batal_pada, batal_alasan, batal_oleh, catatan, sumber, dibuat_pada, token, ttd_nama, ttd_pada, ttd_setuju, pelanggan(nama, wa), unit(nama, kategori)").order("mulai", { ascending: false }),
       supabase.from("pengaturan").select("ongkir_per_km, ongkir_minimum").maybeSingle(),
       supabase.rpc("pengaturan_rahasia"),
       supabase.from("pengeluaran").select("*").order("tanggal", { ascending: false }),
@@ -186,8 +193,8 @@ function Dashboard() {
 
   // Hak akses menu per peran (penjagaan tulis juga ditegakkan di database).
   const AKSES: Record<string, Tab[]> = {
-    operasional: ["beranda", "kalender", "pesanan", "tugas", "pelanggan", "unit", "maintenance", "piutang", "whatsapp", "ai", "pengaturan"],
-    keuangan: ["beranda", "pesanan", "pelanggan", "keuangan", "piutang", "voucher", "laporan", "ai", "pengaturan"],
+    operasional: ["beranda", "leads", "kalender", "pesanan", "tugas", "pelanggan", "unit", "maintenance", "piutang", "whatsapp", "ai", "pengaturan"],
+    keuangan: ["beranda", "leads", "pesanan", "pelanggan", "keuangan", "piutang", "voucher", "laporan", "ai", "pengaturan"],
     inventaris: ["beranda", "kalender", "unit", "maintenance", "tugas", "pengaturan"],
     pic: ["kalender", "tugas", "pengaturan"],
   };
@@ -203,6 +210,7 @@ function Dashboard() {
   // Menu mengikuti susunan aplikasi operasional: dikelompokkan Harian / Data / Uang.
   const IKON: Record<string, string> = {
     beranda: "M3 9.5 10 3l7 6.5M5 8.5V17h10V8.5",
+    leads: "M3 4h14l-5 6v5l-4 2v-7L3 4Z",
     maintenance: "M12.5 3.5a3.5 3.5 0 0 0-4.3 4.3L3 13l2 2 5.2-5.2a3.5 3.5 0 0 0 4.3-4.3l-2 2-2-2 2-2Z",
     ai: "M10 2l1.6 4.4L16 8l-4.4 1.6L10 14l-1.6-4.4L4 8l4.4-1.6L10 2Zm5 10 .8 2.2 2.2.8-2.2.8L15 18l-.8-2.2-2.2-.8 2.2-.8.8-2.2Z",
     kalender: "M3 4h14v13H3V4Zm0 4h14M7 2v4m6-4v4",
@@ -219,13 +227,13 @@ function Dashboard() {
     pengaturan: "M10 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm6.5-3a6.5 6.5 0 0 0-.1-1.2l1.6-1.3-1.5-2.6-2 .7a6.5 6.5 0 0 0-2-1.2L12 2H8l-.5 2.1a6.5 6.5 0 0 0-2 1.2l-2-.7L2 7.2l1.6 1.3a6.5 6.5 0 0 0 0 2.4L2 12.2l1.5 2.6 2-.7a6.5 6.5 0 0 0 2 1.2L8 17.4h4l.5-2.1a6.5 6.5 0 0 0 2-1.2l2 .7 1.5-2.6-1.6-1.3c.1-.4.1-.8.1-1.2Z",
   };
   const NAV_GRUP: [string, [Tab, string][]][] = [
-    ["Harian", [["beranda", "Ringkasan"], ["kalender", "Kalender Sewa"], ["pesanan", "Pemesanan"], ["tugas", "Tugas & PIC"]]],
+    ["Harian", [["beranda", "Ringkasan"], ["leads", "Leads Website"], ["kalender", "Kalender Sewa"], ["pesanan", "Pemesanan"], ["tugas", "Tugas & PIC"]]],
     ["Data", [["pelanggan", "Pelanggan"], ["unit", "Inventaris"], ["maintenance", "Maintenance"]]],
     ["Uang", [["keuangan", "Keuangan"], ["piutang", "Piutang"], ["voucher", "Voucher"], ["laporan", "Laporan"]]],
     ["Lainnya", [["ai", "Asisten AI"], ["whatsapp", "Pusat WhatsApp"], ["admin", "Manajemen Admin"], ["pengaturan", "Pengaturan"]]],
   ].map(([g, items]) => [g, (items as [Tab, string][]).filter(([k]) => bolehTab(k))] as [string, [Tab, string][]]).filter(([, items]) => items.length > 0);
   const JUDUL_TAB: Record<Tab, string> = {
-    beranda: "Ringkasan", kalender: "Kalender Sewa", pesanan: "Pemesanan", tugas: "Tugas & PIC",
+    beranda: "Ringkasan", leads: "Leads Website", kalender: "Kalender Sewa", pesanan: "Pemesanan", tugas: "Tugas & PIC",
     pelanggan: "Pelanggan", unit: "Inventaris", keuangan: "Keuangan", piutang: "Piutang", voucher: "Voucher",
     laporan: "Laporan & Analitik", whatsapp: "Pusat WhatsApp", admin: "Manajemen Admin", pengaturan: "Pengaturan",
     maintenance: "Maintenance", ai: "Asisten AI",
@@ -384,6 +392,7 @@ function Dashboard() {
         {tab === "admin" && <TabAdmin setGalat={setGalat} />}
         {tab === "pengaturan" && <TabPengaturan set={set} muat={muat} setGalat={setGalat} peran={peran} />}
         {tab === "maintenance" && <TabMaintenance unit={unit} muat={muat} setGalat={setGalat} />}
+        {tab === "leads" && <TabLeads setGalat={setGalat} />}
         {tab === "ai" && <TabAI pesanan={pesanan} pembayaran={pembayaran} unit={unit} pelanggan={pelanggan} biaya={biaya} maintenance={maintenance} tugas={tugas} lihatUang={lihatUang} />}
         </main>
       </div>
@@ -471,7 +480,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   const [batas, setBatas] = useState(30);
   const [buka, setBuka] = useState(false);
   const [edit, setEdit] = useState<string | null>(null);
-  const kosong = { pelanggan_id: "", unit_id: "", durasi_tipe: "harian" as const, durasi_jumlah: 1, mulai: "", jam: "08:00", jam_selesai: "", voucher_id: "", antar: "tidak" as const, alamat: "", jarak: "", catatan: "", item: [] as ItemPesanan[], status_bayar: "belum" as "belum" | "sebagian" | "lunas", dp: "", konfirmasi: true, deposit: "" };
+  const kosong = { pelanggan_id: "", unit_id: "", durasi_tipe: "harian" as const, durasi_jumlah: 1, mulai: "", jam: "08:00", jam_selesai: "", voucher_id: "", antar: "tidak" as const, alamat: "", jarak: "", catatan: "", sumber: "", item: [] as ItemPesanan[], status_bayar: "belum" as "belum" | "sebagian" | "lunas", dp: "", konfirmasi: true, deposit: "" };
   const [f, setF] = useState<any>(kosong);
   const [sibuk, setSibuk] = useState(false);
   const [bayarUntuk, setBayarUntuk] = useState<Pesanan | null>(null);
@@ -506,7 +515,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
       durasi_tipe: o.durasi_tipe, durasi_jumlah: o.durasi_jumlah || 1,
       mulai: o.mulai, jam: (o.jam || "08:00").slice(0, 5), jam_selesai: (o.jam_selesai || "").slice(0, 5), voucher_id: o.voucher_id || "",
       antar: o.antar || "tidak",
-      alamat: o.alamat || "", jarak: String(o.jarak_km || ""), catatan: o.catatan || "",
+      alamat: o.alamat || "", jarak: String(o.jarak_km || ""), catatan: o.catatan || "", sumber: (o as any).sumber || "",
       item: Array.isArray(o.item) ? o.item.map((i) => ({ ...i })) : [],
       status_bayar: o.status_bayar || "belum", dp: "", deposit: o.deposit ? String(o.deposit) : "",
     });
@@ -574,7 +583,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
       deposit: Number(String(f.deposit || "").replace(/\D/g, "")) || 0,
       ...(!edit || !pesanan.find((x) => x.id === edit)?.deposit_status || pesanan.find((x) => x.id === edit)?.deposit_status === "tidak" || pesanan.find((x) => x.id === edit)?.deposit_status === "belum"
         ? { deposit_status: Number(String(f.deposit || "").replace(/\D/g, "")) ? "belum" : "tidak" } : {}),
-      item: itemBersih, total, catatan: f.catatan.trim(),
+      item: itemBersih, total, catatan: f.catatan.trim(), sumber: f.sumber || null,
       ...(statusBaru ? { status: statusBaru } : {}),
     };
     const dp = Number(String(f.dp || "").replace(/\D/g, ""));
@@ -686,6 +695,10 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                 )}
                 <div className="grid grid-cols-2 gap-3">
                   <Kol label="Deposit / jaminan (Rp)"><input inputMode="numeric" value={f.deposit} onChange={(e) => s("deposit", e.target.value)} placeholder="0 = tanpa deposit" className={inp} /></Kol>
+                  <Kol label="Sumber pelanggan"><select value={f.sumber || ""} onChange={(e) => s("sumber", e.target.value)} className={inp}>
+                    <option value="">Pilih sumber…</option>
+                    {SUMBER_PELANGGAN.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+                  </select></Kol>
                   <Kol label="Catatan"><input value={f.catatan} onChange={(e) => s("catatan", e.target.value)} className={inp} /></Kol>
                 </div>
                 {(() => { const c = pelanggan.find((x) => x.id === f.pelanggan_id); return c?.blacklist ? (

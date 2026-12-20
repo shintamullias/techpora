@@ -6,6 +6,14 @@ import { Button } from "@/components/ui/button";
 import type { AreaData } from "@/data/areas";
 import { buildWaSimple, waLink } from "@/lib/wa";
 import { areaLokal } from "@/data/area-lokal";
+import { FormPenawaran } from "@/components/FormPenawaran";
+import { WaMelayang } from "@/components/WaMelayang";
+
+const HALAMAN_KORPORAT: Record<string, string> = {
+  "sewa-laptop-kantor": "kantor",
+  "sewa-laptop-event-jakarta": "event",
+  "sewa-laptop-jakarta-bulanan": "bulanan",
+};
 
 export function AreaPage({ area }: { area: AreaData }) {
   const lokal = areaLokal[area.slug];
@@ -185,6 +193,10 @@ export function AreaPage({ area }: { area: AreaData }) {
             </div>
           </div>
         </section>
+
+        {HALAMAN_KORPORAT[area.slug] && <FormPenawaran konteks={HALAMAN_KORPORAT[area.slug]} />}
+
+        <WaMelayang href={waLink(buildWaSimple(undefined, area.area))} />
 
         {/* CTA */}
         <section className="py-14">

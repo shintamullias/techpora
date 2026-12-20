@@ -4,6 +4,7 @@ import { createServerFn } from "@tanstack/react-start";
 import logoAsset from "@/assets/techpora-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { waLinkFor } from "@/lib/wa-link";
+import { WaMelayang } from "@/components/WaMelayang";
 import type { BlogPost, BlogSection } from "@/data/blog";
 import { getBlogRedirect } from "@/content/blog/redirects";
 
@@ -286,6 +287,7 @@ function BlogPostPage() {
             </div>
           </nav>
         </article>
+        <WaMelayang href={ctaWaLink} />
 
         {related.length > 0 && (
           <section className="mt-16">
