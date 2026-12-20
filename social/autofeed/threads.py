@@ -5,7 +5,7 @@
 threads.json: {"<username>": {"utama": "...", "balasan": ["...", "..."]}, ...}
 
 Aturan: utama & tiap balasan maks 480 karakter; 1-3 balasan; WA 0821-7798-4041 hanya di balasan terakhir;
-tanpa hashtag dan tanpa link; teks tiap akun BERBEDA.
+tanpa hashtag; balasan terakhir wajib 1 tautan https://techpora.id/...; teks tiap akun BERBEDA.
 """
 import argparse, json, sys
 from pathlib import Path
@@ -25,9 +25,14 @@ def main():
         if not akun: print(f"⚠️  {u} tidak ada di brands.json > threads, dilewati"); continue
         bagian = [d["utama"]] + d.get("balasan", [])
         if not 1 <= len(d.get("balasan", [])) <= 3: sys.exit(f"{u}: balasan harus 1-3")
-        for x in bagian:
+        for i, x in enumerate(bagian):
             if len(x) > 480: sys.exit(f"{u}: teks {len(x)} karakter (> 480)")
-            if "#" in x or "http" in x: sys.exit(f"{u}: jangan pakai hashtag/link di Threads")
+            if "#" in x: sys.exit(f"{u}: jangan pakai hashtag di Threads")
+            # Link hanya di balasan terakhir dan hanya ke techpora.id (Shinta, 20 Des 2026).
+            link = re.findall(r"https?://\S+", x)
+            if link and (i != len(bagian) - 1 or any(not l.startswith("https://techpora.id/") for l in link)):
+                sys.exit(f"{u}: link hanya boleh di balasan terakhir dan hanya https://techpora.id/...")
+        if not re.search(r"https://techpora\.id/\S+", bagian[-1]): sys.exit(f"{u}: balasan terakhir wajib memuat 1 tautan https://techpora.id/...")
         if conf["wa"] not in bagian[-1] or any(conf["wa"] in x for x in bagian[:-1]): sys.exit(f"{u}: WA hanya di balasan terakhir")
         if d["utama"] in teks_semua: sys.exit(f"{u}: teks utama sama dengan akun lain")
         teks_semua.add(d["utama"])
