@@ -553,9 +553,9 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   // Saran paket lebih panjang bila harganya tidak lebih mahal dari durasi pendek yang dipilih (harga dari tabel unit).
   const saranPaket = (() => {
     if (!u) return null;
-    if (f.durasi_tipe === "harian" && u.mingguan > 0 && n >= 3 && n < 7) {
-      const mingguN = Math.ceil(n / 7);
-      if (u.mingguan * mingguN <= u.harian * n) return { tipe: "mingguan" as const, jumlah: mingguN, hari: 7 * mingguN, harga: u.mingguan * mingguN, lama: u.harian * n };
+    // Harian 4–6 hari: tawarkan seminggu penuh walau sedikit lebih mahal (selisihnya ditampilkan apa adanya).
+    if (f.durasi_tipe === "harian" && u.mingguan > 0 && n >= 4 && n < 7) {
+      return { tipe: "mingguan" as const, jumlah: 1, hari: 7, harga: u.mingguan, lama: u.harian * n };
     }
     if (f.durasi_tipe === "mingguan" && u.bulanan > 0 && n >= 3 && n < 4) {
       if (u.bulanan <= u.mingguan * n) return { tipe: "bulanan" as const, jumlah: 1, hari: hariDari("bulanan", 1), harga: u.bulanan, lama: u.mingguan * n };
@@ -697,7 +697,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                 </div>
                 {saranPaket && (
                   <div className="flex items-center justify-between gap-2 rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-xs text-sky-900">
-                    <span>Tawarkan paket {saranPaket.tipe}: {saranPaket.hari} hari {rp(saranPaket.harga)}, dibanding {n} {f.durasi_tipe === "harian" ? "hari" : "minggu"} {rp(saranPaket.lama)}.</span>
+                    <span>Tawarkan paket {saranPaket.tipe}: {saranPaket.hari} hari {rp(saranPaket.harga)} vs {n} {f.durasi_tipe === "harian" ? "hari" : "minggu"} {rp(saranPaket.lama)} ({saranPaket.harga <= saranPaket.lama ? `hemat ${rp(saranPaket.lama - saranPaket.harga)}` : `tambah ${rp(saranPaket.harga - saranPaket.lama)}`}).</span>
                     <button onClick={() => setF((p: any) => ({ ...p, durasi_tipe: saranPaket.tipe, durasi_jumlah: saranPaket.jumlah }))}
                       className="shrink-0 rounded-md border border-sky-300 bg-white px-2 py-1 font-semibold">Pakai {saranPaket.tipe}</button>
                   </div>
