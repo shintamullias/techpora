@@ -1,0 +1,73 @@
+{
+  "slug": "laptop-olah-data-skripsi-hitung-ukuran-data",
+  "title": "Laptop Olah Data Skripsi: Hitung Dulu Ukuran Datamu",
+  "description": "Pilih laptop olah data skripsi tanpa menebak: rumus ukuran data di memori, batas baris Excel, uji lipat dua 10 menit, dan kapan 8 GB tidak lagi cukup.",
+  "category": "Mahasiswa",
+  "date": "2026-12-21",
+  "readMinutes": 6,
+  "intro": "Untuk memilih laptop olah data skripsi, hitung dulu ukuran datanya: jumlah baris dikali jumlah kolom dikali 8 byte, untuk data angka. Kuesioner 400 responden dengan 60 butir hanya sekitar 0,2 MB, jauh sekali dari kapasitas RAM 8 GB. Yang biasanya membuat laptop tersendat justru teks panjang, salinan data di tengah proses, analisis yang diulang ribuan kali, dan aplikasi lain yang ikut terbuka. Di bawah ini cara mengeceknya sendiri.",
+  "sections": [
+    {
+      "h": "Rumus Tiga Angka: Baris, Kolom, Byte",
+      "p": "Di pandas, satu angka bertipe float64 atau int64 menempati 8 byte. Jadi perkiraan kasarnya: baris × kolom × 8. Contoh pertama, survei 400 responden dengan 60 kolom: 400 × 60 × 8 = 192.000 byte, kurang dari 0,2 MB. Contoh kedua, data harga saham lima tahun untuk 100 emiten, anggap 250 hari bursa per tahun, dengan 8 kolom: 125.000 baris × 8 × 8 = 8 MB. Contoh ketiga, data transaksi satu juta baris dengan 20 kolom: 160 MB. Ketiganya contoh hitungan, bukan data penelitian siapa pun. SPSS dan Excel menyimpan data dengan cara berbeda, sehingga ukuran berkas di folder tidak akan sama persis. Rumus ini dipakai untuk mengetahui kelas datamu: kecil, sedang, atau benar-benar besar. Tulis hasilnya sebelum membandingkan spesifikasi, supaya kamu tidak membeli kapasitas hanya karena kata 'olah data' terdengar berat."
+    },
+    {
+      "h": "Kolom Teks Bisa Lebih Boros daripada Angka",
+      "p": "Rumus 8 byte tidak berlaku untuk teks. Nama kota, jawaban terbuka, ulasan produk, atau kumpulan unggahan media sosial bisa memakan memori berkali lipat dari kolom angka. Kalau kamu memakai Python, jangan menebak: jalankan df.memory_usage(deep=True) setelah data dibaca, lalu lihat kolom mana yang paling besar. Argumen deep=True membuat isi teks ikut dihitung. Dokumentasi pandas memberi contoh kolom berisi nama yang berulang: setelah diubah ke tipe category, ukurannya turun dari sekitar 13,7 MB menjadi 1,05 MB. Penghematan itu terjadi karena nilainya berulang, jadi tidak berlaku untuk komentar yang semuanya berbeda. Dua langkah lain juga murah. Baca hanya kolom yang dipakai lewat parameter usecols di read_csv, dan untuk berkas yang sangat besar proses per potongan dengan chunksize. Simpan selalu salinan data mentah sebelum mengubah tipe kolom."
+    },
+    {
+      "h": "Batas Excel Datang Lebih Dulu daripada RAM",
+      "p": "Satu lembar kerja Excel memuat paling banyak 1.048.576 baris dan 16.384 kolom. Kalau berkas CSV dari instansi atau hasil unduhan melebihi jumlah baris itu, menambah RAM tidak akan memperpanjang lembarnya. Sisa baris tidak termuat, dan peringatannya mudah terlewat bila kamu terburu-buru. Cocokkan jumlah baris yang tampil dengan jumlah di sumber data sebelum mulai menghitung. Periksa juga versi Excel lewat menu Account, lalu About Excel. Menurut Microsoft, Excel 32-bit dibatasi ruang alamat virtual 2 GB yang dipakai bersama oleh aplikasi, buku kerja, dan add-in, sedangkan versi 64-bit mengikuti memori serta sumber daya komputer. Jadi laptop dengan RAM lega tetap bisa macet bila Excel yang terpasang masih 32-bit dan berkasnya berat. Untuk data di atas batas baris, gunakan Python, R, atau alat lain yang disetujui dosen pembimbing."
+    },
+    {
+      "h": "Aplikasi Berbeda, Sumbatan Berbeda",
+      "p": "Persyaratan resmi adalah lantai, bukan jaminan nyaman. SPSS Statistics untuk Windows umumnya meminta RAM minimal 4 GB dengan anjuran 8 GB, tetapi cek lagi halaman resmi untuk versi yang akan dipasang. Untuk kuesioner beberapa ratus responden, datanya sendiri hampir tidak terasa. Analisis yang mengulang hitungan ribuan kali, misalnya bootstrapping pada model struktural, lebih banyak menguji prosesor, sehingga menambah RAM belum tentu mempercepatnya. Python dan R berbeda lagi: beberapa operasi membuat salinan sementara, seperti saat menggabungkan dua tabel, sehingga kebutuhan memori bisa melonjak jauh di atas ukuran data awal. Sebagai patokan hati-hati dari kami, bukan standar resmi, sisakan memori tersedia sedikitnya lima kali ukuran data di memori. Ingat bahwa peramban berisi puluhan tab jurnal, aplikasi rapat, dan pengolah kata juga mengambil bagian dari RAM yang sama."
+    },
+    {
+      "h": "Uji Lipat Dua: 10 Menit dengan Datamu Sendiri",
+      "p": "Cara paling jujur adalah mencoba. Pertama, buka aplikasi yang biasa menemani olah data, lalu buka Task Manager dengan Ctrl+Shift+Esc dan lihat memori yang tersedia di tab Performance. Di Mac, pakai Activity Monitor, tab Memory. Kedua, muat salinan data dan jalankan analisis terberat yang sudah direncanakan. Catat waktunya. Ketiga, gandakan barisnya pada berkas salinan, lalu ulangi. Di pandas cukup pd.concat([df, df], ignore_index=True). Hasil statistik dari data gandaan tidak boleh dipakai; tujuannya hanya melihat perilaku laptop. Keempat, bandingkan. Bila waktunya naik kurang lebih dua kali dan memori masih longgar, ruangmu cukup. Bila waktunya melonjak jauh, penyimpanan terus sibuk, grafik Memory Pressure berubah kuning atau merah, atau aplikasi membeku, kamu sudah dekat batas. Simpan hasil uji dalam satu catatan kecil."
+    },
+    {
+      "h": "Kalau 8 GB Ternyata Tidak Cukup",
+      "p": "Jangan langsung membeli laptop baru. Kurangi dulu beban: buang kolom yang tidak masuk model, filter periode sesuai batasan masalah, tutup peramban saat analisis berjalan, dan simpan data antara agar langkah pembersihan tidak diulang. Semua pengurangan data harus sejalan dengan metode penelitian dan dicatat, bukan demi membuat laptop ringan. Kalau masih sesak, tanyakan apakah kampus punya komputer laboratorium, atau apakah data boleh diproses di layanan cloud. Data responden sering terikat janji kerahasiaan, jadi cek persetujuan etik sebelum mengunggahnya. Perlu jujur juga soal unit sewaan: laptop di daftar Techpora yang dibahas di sini tercatat ber-RAM 8 GB. Menyewa membantu bila laptopmu rusak, terlalu tua, atau kapasitasnya di bawah itu. Menyewa tidak menyelesaikan pekerjaan yang hasil ujinya memang membutuhkan memori lebih besar."
+    },
+    {
+      "h": "Memilih Unit dan Menghitung Biaya Uji Sehari",
+      "p": "Bila hasil hitunganmu masuk kelas kecil atau sedang, pertimbangkan prosesor dan lama pengerjaan. Di daftar kami, HP 14s memakai AMD A9 dan RAM 8 GB, Lenovo ThinkPad i3 dan 8 GB, sedangkan Acer Aspire 5 i5 dan 8 GB. Untuk analisis yang berat di prosesor, Acer lebih layak dicoba dulu. Tarif harian masing-masing Rp79.000, Rp100.000, dan Rp175.000, sehingga satu hari uji bisa dilakukan sebelum mengambil paket panjang. Untuk seminggu, HP 14s Rp450.000 dan ThinkPad Rp650.000. Unit lain serta paket bulanan ada di daftar harga sewa laptop. Sebelum memesan, tanyakan ketersediaan, apakah kamu boleh memasang aplikasi sendiri, dan ongkos antar. Lisensi aplikasi statistik menjadi tanggung jawabmu untuk dipastikan sah. Halaman sewa laptop untuk skripsi merangkum pilihan harian sampai bulanan."
+    },
+    {
+      "h": "Catatan yang Dikirim ke Admin atau Teman yang Membantu",
+      "p": "Ringkas hasil pengecekan dalam enam baris: aplikasi dan versinya, jumlah baris, jumlah kolom, ada atau tidak kolom teks panjang, jenis analisis terberat, dan tanggal target selesai. Contohnya: SPSS, 400 baris, 60 kolom, tanpa teks panjang, regresi berganda, dipakai dua minggu. Catatan seperti ini membuat saran spesifikasi jauh lebih tepat daripada kalimat 'butuh laptop kencang'. Untuk yang tinggal di Jakarta dan sekitarnya, layanan sewa laptop Jakarta dari Techpora berbasis di Rawamangun dan mengantar ke Jakarta, Bekasi, Depok, serta Tangerang dengan biaya sesuai jarak. Kirim catatanmu ke WhatsApp 0821-7798-4041. Apa pun laptopnya, simpan data mentah di dua tempat, kerjakan analisis dari salinan, dan tulis urutan langkah pembersihan. Kebiasaan itu yang menyelamatkan saat dosen meminta hitungan diulang."
+    }
+  ],
+  "cta": {
+    "heading": "Laptopmu Gagal Uji atau Sedang Bermasalah?",
+    "body": "Kirim aplikasi, ukuran data, dan lama pengerjaan lewat WhatsApp 0821-7798-4041 untuk menanyakan unit yang tersedia dan tarifnya.",
+    "waMessage": "Halo Techpora, saya butuh laptop untuk olah data skripsi. Aplikasi, jumlah baris dan kolom, serta lama pakai:",
+    "internalPath": "/sewa-laptop-skripsi",
+    "internalLabel": "Lihat sewa laptop untuk skripsi"
+  },
+  "related": [
+    "sewa-laptop-untuk-skripsi-cek-syarat-software",
+    "ram-8gb-atau-16gb-untuk-laptop-kerja-kuliah",
+    "backup-file-skripsi-aturan-3-2-1"
+  ],
+  "keywords": "laptop untuk olah data skripsi, laptop olah data RAM 8GB cukup, ukuran dataset dan RAM, batas baris Excel, cek memori pandas",
+  "contextLinks": [
+    {
+      "section": 6,
+      "anchor": "daftar harga sewa laptop",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 6,
+      "anchor": "sewa laptop untuk skripsi",
+      "to": "/sewa-laptop-skripsi"
+    },
+    {
+      "section": 7,
+      "anchor": "sewa laptop Jakarta",
+      "to": "/sewa-laptop-jakarta"
+    }
+  ]
+}
