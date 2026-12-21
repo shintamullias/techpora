@@ -543,6 +543,25 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   const konteksV = (v: Voucher) => ({ kategori: u?.kategori, pelangganId: f.pelanggan_id, jumlahSewa: riwayatPel.length,
     pakaiPelanggan: riwayatPel.filter((p) => p.voucher_id === v.id).length, hargaSewa });
   const pilihanVoucher = voucher.filter((v) => v.id === f.voucher_id || voucherBerlaku(v, f.durasi_tipe, f.mulai, konteksV(v)));
+  // Sumber terisi otomatis untuk pesanan baru: pernah sewa → Pelanggan lama, selain itu sumber di data pelanggan.
+  useEffect(() => {
+    if (edit || !f.pelanggan_id || f.sumber) return;
+    const c = pelanggan.find((x) => x.id === f.pelanggan_id) as any;
+    const tebak = riwayatPel.length > 0 ? "pelanggan_lama" : c?.sumber || "";
+    if (SUMBER_PELANGGAN.some(([v]) => v === tebak)) s("sumber", tebak);
+  }, [f.pelanggan_id]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Saran paket lebih panjang bila harganya tidak lebih mahal dari durasi pendek yang dipilih (harga dari tabel unit).
+  const saranPaket = (() => {
+    if (!u) return null;
+    if (f.durasi_tipe === "harian" && u.mingguan > 0 && n >= 3 && n < 7) {
+      const mingguN = Math.ceil(n / 7);
+      if (u.mingguan * mingguN <= u.harian * n) return { tipe: "mingguan" as const, jumlah: mingguN, hari: 7 * mingguN, harga: u.mingguan * mingguN, lama: u.harian * n };
+    }
+    if (f.durasi_tipe === "mingguan" && u.bulanan > 0 && n >= 3 && n < 4) {
+      if (u.bulanan <= u.mingguan * n) return { tipe: "bulanan" as const, jumlah: 1, hari: hariDari("bulanan", 1), harga: u.bulanan, lama: u.mingguan * n };
+    }
+    return null;
+  })();
   const vDipilih = voucher.find((v) => v.id === f.voucher_id) || null;
   const diskon = hitungDiskon(vDipilih, hargaSewa);
   const total = hargaSewa - diskon + hargaAntar + jumlahItem;
@@ -565,6 +584,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
 
   const simpan = async () => {
     if (!f.pelanggan_id || !f.unit_id || !f.mulai) return setGalat("Pelanggan, unit, dan tanggal mulai wajib diisi.");
+    if (!edit && !f.sumber) return setGalat("Pilih sumber pelanggan (lihat kode Ref di chat WA bila ada) supaya laporan KPI tahu kanal mana yang menghasilkan pesanan.");
     if (vDipilih && vDipilih.bisa_digabung === false && (f.item || []).some((i: ItemPesanan) => Number(i.jumlah) < 0))
       return setGalat(`Voucher ${vDipilih.kode} tidak bisa digabung dengan diskon lain. Hapus baris diskon atau pilih voucher lain.`);
     // Booking terkonfirmasi tidak boleh bentrok (dijaga juga oleh database); Pending boleh disimpan dulu.
@@ -675,6 +695,13 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                   <Kol label="Jam ambil"><input type="time" value={f.jam} onChange={(e) => s("jam", e.target.value)} className={inp} /></Kol>
                   <Kol label="Jam kembali"><input type="time" value={jamKembali} onChange={(e) => s("jam_selesai", e.target.value === f.jam ? "" : e.target.value)} className={inp} /></Kol>
                 </div>
+                {saranPaket && (
+                  <div className="flex items-center justify-between gap-2 rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-xs text-sky-900">
+                    <span>Tawarkan paket {saranPaket.tipe}: {saranPaket.hari} hari {rp(saranPaket.harga)}, dibanding {n} {f.durasi_tipe === "harian" ? "hari" : "minggu"} {rp(saranPaket.lama)}.</span>
+                    <button onClick={() => setF((p: any) => ({ ...p, durasi_tipe: saranPaket.tipe, durasi_jumlah: saranPaket.jumlah }))}
+                      className="shrink-0 rounded-md border border-sky-300 bg-white px-2 py-1 font-semibold">Pakai {saranPaket.tipe}</button>
+                  </div>
+                )}
                 {f.mulai && <p className="text-xs text-muted-foreground">Ambil <b className="text-foreground">{tglIndo(f.mulai)} {f.jam}</b> · kembali <b className="text-foreground">{tglIndo(selesai)} {jamKembali}</b></p>}
                 {bentrok && (() => { const w = waktuPesanan(bentrok); return (
                   <p className="rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-800">
@@ -695,7 +722,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                 )}
                 <div className="grid grid-cols-2 gap-3">
                   <Kol label="Deposit / jaminan (Rp)"><input inputMode="numeric" value={f.deposit} onChange={(e) => s("deposit", e.target.value)} placeholder="0 = tanpa deposit" className={inp} /></Kol>
-                  <Kol label="Sumber pelanggan"><select value={f.sumber || ""} onChange={(e) => s("sumber", e.target.value)} className={inp}>
+                  <Kol label={edit ? "Sumber pelanggan" : "Sumber pelanggan *"}><select value={f.sumber || ""} onChange={(e) => s("sumber", e.target.value)} className={inp}>
                     <option value="">Pilih sumber…</option>
                     {SUMBER_PELANGGAN.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                   </select></Kol>
