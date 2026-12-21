@@ -29,6 +29,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
   ],
   "sewa-laptop-jakarta-selatan": [
     {
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
+    },
+    {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     },
@@ -47,10 +51,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
-    },
-    {
-      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
-      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
     }
   ],
   "sewa-laptop-jakarta-timur": [
@@ -89,6 +89,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
     },
     {
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
+    },
+    {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     },
@@ -99,10 +103,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "rental-laptop-jakarta-timur-kantor-sementara",
       "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
-    },
-    {
-      "slug": "sewa-laptop-kantor-stock-opname",
-      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
     }
   ],
   "sewa-laptop-jakarta-utara": [
@@ -121,6 +121,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     },
     {
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
+    },
+    {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     },
@@ -135,14 +139,14 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-kantor-stock-opname",
       "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
-    },
-    {
-      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
-      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
     }
   ],
   "sewa-laptop-tangerang": [
     {
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
+    },
+    {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     },
@@ -161,14 +165,14 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
-    },
-    {
-      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
-      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
     }
   ],
   "sewa-laptop-bekasi": [
     {
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
+    },
+    {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     },
@@ -187,10 +191,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
-    },
-    {
-      "slug": "sewa-laptop-jakarta-pribadi-6-anggapan-keliru",
-      "title": "Sewa Laptop Jakarta Pribadi: 6 Anggapan yang Keliru"
     }
   ],
   "sewa-laptop-depok": [
@@ -345,8 +345,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
     },
     {
-      "slug": "sewa-laptop-umkm-usaha-kecil-jakarta-timur",
-      "title": "Sewa Laptop untuk UMKM di Jakarta Timur"
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     }
   ],
   "sewa-laptop-cempaka-putih": [
@@ -485,6 +485,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Perusahaan & Kantor Jakarta"
     },
     {
+      "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
+      "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
+    },
+    {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     },
@@ -499,10 +503,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-kantor-stock-opname",
       "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
-    },
-    {
-      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
-      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     }
   ],
   "sewa-laptop-mahasiswa-jakarta": [

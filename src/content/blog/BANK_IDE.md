@@ -97,3 +97,6 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Salah hitung jam kembali: 5 situasi umum (telat 2 jam, macet di tol, kereta terlambat, kantor tutup, unit dititip orang lain) dan kalimat WhatsApp yang tepat untuk memberi kabar lebih awal — panduan — pagi Minggu
 - [ ] Pelanggan UMKM hampers butuh stiker segel dan label halal/komposisi: uji tahan gesek dan basah dari hasil cetak tinta, plus aturan umum label pangan kemasan (cek BPOM/BPJPH) — sore Rabu
 - [ ] Ongkos kirim hampers ke luar kota saat cuti bersama Maret 2027: hitung berat paket dari isi, cara menimbang sendiri, dan batas serah ke kurir (cek ketentuan jasa kirim) — pagi Sabtu
+- [x] Laptop sewaan tertahan di pos keamanan pabrik/gedung: izin barang masuk-keluar, lembar titip nomor seri, dan jadwal keluar gerbang — pagi Senin (terbit 21 Des 2026: sewa-laptop-pulogadung-izin-gerbang-kantor)
+- [ ] Sewa laptop Duren Sawit/Ciracas: hitung total waktu dan biaya antar vs ambil sendiri saat jam pulang kerja, dengan lembar isian rute sendiri (tanpa menebak ongkir) — pagi Senin
+- [ ] Karyawan kontrak mulai 4 Januari di Cakung/Pulogadung: checklist hari pertama laptop sewaan (akun, Wi-Fi kantor, printer, pemisahan data) untuk HR dan IT — pagi Senin
