@@ -103,13 +103,15 @@ export default function TabKalender({
   const ganti = (n: number) => setJangkar((j) => mode === "bulan" ? tambahHari(rentang("bulan", j).awal, n > 0 ? 32 : -1).slice(0, 8) + "01" : tambahHari(j, n * (mode === "minggu" ? 7 : 1)));
   const gantiMode = (m: Mode) => { setMode(m); try { localStorage.setItem("kalender-mode", m); } catch { /* abaikan */ } };
 
+  // Sewa yang masih berjalan tapi lewat tanggal kembali (diperpanjang harian, belum dicatat) tetap tampil sampai sekarang.
+  const tampil = (p: Pesanan) => { const w = waktuPesanan(p); return p.status === "berjalan" && w.sampai < kini ? { ...w, sampai: kini } : w; };
   const terlihat = useMemo(() => pesanan.filter((p) => {
     if (p.status === "batal") return false;
     if (fStatus !== "aktif" && p.status !== fStatus) return false;
     if (fUnit && p.unit_id !== fUnit) return false;
-    const w = waktuPesanan(p);
+    const w = tampil(p);
     return w.sampai > awalT && w.dari < akhirT;
-  }), [pesanan, fStatus, fUnit, awalT, akhirT]);
+  }), [pesanan, fStatus, fUnit, awalT, akhirT, kini]);
   const mtTerlihat = maintenance.filter((m) => (!fUnit || m.unit_id === fUnit) && m.selesai >= R.awal && m.mulai < akhirT.slice(0, 10));
 
   const barisUnit = useMemo(() => unit.filter((u) => (!fUnit || u.id === fUnit) && (u.aktif || terlihat.some((p) => p.unit_id === u.id))), [unit, fUnit, terlihat]);
@@ -308,7 +310,7 @@ export default function TabKalender({
               </div>
 
               {barisUnit.map((u) => {
-                const milik = terlihat.filter((p) => p.unit_id === u.id).map((p) => ({ p, w: waktuPesanan(p) }))
+                const milik = terlihat.filter((p) => p.unit_id === u.id).map((p) => ({ p, w: tampil(p) }))
                   .sort((a, b) => a.w.dari.localeCompare(b.w.dari) || a.w.sampai.localeCompare(b.w.sampai));
                 const ujung: string[] = []; const lajur = new Map<string, number>();
                 for (const { p, w } of milik) {
@@ -321,7 +323,7 @@ export default function TabKalender({
                 const bentrok = new Set(kunci.filter((a) => kunci.some((b) => b.p.id !== a.p.id && a.w.dari < b.w.sampai && b.w.dari < a.w.sampai)).map((a) => a.p.id));
                 const mtUnit = mtTerlihat.filter((m) => m.unit_id === u.id);
                 const tinggi = Math.max(1, ujung.length) * TINGGI_LAJUR + 8;
-                const disewa = pesanan.some((p) => p.unit_id === u.id && (p.status === "berjalan" || p.status === "dipesan") && waktuPesanan(p).dari <= kini && kini < waktuPesanan(p).sampai);
+                const disewa = pesanan.some((p) => p.unit_id === u.id && (p.status === "berjalan" || p.status === "dipesan") && waktuPesanan(p).dari <= kini && (p.status === "berjalan" || kini < waktuPesanan(p).sampai));
                 const rusak = u.kondisi === "rusak", mt = u.kondisi === "maintenance" || sedangMt(u.id);
                 return (
                   <div key={u.id} data-unit={u.id} className="flex border-b border-border/60 last:border-0">
