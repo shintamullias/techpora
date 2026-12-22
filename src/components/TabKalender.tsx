@@ -104,7 +104,13 @@ export default function TabKalender({
   const gantiMode = (m: Mode) => { setMode(m); try { localStorage.setItem("kalender-mode", m); } catch { /* abaikan */ } };
 
   // Sewa yang masih berjalan tapi lewat tanggal kembali (diperpanjang harian, belum dicatat) tetap tampil sampai sekarang.
-  const tampil = (p: Pesanan) => { const w = waktuPesanan(p); return p.status === "berjalan" && w.sampai < kini ? { ...w, sampai: kini } : w; };
+  // Hanya kalau unit itu belum punya pesanan sesudahnya (kalau sudah ada, data lama yang lupa ditutup: jangan ditarik supaya tidak menumpuk).
+  const tampil = (p: Pesanan) => {
+    const w = waktuPesanan(p);
+    if (p.status !== "berjalan" || w.sampai >= kini) return w;
+    const adaSesudah = pesanan.some((x) => x.id !== p.id && x.unit_id === p.unit_id && x.status !== "batal" && x.mulai >= p.selesai);
+    return adaSesudah ? w : { ...w, sampai: kini };
+  };
   const terlihat = useMemo(() => pesanan.filter((p) => {
     if (p.status === "batal") return false;
     if (fStatus !== "aktif" && p.status !== fStatus) return false;
