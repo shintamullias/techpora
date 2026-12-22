@@ -315,12 +315,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Jakarta Timur: Ambil Sendiri atau Diantar?"
     },
     {
-      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
-      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+      "slug": "sewa-laptop-terdekat-jam-ambil-225-pesanan",
+      "title": "Sewa Laptop Terdekat: Jam Ambil dari 225 Pesanan Techpora"
     },
     {
-      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
-      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
+      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
     }
   ],
   "sewa-laptop-pulogadung": [

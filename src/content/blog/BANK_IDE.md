@@ -40,7 +40,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 ## Ide baru
 - [ ] Operator proyektor di gereja/masjid/aula RT: cek lumens vs ukuran ruang dan jam terang — daftar periksa 10 menit sebelum acara — sore Rabu
 - [x] Laptop untuk analisis data mahasiswa (Excel besar, SPSS, Python): kapan RAM 8 GB mulai tersendat dan tes sederhananya — sore Senin (terbit 21 Des 2026: laptop-olah-data-skripsi-hitung-ukuran-data; rumus baris×kolom×8 byte + uji lipat dua)
-- [ ] Terima laptop sore atau pagi? Pola jam ambil pesanan laptop (bukan kategori lain) dan dampaknya ke hitungan 24 jam — pagi Selasa
+- [x] Terima laptop sore atau pagi? Pola jam ambil pesanan laptop (bukan kategori lain) dan dampaknya ke hitungan 24 jam — pagi Selasa (terbit 22 Des 2026: sewa-laptop-terdekat-jam-ambil-225-pesanan; 111 pesanan berjam jelas, 64% mulai ≥15.00 + rumus jam terpakai + titik impas)
 - [x] Butuh laptop hanya Senin–Jumat selama 3 minggu: bandingkan 3x mingguan, bulanan, dan harian putus-sambung beserta ongkos antar bolak-balik — pagi Selasa (terbit 15 Des 2026: sewa-laptop-senin-jumat-3-minggu; 4 cara pesan + titik impas ongkos per unit)
 - [x] Tugas besar kelompok di Bandung: menggabungkan file tanpa kacau — tabel pemilik bagian, pola nama file, jadwal H-5 — sore Selasa (terbit 8 Des 2026: tugas-besar-kelompok-bandung-gabung-file)
 - [x] Presentasi tugas kelompok bergantian satu laptop: naskah serah-terima antarpembicara, Presenter View, dan file cadangan PDF (giliran Jogja) — sore Selasa (terbit pagi Sabtu 12 Des 2026: sewa-laptop-jogja-presentasi-kelompok-gantian; hitungan patungan per anggota + naskah serah-terima)
@@ -102,3 +102,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Karyawan kontrak mulai 4 Januari di Cakung/Pulogadung: checklist hari pertama laptop sewaan (akun, Wi-Fi kantor, printer, pemisahan data) untuk HR dan IT — pagi Senin
 - [ ] Transkrip wawancara skripsi kualitatif: hitung jam rekaman ke jam ketik, atur pemutar dan pedal/pintasan, dan amankan data informan di laptop bersama — sore Selasa
 - [ ] Gabungkan dan bersihkan CSV dari Google Form: responden ganda, format tanggal, dan teks angka — 8 cek sebelum masuk SPSS, dengan contoh file — sore Senin
+- [ ] Pola hari mulai sewa dari data Techpora (Senin–Minggu) dan hubungannya dengan tanggal gajian/akhir pekan: kapan memesan agar unit pasti ada, tanpa janji stok — pagi Selasa
+- [ ] Berapa lama sebenarnya sewa mingguan dipakai? Bandingkan durasi pesanan mingguan Techpora dengan 7 hari penuh dan cara menyesuaikan jam kembali — data agregat — sore Minggu
