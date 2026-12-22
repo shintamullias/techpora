@@ -528,7 +528,9 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   useEffect(() => { if (u && !tipeAda.includes(f.durasi_tipe)) s("durasi_tipe", tipeAda[0]); }, [f.unit_id]);
 
   const n = Math.max(1, Number(f.durasi_jumlah) || 1);
-  const totalHari = hariDari(f.durasi_tipe, n);
+  // Hari dari baris "Perpanjangan N hari" ikut dihitung, supaya mengedit pesanan tidak mengembalikan tanggal kembali ke durasi awal.
+  const hariPerpanjang = (f.item || []).reduce((a: number, i: ItemPesanan) => { const m = /^Perpanjangan (\d+) hari/.exec(i.nama || ""); return a + (m ? Number(m[1]) : 0); }, 0);
+  const totalHari = hariDari(f.durasi_tipe, n) + hariPerpanjang;
   const selesai = f.mulai ? tambahHari(f.mulai, totalHari) : "";
   const hargaSewa = u ? (u[f.durasi_tipe as "harian"] || 0) * n : 0;
   const km = Math.max(0, Number(f.jarak) || 0);
