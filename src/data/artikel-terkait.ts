@@ -255,6 +255,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Nugas di Bandung Saat Hujan: Isi Tas Agar Laptop Aman"
     },
     {
+      "slug": "revisi-skripsi-komentar-dosen-tabel-pelacak",
+      "title": "Revisi Skripsi dari Komentar Dosen: Tabel Pelacak Sederhana"
+    },
+    {
       "slug": "sewa-laptop-bandung-libur-nataru",
       "title": "Sewa Laptop Bandung Libur Nataru: Jangan Bayar Hari Kosong"
     },
@@ -265,10 +269,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
       "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
-    },
-    {
-      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
-      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
     }
   ],
   "sewa-laptop-jogja": [

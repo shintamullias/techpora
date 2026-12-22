@@ -1,0 +1,77 @@
+{
+  "slug": "revisi-skripsi-komentar-dosen-tabel-pelacak",
+  "title": "Revisi Skripsi dari Komentar Dosen: Tabel Pelacak Sederhana",
+  "description": "Revisi skripsi dari komentar dosen di Word atau Google Docs: tabel pelacak tujuh kolom, hitungan waktu per jenis komentar, dan rencana jika laptop bermasalah.",
+  "category": "Lokasi",
+  "readMinutes": 6,
+  "date": "2026-12-22",
+  "intro": "Revisi skripsi dari komentar dosen paling cepat selesai bila tiap komentar diperlakukan sebagai satu baris tugas, bukan satu paragraf yang diingat-ingat. Salin semuanya ke tabel tujuh kolom, kelompokkan per jenis, hitung menitnya, lalu balas dan tandai selesai satu per satu di Word atau Google Docs. Panduan ini memakai bingkai mahasiswa di Bandung yang bolak-balik ke kampus, tetapi tabel dan rumusnya berlaku di mana saja.",
+  "sections": [
+    {
+      "h": "Jawaban Singkat: Satu Komentar, Satu Baris",
+      "p": "Salin setiap komentar dosen ke satu tabel sebelum kamu mengetik perbaikan apa pun. Komentar tersebar di margin puluhan halaman, dan saat dikerjakan sambil membaca ulang, komentar kecil mudah terlewat. Dengan satu komentar satu baris, kamu bisa menghitung jumlahnya, mengelompokkan jenisnya, dan melihat komentar yang sebenarnya menunjuk masalah sama. Dosen yang menulis \"perjelas\" di Bab 2 dan \"tidak konsisten\" di Bab 4 mungkin sedang mempersoalkan satu hal. Tabel ini juga bahan bimbingan berikutnya: kamu datang membawa daftar yang sudah ditandai, bukan file yang hanya berkata \"sudah saya perbaiki semua\". Bagi mahasiswa di Bandung yang harus bolak-balik dari kos di sekitar Dipatiukur, Dago, atau Telkom ke kampus, kunjungan yang sia-sia karena ada komentar terlewat terasa mahal. Tabelnya gratis dan bisa dibuat di Word, Google Sheets, atau Excel."
+    },
+    {
+      "h": "Tujuh Kolom Tabel Pelacak yang Bisa Langsung Disalin",
+      "p": "Buat tujuh kolom berikut. Satu, nomor urut. Dua, lokasi: bab, halaman, dan tiga kata pertama kalimat yang dikomentari, karena nomor halaman bergeser setiap kali kamu menambah paragraf. Tiga, isi komentar persis seperti ditulis dosen, tanpa dihaluskan. Empat, jenis: F untuk format, T untuk tulis ulang, D untuk data atau analisis. Lima, tindakan: satu kalimat tentang apa yang akan kamu ubah. Enam, status: belum, dikerjakan, selesai, atau tanya dosen. Tujuh, bukti: halaman baru atau nama versi file. Contoh satu baris: \"12 | Bab 3 hlm. 41, 'Sampel diambil dari...' | 'Dasar pemilihan?' | T | tambah satu paragraf kriteria inklusi | selesai | hlm. 42, v3\". Status \"tanya dosen\" paling berguna, sebab komentar yang ambigu sebaiknya tidak ditebak. Kumpulkan semuanya, lalu bawa ke bimbingan berikutnya."
+    },
+    {
+      "h": "Word atau Google Docs: Apa yang Berbeda Saat Membalas",
+      "p": "Di Word, komentar muncul di margin dan bisa dibalas lewat tombol balas pada komentar itu. Versi Word untuk web menyediakan Resolve thread berlambang centang: komentar yang diselesaikan hilang dari margin tetapi tetap ada di panel Komentar, sedangkan Delete thread menghapusnya permanen. Di Google Docs, setiap komentar punya pilihan Reply dan Resolve. Komentar yang sudah diselesaikan tersimpan di riwayat komentar, yang dibuka lewat ikon gelembung percakapan di kanan atas, tetapi komentar yang dihapus tidak tersimpan di sana. Jadi aturan praktisnya sama di kedua aplikasi: jangan hapus komentar dosen, selesaikan saja. Kalau tampilan Wordmu tidak punya tombol Resolve, balas satu kalimat pendek seperti \"Selesai, hlm. 42\" dan biarkan komentarnya tetap ada. Dosen perlu melihat jejak bahwa komentarnya sudah kamu tanggapi."
+    },
+    {
+      "h": "Pilah Tiga Jenis Komentar Sebelum Mengerjakan",
+      "p": "Komentar format (F) menyangkut spasi, margin, penomoran, huruf miring untuk istilah asing, atau gaya sitasi. Komentar tulis ulang (T) meminta kalimat atau paragraf diubah, ditambah, atau dipangkas. Komentar data (D) menuntut hitung ulang, tabel baru, atau analisis tambahan, dan hasilnya sering mengubah bab pembahasan. Urutan kerja yang aman: D dulu, lalu T, terakhir F. Alasannya, perbaikan data mengubah isi, perubahan isi menggeser halaman, dan format yang sudah rapi akan rusak lagi bila isi masih berubah. Kerjakan format sekaligus di akhir lewat Styles dan fitur daftar isi otomatis, bukan per komentar. Panduan format dasarnya ada di artikel kami tentang format skripsi di Word. Kalau sebuah komentar D ternyata bergantung pada keputusan dosen, jangan dikerjakan dulu: tandai \"tanya dosen\" dan lanjut ke baris berikutnya."
+    },
+    {
+      "h": "Hitung Waktu Revisi dengan Contoh 40 Komentar",
+      "p": "Ini contoh hitungan, bukan data Techpora, dan angka menitnya asumsi yang sebaiknya kamu ganti dengan catatanmu sendiri. Misalkan dosen meninggalkan 40 komentar: 25 jenis F, 10 jenis T, dan 5 jenis D. Asumsikan F rata-rata 3 menit, T 20 menit, D 60 menit. Rumusnya: total menit sama dengan F kali 3, ditambah T kali 20, ditambah D kali 60. Hasilnya 75 ditambah 200 ditambah 300, yaitu 575 menit atau sekitar 9 jam 35 menit. Kalau waktu kerja efektifmu 3 jam sehari, 575 dibagi 180 menghasilkan 3,2 hari, dibulatkan ke atas menjadi 4 hari. Tambah satu hari cadangan untuk komentar yang harus ditanyakan dan untuk mengecek ulang, sehingga totalnya 5 hari. Dengan angka ini kamu tahu apakah jadwal bimbingan dua minggu lagi cukup, atau perlu minta mundur sejak sekarang."
+    },
+    {
+      "h": "Membalas Tanpa Merusak File dan Format",
+      "p": "Aktifkan Lacak Perubahan (Track Changes) di Word saat mengedit isi, supaya dosen bisa melihat apa yang kamu ubah tanpa membandingkan dua file. Simpan setiap putaran sebagai file baru dengan tanggal, misalnya skripsi-bab3-v3-22des, dan jangan menimpa versi lama. Di Google Docs, riwayat versi menyimpan perubahan; beri nama pada versi yang kamu kirim ke dosen. Saat membalas komentar, tulis apa yang diubah dan di mana, cukup dua kalimat: \"Kriteria inklusi ditambahkan di hlm. 42, paragraf kedua.\" Kalau kamu tidak sependapat, jangan berdebat di margin. Tulis alasanmu dalam satu kalimat, tandai \"tanya dosen\", dan bawa ke bimbingan. Cara ini menjaga suasana tetap tenang, dan dosen yang membaca balasanmu tahu persis bagian mana yang perlu dilihat ulang, jadi pemeriksaan putaran berikutnya lebih cepat."
+    },
+    {
+      "h": "Kesalahan Umum yang Membuat Bimbingan Mundur",
+      "p": "Pertama, menghapus komentar yang sudah dikerjakan sehingga dosen tidak bisa mengecek. Kedua, merapikan format dulu padahal isi masih akan berubah. Ketiga, mengerjakan di dua salinan file sekaligus, misalnya satu di laptop dan satu di ponsel, lalu bingung mana yang terbaru. Keempat, mengirim file tanpa membaca ulang tabel pelacak, sehingga baris berstatus \"belum\" lolos. Kelima, hanya menyimpan file di satu tempat. Simpan salinan di dua lokasi, misalnya penyimpanan daring dan flashdisk, dan perbarui keduanya setiap selesai satu sesi kerja. Keenam, memperlakukan semua komentar sama berat. Komentar D hampir selalu memakan waktu terbanyak, jadi mulailah dari sana selagi tenagamu masih segar, dan sisakan komentar format untuk malam terakhir ketika konsentrasi sudah menurun."
+    },
+    {
+      "h": "Kalau Laptop Bermasalah di Tengah Revisi di Bandung",
+      "p": "Bayangkan di hari kedua dari rencana lima hari tadi, laptopmu mati total. File tetap aman bila sudah tersimpan daring, jadi yang kamu butuhkan hanya perangkat pengganti selama revisi. Dari tarif resmi Techpora, HP 14s Rp79.000 per hari, sehingga lima hari Rp395.000; paket mingguannya Rp450.000, jadi bila revisi molor ke hari keenam, mingguan lebih hemat daripada harian. ThinkPad Rp100.000 per hari dengan mingguan Rp650.000. Di Bandung, unit yang tersedia di halaman layanan adalah HP 14s, ThinkPad, VivoBook, dan Acer Aspire 5, dengan patokan Stasiun Bandung untuk ambil sendiri, atau diantar ke lokasimu dengan ongkos sesuai jarak. Sebelum memesan, sebutkan aplikasi yang kamu perlukan dan tanyakan ketersediaannya, lalu buka file revisimu dari penyimpanan daring. Kalau tabel pelacakmu ikut tersimpan di sana, pekerjaan bisa lanjut tanpa kehilangan satu baris pun."
+    },
+    {
+      "h": "Daftar Cek Sebelum Mengirim Revisi ke Dosen",
+      "p": "Sebelum mengirim, periksa sembilan hal. Semua baris tabel berstatus selesai atau tanya dosen. Setiap komentar sudah dibalas atau diselesaikan, tidak ada yang dihapus. Nomor halaman di kolom bukti cocok dengan file terbaru. Daftar isi, daftar tabel, dan daftar gambar sudah diperbarui otomatis. Sitasi baru sudah masuk daftar pustaka. Angka di tabel dan teks pembahasan konsisten setelah analisis diulang. Nama file memuat tanggal dan nomor versi. Salinan tersimpan di dua tempat. Terakhir, ekspor PDF dan buka sampai halaman terakhir untuk memastikan tabel tidak terpotong. Kirim file bersama ringkasan tiga baris: berapa komentar, berapa selesai, dan berapa yang ingin kamu tanyakan. Dosen yang menerima ringkasan seperti itu biasanya lebih mudah menjadwalkan bimbingan berikutnya."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Revisi Siap Sebelum Bimbingan",
+    "body": "Laptop mati di tengah revisi? Kirim tanggal bimbingan, lokasi di Bandung, dan aplikasi yang kamu perlukan lewat WhatsApp 0821-7798-4041. Minta total sewa dan ongkos antar sebelum memesan.",
+    "waMessage": "Halo Techpora, saya sedang revisi skripsi di Bandung dan butuh laptop pengganti. Tanggal bimbingan, lokasi, dan aplikasi yang saya perlukan:",
+    "internalPath": "/sewa-laptop-bandung",
+    "internalLabel": "Lihat sewa laptop Bandung"
+  },
+  "related": [
+    "format-skripsi-word-daftar-isi-nomor-halaman",
+    "laptop-olah-data-skripsi-hitung-ukuran-data",
+    "bimbingan-online-dari-kos-jogja-uji-15-menit"
+  ],
+  "keywords": "revisi skripsi komentar dosen, cara membalas komentar dosen di word, resolve komentar google docs, tabel revisi skripsi, sewa laptop skripsi bandung",
+  "contextLinks": [
+    {
+      "section": 4,
+      "anchor": "Sewa laptop untuk skripsi",
+      "to": "/sewa-laptop-skripsi"
+    },
+    {
+      "section": 7,
+      "anchor": "Daftar harga resmi sewa laptop",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 7,
+      "anchor": "Unit dan area layanan sewa laptop Bandung",
+      "to": "/sewa-laptop-bandung"
+    }
+  ]
+}

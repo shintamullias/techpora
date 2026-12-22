@@ -73,7 +73,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Videografer acara: hitung ukuran rekaman per jam dari bitrate kamera sebelum memilih laptop untuk memindahkan dan memotong klip — sore Senin
 - [ ] Sewa bulanan dimulai tanggal berapa? Cocokkan masa sewa dengan tanggal mulai dan akhir kontrak proyek agar tidak membayar hari menganggur — kalender hitung mundur — pagi Selasa
 - [ ] Tim 3 orang dengan jadwal shift: satu laptop sewaan bergantian vs tiga unit — hitungan jam pakai, serah-terima antarshift, dan pemisahan akun — pagi Selasa
-- [ ] Revisi skripsi lewat komentar Word dan Google Docs: cara membaca, membalas, dan menandai selesai per komentar dosen tanpa merusak format — checklist — sore Selasa (giliran Bandung)
+- [x] Revisi skripsi lewat komentar Word dan Google Docs: cara membaca, membalas, dan menandai selesai per komentar dosen tanpa merusak format — checklist — sore Selasa (giliran Bandung) (terbit 22 Des 2026: revisi-skripsi-komentar-dosen-tabel-pelacak; tabel pelacak 7 kolom + hitung menit per jenis komentar F/T/D + rencana bila laptop mati)
 - [ ] Mengecilkan PDF skripsi dan lampiran sebelum unggah ke portal kampus: uji ukuran, pilihan kompresi, dan cek keterbacaan tabel — langkah demi langkah — sore Jumat
 - [x] Libur Nataru di Bandung: tanggal terima vs hari kerja, tiga skenario tarif 23 Des–4 Jan dan jam serah terima dekat stasiun — pagi Rabu (giliran Bandung) (terbit 16 Des 2026: sewa-laptop-bandung-libur-nataru)
 - [ ] Datang ke Bandung untuk seminar kampus atau sidang satu hari: susun jadwal mundur dari jam tampil ke jam serah terima laptop, lengkap dengan uji port proyektor ruangan — pagi Rabu (giliran Bandung)
@@ -104,3 +104,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Gabungkan dan bersihkan CSV dari Google Form: responden ganda, format tanggal, dan teks angka — 8 cek sebelum masuk SPSS, dengan contoh file — sore Senin
 - [ ] Pola hari mulai sewa dari data Techpora (Senin–Minggu) dan hubungannya dengan tanggal gajian/akhir pekan: kapan memesan agar unit pasti ada, tanpa janji stok — pagi Selasa
 - [ ] Berapa lama sebenarnya sewa mingguan dipakai? Bandingkan durasi pesanan mingguan Techpora dengan 7 hari penuh dan cara menyesuaikan jam kembali — data agregat — sore Minggu
+- [ ] Sitasi dan daftar pustaka berantakan setelah revisi dosen: cek silang kutipan di teks vs daftar pustaka dengan tabel 3 kolom, cara mendeteksi sumber yatim, dan uji 10 menit sebelum cetak jilid — langkah demi langkah — sore Jumat
+- [ ] Cetak jilid skripsi di Bandung dari laptop pinjaman/sewaan: cek PDF 8 poin (font tertanam, margin jilid, halaman kosong), hitung lembar dan waktu cetak dari uji 5 halaman — pagi Jumat
