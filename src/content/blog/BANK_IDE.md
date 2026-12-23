@@ -8,7 +8,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Laptop diservis 2 minggu: hitung biaya sewa vs menunggu vs beli laptop bekas — kalkulator 3 skenario — sore Kamis
 - [x] Resign dan laptop kantor dikembalikan: cara memindahkan data pribadi dengan aman — checklist backup — sore Kamis (terbit 10 Des 2026: resign-pisahkan-data-laptop-kantor-h7; timeline H-7 s/d hari H)
 - [x] Webcam tidak terdeteksi saat ujian online: 9 langkah cek di Windows & macOS — troubleshooting — sore Jumat (terbit 11 Des 2026: kamera-tidak-terdeteksi-ujian-online; 5 lapis pengecekan + uji 15 menit H-1)
-- [ ] Proyektor "no signal" saat presentasi: urutan cek kabel, input source, dan pengaturan layar — sore Rabu
+- [x] Proyektor "no signal" saat presentasi: urutan cek kabel, input source, dan pengaturan layar — sore Rabu (terbit sore Rabu 23 Des 2026: proyektor-no-signal-ganti-satu-hal-sekali; aturan satu perubahan per percobaan + 5 percobaan + lembar catatan 5 baris + jatah 10 menit)
 - [ ] Charger laptop hilang saat dinas di Jakarta: opsi darurat yang realistis — panduan cepat — sore Senin
 
 ## Profesi & aktivitas spesifik
@@ -108,3 +108,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Cetak jilid skripsi di Bandung dari laptop pinjaman/sewaan: cek PDF 8 poin (font tertanam, margin jilid, halaman kosong), hitung lembar dan waktu cetak dari uji 5 halaman — pagi Jumat
 - [ ] Printer sewaan kehabisan tinta di tengah cetak: cara membaca level tangki, isi ulang tanpa tumpah, dan uji nozzle sesudahnya — troubleshooting 8 langkah — sore Rabu
 - [ ] Proyektor sewaan: cek 10 menit saat unit tiba (fokus, keystone, port HDMI, kipas, lampu) dan foto kondisi awal — lembar serah terima siap salin — pagi Rabu (giliran proyektor)
+- [ ] Proyektor menampilkan gambar tetapi warna hijau/ungu atau berkedip: bedakan masalah kabel, lampu, dan pengaturan warna dengan uji pola, plus apa yang boleh dibuka sendiri — troubleshooting — sore Rabu
+- [ ] Printer tidak terdeteksi laptop sewaan lewat USB atau Wi-Fi: urutan satu perubahan per percobaan, cek kabel data, antrean cetak, dan driver — lembar catatan 5 baris — sore Rabu

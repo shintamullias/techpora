@@ -1,0 +1,84 @@
+{
+  "slug": "proyektor-no-signal-ganti-satu-hal-sekali",
+  "title": "Proyektor No Signal: Ganti Satu Hal, Bukan Lima Sekaligus",
+  "description": "Proyektor menampilkan No Signal? Ikuti 5 percobaan berurutan, tukar satu komponen tiap kali, dan batasi 10 menit sebelum pindah ke rencana cadangan acaramu.",
+  "category": "Panduan",
+  "readMinutes": 6,
+  "date": "2026-12-23",
+  "intro": "Kalau proyektor menampilkan No Signal, jangan mengubah lima hal sekaligus. Ikuti lima percobaan berurutan dari yang paling murah, ganti satu komponen per langkah supaya tersangkanya ketahuan, dan beri batas sepuluh menit sebelum pindah ke rencana cadangan. Panduan ini memakai langkah yang disebut dalam panduan resmi Epson, Microsoft, dan ASUS, ditambah lembar catatan lima baris dan contoh rekaan rapat akhir tahun yang berlabel contoh.",
+  "sections": [
+    {
+      "h": "Pesan di Layar Biru Itu Belum Tentu Vonis untuk Proyektor",
+      "p": "Layar biru bertuliskan No Signal hanya berarti satu hal: proyektor tidak menerima sinyal gambar dari port yang sedang dipilihnya. Penyebabnya bisa di empat tempat: laptop atau HP yang tidak mengirim gambar, kabel dan adaptor di tengah, pilihan input di proyektor, atau proyektornya sendiri. Karena empat tersangka itu terlihat sama dari depan, orang cenderung panik lalu mengubah banyak hal sekaligus: kabel dicabut, laptop dimulai ulang, tombol ditekan acak. Hasilnya, kalau gambar akhirnya muncul, tidak ada yang tahu penyebabnya, dan kalau tidak muncul, tidak ada yang tahu apa yang sudah dicoba. Panduan ini mengajak kebalikannya: ganti satu hal per percobaan, catat hasilnya, dan batasi seluruh proses sepuluh menit sebelum memilih rencana cadangan."
+    },
+    {
+      "h": "Aturan Satu Perubahan per Percobaan",
+      "p": "Aturannya sederhana: setiap percobaan hanya mengubah satu hal, lalu tunggu sekitar lima belas sampai tiga puluh detik karena proyektor butuh waktu mengenali sinyal baru. Kalau gambar muncul, kamu langsung tahu penyebabnya. Kalau belum, kamu mencoret satu kemungkinan dan lanjut ke berikutnya. Dua orang bisa membagi tugas: satu memegang laptop, satu memegang proyektor dan kabel, tetapi hanya satu yang boleh mengubah sesuatu pada satu waktu. Beri jatah dua menit per percobaan dan total sepuluh menit. Angka sepuluh menit ini saran kerja dari kami, bukan ketentuan pabrikan, tetapi gunanya nyata: tanpa batas waktu, orang bisa mengutak-atik berjam-jam sementara peserta acara sudah duduk menunggu. Setelah batas itu habis, bagian terakhir panduan ini menjelaskan kapan harus berhenti dan pindah rencana."
+    },
+    {
+      "h": "Urutan Lima Percobaan dari yang Paling Murah",
+      "p": "Mulai dari yang paling cepat dan paling sering menjadi biang. Satu: tekan tombol Source atau Input pada proyektor atau remote, lalu pilih port yang benar-benar kamu pakai, HDMI atau VGA; pilihan input yang salah adalah penyebab paling remeh sekaligus paling sering. Dua: pada laptop Windows, tekan tombol logo Windows bersama P, lalu pilih mode selain PC screen only, misalnya Duplicate atau Extend. Tiga: cabut dan colok ulang kabel di kedua ujung sampai terasa rapat. Empat: matikan proyektor dan laptop, lalu nyalakan lagi; Epson menyebut langkah ini dalam panduan No Signal-nya. Lima: tekan logo Windows, Ctrl, Shift, dan B bersamaan untuk menyegarkan driver grafis, langkah yang disebut dalam panduan Microsoft untuk monitor eksternal yang tiba-tiba berhenti bekerja. Setelah tiap langkah, tunggu gambar sebelum lanjut."
+    },
+    {
+      "h": "Tabel Pemisah: Tukar Satu Komponen untuk Menemukan Tersangka",
+      "p": "Kalau lima percobaan tadi belum berhasil, lakukan pemisahan dengan menukar satu komponen dan membiarkan yang lain tetap. Tukar kabel dengan kabel lain, sebaiknya yang lebih pendek; Epson sendiri menyarankan mengganti kabel HDMI dengan yang lebih pendek. Kalau gambar muncul, kabel lamanya tersangka. Tukar sumber dengan perangkat lain, misalnya laptop teman atau HP yang punya keluaran video; kalau perangkat kedua langsung tampil, masalah ada di laptop pertama, bukan proyektor. Lepaskan adaptor, dongle, atau dock di tengah dan sambungkan langsung ke proyektor, sebagaimana disarankan Microsoft dan Epson. Kalau tiga penukaran itu semua gagal, dengan cukup yakin kamu bisa menuduh proyektor atau pengaturan inputnya. Inilah gunanya satu perubahan per percobaan: pola gagal dan berhasil membentuk tabel kecil yang menunjuk pelakunya tanpa menebak."
+    },
+    {
+      "h": "Kabel Panjang dan Adaptor: Pelaku yang Sering Lolos dari Curiga",
+      "p": "Kabel dan adaptor jarang dicurigai karena tampak utuh dari luar. Padahal sinyal HDMI lewat banyak kontak halus, dan kabel yang sangat panjang, murah, atau sudah sering ditekuk bisa gagal membawa sinyal walau steker terlihat pas. Epson menyebut kemungkinan sinyal yang terlalu berat untuk kabel atau proyektornya, dan menyarankan kabel yang lebih pendek serta menyambungkan sumber langsung tanpa perantara. Karena itu, bawa selalu satu kabel pendek sebagai pembanding, dan jangan menumpuk beberapa adaptor berantai, misalnya USB-C ke HDMI lalu HDMI ke VGA. Kalau laptopmu hanya punya USB-C, uji adaptor itu di rumah sebelum hari acara, bukan di aula. Satu hal lagi yang gampang terlewat: kalau laptop punya lebih dari satu port keluaran, coba port lain, seperti yang juga disarankan dalam panduan Microsoft."
+    },
+    {
+      "h": "Gambar Ada tetapi Salah: Soal Resolusi dan Mode Tampilan",
+      "p": "Kadang yang tampak seperti No Signal sebenarnya sinyal yang tidak cocok. Dalam panduan ASUS untuk koneksi notebook dan proyektor, disarankan menyesuaikan resolusi layar dengan yang didukung proyektor; bila tidak tahu angkanya, mulai dari 800 kali 600 lalu naikkan bertahap setelah gambar muncul. Cara ini aman karena resolusi rendah hampir selalu diterima, sehingga kamu bisa memastikan jalur sinyalnya sehat dulu, baru memperbaiki ketajaman. Selain itu, cek mode proyeksi: pada Windows ada empat pilihan, yaitu PC screen only, Duplicate, Extend, dan Second screen only. Bila proyektor kosong tetapi laptop normal, mungkin mode yang aktif adalah PC screen only. Bila laptop yang gelap sementara proyektor tampil, mungkin yang terpilih Second screen only. Mode ini bisa diganti dalam dua detik tanpa mencabut apa pun."
+    },
+    {
+      "h": "Contoh: Rapat Penutupan Tahun di Aula dan Jatah Sepuluh Menit",
+      "p": "Berikut contoh rekaan untuk gambaran, bukan kisah klien. Sebuah tim mengadakan rapat penutupan tahun pukul 09.00 di aula, dan operatornya tiba pukul 08.00. Pukul 08.10 proyektor menyala dan menampilkan No Signal. Percobaan satu, input diganti dari VGA ke HDMI: tetap kosong. Percobaan dua, Windows plus P ke Duplicate: tetap kosong. Percobaan tiga, kabel dicabut dan dicolok: kosong. Percobaan empat, kabel panjang diganti kabel pendek: gambar muncul pukul 08.18. Karena hanya satu hal yang berubah per langkah, operator tahu kabel panjang itu penyebabnya dan menggantinya dengan kabel pendek, atau memindahkan meja operator lebih dekat ke proyektor. Total delapan menit, masih ada waktu gladi slide. Kalau percobaan keempat gagal, ia punya dua puluh menit lagi untuk memakai perangkat kedua dan rencana cadangan."
+    },
+    {
+      "h": "Kapan Berhenti Mengutak-atik dan Pindah ke Rencana Cadangan",
+      "p": "Jika sepuluh menit habis dan semua penukaran gagal, berhenti. Tanda proyektornya yang bermasalah: perangkat kedua dan kabel pembanding juga tidak menghasilkan gambar, atau proyektor tidak mengenali input mana pun. Pada tahap ini ada tiga langkah. Pertama, pindahkan acara ke layar lain bila ada, misalnya TV ruangan, dengan file yang sama. Kedua, sediakan file presentasi dalam bentuk PDF di flashdisk dan HP supaya bisa dibawa ke perangkat lain. Ketiga, hubungi penyedia proyektor sambil mengirim foto layar pesan dan foto port yang dipakai, karena foto itu mempercepat diagnosis. Kalau kamu menyewa, tanyakan kabel apa yang ikut dalam paket dan minta uji di tempat saat unit tiba, bukan saat acara dimulai. Pada daftar kami, ViewSonic SP3 tarif harian Rp150.000 dan Epson EB-E600 Rp200.000, sehingga unit cadangan untuk acara penting patut ditimbang."
+    },
+    {
+      "h": "Lembar Catatan Lima Baris untuk Dicetak atau Disalin",
+      "p": "Siapkan lembar kecil berisi lima baris, masing-masing dengan empat kolom: nomor percobaan, yang diubah, hasil, dan jam. Contoh isinya: satu, input proyektor HDMI 1, gagal, 08.12; dua, Windows plus P Duplicate, gagal, 08.14; tiga, kabel pendek, berhasil, 08.16. Lembar ini punya dua manfaat. Pertama, kamu tidak mengulang percobaan yang sudah dicoba, terutama bila operator berganti di tengah jalan. Kedua, bila ternyata unit sewaan yang bermasalah, penyedia mendapat catatan yang jelas, bukan cerita samar bahwa semuanya sudah dicoba. Simpan juga satu kalimat pesan siap kirim: Proyektor menampilkan No Signal, sudah dicoba input HDMI, mode Duplicate, dan kabel pengganti; berikut foto layar dan port. Dengan lembar dan kalimat itu, kamu bisa meminta bantuan dalam satu pesan, bukan lima pesan sambung-menyambung di menit-menit terakhir sebelum acara."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh Proyektor yang Diuji Sebelum Acara?",
+    "body": "Kirim tanggal acara, ukuran ruangan, dan jenis laptop yang dipakai lewat WhatsApp 0821-7798-4041 untuk cek stok proyektor. Detail syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa proyektor. Tanggal acara: ... Durasi: ... Ukuran ruangan: ... Port laptop: ... Alamat antar: ...",
+    "internalPath": "/sewa-proyektor-jakarta",
+    "internalLabel": "Lihat halaman sewa proyektor Jakarta"
+  },
+  "related": [
+    "cara-menyambung-proyektor-ke-laptop",
+    "macbook-ke-proyektor-mirror-atau-extend",
+    "sewa-proyektor-jakarta-pilih-unit-sesuai-ruangan"
+  ],
+  "keywords": [
+    "proyektor no signal",
+    "proyektor tidak ada sinyal",
+    "laptop tidak terdeteksi proyektor",
+    "cara mengatasi proyektor no signal",
+    "proyektor hdmi no signal",
+    "sewa proyektor jakarta"
+  ],
+  "contextLinks": [
+    {
+      "section": 8,
+      "anchor": "ViewSonic SP3 tarif harian Rp150.000 dan Epson EB-E600 Rp200.000",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 8,
+      "anchor": "hubungi penyedia proyektor",
+      "to": "/sewa-proyektor-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "rapat penutupan tahun",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ]
+}

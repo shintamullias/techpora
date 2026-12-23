@@ -671,6 +671,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Presentasi Gagal Teknis? 8 Skenario dan Rencana B-nya"
     },
     {
+      "slug": "proyektor-no-signal-ganti-satu-hal-sekali",
+      "title": "Proyektor No Signal: Ganti Satu Hal, Bukan Lima Sekaligus"
+    },
+    {
       "slug": "nobar-tahun-baru-proyektor-halaman-jam-mulai",
       "title": "Nobar Malam Tahun Baru di Halaman: Mulai Jam Berapa?"
     },
@@ -681,10 +685,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "macbook-ke-proyektor-mirror-atau-extend",
       "title": "MacBook ke Proyektor: Mirror atau Extend? Cek 7 Langkah"
-    },
-    {
-      "slug": "slideshow-pernikahan-hitung-foto",
-      "title": "Slideshow Pernikahan: Berapa Foto untuk Putaran 10 Menit?"
     }
   ]
 };
