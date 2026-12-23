@@ -653,12 +653,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     },
     {
-      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
-      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+      "slug": "sewa-printer-jakarta-uji-serah-terima-10-menit",
+      "title": "Uji 10 Menit Saat Unit Tiba: Sewa Printer Jakarta"
     },
     {
-      "slug": "hemat-tinta-printer-tank-7-kebiasaan-boros",
-      "title": "Hemat Tinta Printer Tank: 7 Kebiasaan yang Menguras"
+      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
+      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
     }
   ],
   "sewa-proyektor-jakarta": [

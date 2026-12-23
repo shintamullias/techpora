@@ -65,7 +65,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Pindah kos atau keluar kota saat masa sewa masih berjalan: apa yang harus dikabarkan ke penyedia dan cara membawa unit dengan aman di kereta — sore Minggu
 - [x] WFA Nataru dari kampung: kuota hotspot per jam rapat, gladi 20 menit, dan urutan turun kualitas — sore Minggu (terbit 13 Des 2026: wfa-nataru-hitung-kuota-rapat-laptop)
 - [ ] Verifikasi dua langkah dan VPN kantor gagal saat login dari kota lain: apa yang disiapkan sebelum berangkat dan siapa yang dihubungi — troubleshooting — sore Kamis
-- [ ] Tutup buku 4 Januari dari rumah: cara menguji printer dan scanner sewaan untuk dokumen awal tahun sebelum libur, termasuk tinta dan kertas — checklist — sore Rabu
+- [x] Tutup buku 4 Januari dari rumah: cara menguji printer dan scanner sewaan untuk dokumen awal tahun sebelum libur, termasuk tinta dan kertas — checklist — sore Rabu (terbit pagi Rabu 23 Des 2026: sewa-printer-jakarta-uji-serah-terima-10-menit; lembar uji 10 menit + titik impas harian vs mingguan Epson/HP + contoh pembukuan akhir tahun)
 - [x] Ambil & kembalikan laptop di Rawamangun naik LRT: batas kereta 20.00 vs hitungan 24 jam + ongkos 4 perjalanan — pagi Senin (terbit 14 Des 2026: sewa-laptop-jakarta-timur-naik-lrt)
 - [ ] Datang dari Bekasi/Depok naik KRL lalu LRT dari Manggarai untuk ambil laptop: bandingkan total ongkos & waktu dengan biaya antar (cek rute & jam terbaru) — pagi Senin
 - [ ] Laptop sewaan kehujanan di perjalanan musim hujan: apa yang dilakukan 10 menit pertama, apa yang jangan, dan cara melapor dengan video bukti — troubleshooting — sore Senin
@@ -106,3 +106,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Berapa lama sebenarnya sewa mingguan dipakai? Bandingkan durasi pesanan mingguan Techpora dengan 7 hari penuh dan cara menyesuaikan jam kembali — data agregat — sore Minggu
 - [ ] Sitasi dan daftar pustaka berantakan setelah revisi dosen: cek silang kutipan di teks vs daftar pustaka dengan tabel 3 kolom, cara mendeteksi sumber yatim, dan uji 10 menit sebelum cetak jilid — langkah demi langkah — sore Jumat
 - [ ] Cetak jilid skripsi di Bandung dari laptop pinjaman/sewaan: cek PDF 8 poin (font tertanam, margin jilid, halaman kosong), hitung lembar dan waktu cetak dari uji 5 halaman — pagi Jumat
+- [ ] Printer sewaan kehabisan tinta di tengah cetak: cara membaca level tangki, isi ulang tanpa tumpah, dan uji nozzle sesudahnya — troubleshooting 8 langkah — sore Rabu
+- [ ] Proyektor sewaan: cek 10 menit saat unit tiba (fokus, keystone, port HDMI, kipas, lampu) dan foto kondisi awal — lembar serah terima siap salin — pagi Rabu (giliran proyektor)
