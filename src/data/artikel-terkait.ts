@@ -619,6 +619,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop & MacBook untuk Content Creator di Jakarta"
     },
     {
+      "slug": "sewa-macbook-edit-video-hitung-gb-footage",
+      "title": "Footage 2 Jam Muat? Hitung Dulu Sebelum Sewa MacBook 256 GB"
+    },
+    {
       "slug": "sewa-laptop-freelancer-jakarta-hitung-per-proyek",
       "title": "Sewa Laptop Freelancer Jakarta: Hitung Biaya per Proyek"
     },
@@ -629,10 +633,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-macbook-pengguna-windows-20-menit",
       "title": "Sewa MacBook, Biasa Pakai Windows? Kuasai 20 Menit Pertama"
-    },
-    {
-      "slug": "sewa-laptop-jogja-kerja-remote-hitung-durasi",
-      "title": "Sewa Laptop Jogja untuk Kerja Remote: Hitung Durasinya"
     }
   ],
   "sewa-printer-jakarta": [

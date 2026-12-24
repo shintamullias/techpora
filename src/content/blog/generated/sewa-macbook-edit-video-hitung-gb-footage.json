@@ -1,0 +1,80 @@
+{
+  "slug": "sewa-macbook-edit-video-hitung-gb-footage",
+  "title": "Footage 2 Jam Muat? Hitung Dulu Sebelum Sewa MacBook 256 GB",
+  "description": "Sewa MacBook Air M1 256 GB untuk edit video? Hitung GB footage per jam dari bitrate, ruang kosong minimum, biaya harian vs mingguan, dan cara memindahkan file.",
+  "category": "Profesional",
+  "date": "2026-12-24",
+  "readMinutes": 7,
+  "intro": "Cukup untuk proyek pendek, asal kamu menghitung dulu. Unit MacBook Techpora berspesifikasi M1, 8 GB, SSD 256 GB. Chip M1 jarang jadi masalah untuk video pendek; yang biasanya habis duluan adalah ruang simpan. Rumusnya: GB per jam = bitrate (Mbps) × 3.600 ÷ 8 ÷ 1.000, jadi klip 40 Mbps menghabiskan 18 GB tiap jam rekaman. Panduan sewa MacBook untuk edit video ini memuat cara menghitung bitrate dari klipmu sendiri, ruang kosong minimum, perbandingan biaya harian, mingguan, dan bulanan dari tarif resmi, serta urutan memindahkan file sebelum unit dikembalikan.",
+  "sections": [
+    {
+      "h": "Mitos: Chip M1 Kencang Berarti 256 GB Pasti Cukup",
+      "p": "Kecepatan chip dan kapasitas penyimpanan adalah dua hal berbeda, dan keduanya sering tertukar saat orang memutuskan sewa MacBook untuk editing. Chip M1 cukup kuat untuk memotong klip pendek, memberi teks, dan mengekspor video untuk media sosial. Tetapi SSD 256 GB tidak ikut membesar karena chipnya cepat. Setiap menit rekaman dari HP atau kamera menempati ruang yang sama, entah dipotong di laptop lambat atau cepat. Yang berbeda hanya kapan kamu menyadarinya: biasanya saat impor berhenti karena ruang penuh, di jam kerja pertama. Karena itu urutan berpikirnya dibalik. Hitung dulu ukuran bahan mentah, lalu tentukan apakah semuanya muat di unit, apakah sebagian harus tinggal di drive eksternal milikmu, atau apakah sebaiknya kamu memotong dulu sebelum menyalin. Bagian berikut memberi rumus dan contoh hitungan yang bisa kamu ulang dengan angka klipmu sendiri, tanpa aplikasi tambahan. Kalau kamu sedang menimbang sewa MacBook untuk editing, hitungan ini yang paling menentukan."
+    },
+    {
+      "h": "Rumus GB per Jam dari Klip yang Sudah Kamu Punya",
+      "p": "Kamu tidak perlu mencari spesifikasi kamera. Ambil satu klip yang paling khas dari proyekmu, lihat ukuran file dan durasinya, lalu hitung bitrate sendiri: ukuran dalam megabyte dikali 8, dibagi durasi dalam detik, hasilnya megabit per detik (Mbps). Contoh (angka rekaan untuk latihan): klip 4 menit berukuran 1,2 GB berarti 1.200 × 8 = 9.600 megabit, dibagi 240 detik, sama dengan 40 Mbps. Dari situ, GB per jam = 40 × 3.600 ÷ 8 ÷ 1.000 = 18 GB. Jadi dua jam rekaman mentah dengan klip serupa menempati 36 GB. Klip 100 Mbps menghasilkan 45 GB per jam, sedangkan klip 25 Mbps hanya 11,25 GB. Cara ini jujur karena memakai file nyata, bukan angka brosur. Ulangi untuk satu klip dari tiap sumber kamera, sebab HP dan kamera sering memakai bitrate berbeda dalam satu proyek, dan yang terbesar menentukan perkiraan terburukmu."
+    },
+    {
+      "h": "Ruang Kosong Minimum: Tiga Ember dan Satu Cadangan",
+      "p": "Footage mentah hanyalah ember pertama. Ember kedua adalah berkas proyek, cache pratinjau, dan render sementara yang dibuat aplikasi editor saat kamu bekerja. Ember ketiga adalah hasil ekspor, sering lebih dari satu versi: satu untuk klien, satu untuk media sosial. Sebagai asumsi hitungan kasar (bukan angka pabrikan), sediakan ember kedua setara setengah ukuran footage, ember ketiga 10 GB, lalu sisakan sekitar 20 persen ruang total tetap kosong agar macOS tidak tersendat. Contoh: footage 36 GB, ember kedua 18 GB, ember ketiga 10 GB, jumlahnya 64 GB, ditambah cadangan kosong. Bandingkan angka ini dengan ruang kosong yang kamu lihat saat unit tiba, di Pengaturan Sistem, menu Umum, bagian Penyimpanan. Ruang kosong tiap unit berbeda karena sudah terpakai sistem dan aplikasi, jadi baca angkanya saat serah terima, jangan menebak dari label 256 GB."
+    },
+    {
+      "h": "Jika Tidak Muat: Drive Eksternal, Proksi, atau Potong Dulu",
+      "p": "Ada tiga jalan keluar, dan kamu boleh memakai lebih dari satu. Pertama, simpan footage di SSD eksternal milikmu dan buka dari sana. MacBook Air M1 punya dua port USB-C, jadi satu untuk drive dan satu untuk charger tetap tersedia, tetapi bawa adaptor sendiri bila drive-mu berkonektor USB-A. Format drive sebagai exFAT bila harus dipakai di Windows dan Mac sekaligus; format APFS hanya terbaca di Mac. Kedua, potong dulu di HP atau PC sendiri sehingga yang masuk ke MacBook hanya bagian terpilih. Ketiga, bila aplikasi editormu mendukung berkas proksi, yaitu salinan beresolusi kecil, pakai proksi untuk memotong lalu ekspor dari file asli. Apa pun pilihanmu, uji dulu sebelum hari H: salin satu klip 1 GB ke drive dan catat berapa menit yang dibutuhkan, lalu kalikan untuk seluruh footage agar jadwal kerjamu realistis."
+    },
+    {
+      "h": "Hitung Biaya Sewa MacBook: Harian, Mingguan, atau Bulanan",
+      "p": "Tarif resmi Techpora untuk MacBook Air M1 dan MacBook Pro M1 sama: Rp250.000 per hari, Rp1.500.000 per minggu, dan Rp4.500.000 per bulan. Proyek lima hari kerja dihitung harian menjadi Rp1.250.000, lebih murah dari paket mingguan. Enam hari harian sama dengan paket mingguan, yaitu Rp1.500.000, dan mulai hari ketujuh harian menjadi Rp1.750.000 sehingga paket mingguan lebih hemat. Untuk proyek panjang, 18 hari harian setara Rp4.500.000, jadi dari sekitar hari ke-19 paket bulanan lebih murah. Contoh (skenario rekaan): editor lepas menggarap serial delapan video pendek selama 9 hari. Harian penuh 9 × 250.000 = Rp2.250.000, sedangkan satu paket mingguan ditambah dua hari harian = Rp1.500.000 + Rp500.000 = Rp2.000.000. Kombinasi paket itu hanya contoh hitungan; cara menggabungkan paket dan detail syarat dikonfirmasi lewat WhatsApp. Cek tarif lengkap di halaman harga sebelum memutuskan."
+    },
+    {
+      "h": "Urutan Memindahkan File Sebelum Unit Dikembalikan",
+      "p": "Lakukan enam langkah ini sehari sebelum jam kembali, bukan sejam sebelumnya. Satu, ekspor versi final dan simpan di drive eksternalmu. Dua, putar hasil ekspor dari drive itu sampai akhir untuk memastikan file tidak rusak. Tiga, salin berkas proyek dan footage penting ke drive kedua atau penyimpanan cloud milikmu, karena satu salinan belum bisa disebut cadangan. Empat, hapus proyek, footage, dan cache milikmu dari MacBook, lalu kosongkan Sampah. Lima, keluar dari semua akun yang kamu masuki: Apple ID, iCloud, layanan penyimpanan cloud, aplikasi editor, dan peramban. Enam, keluarkan drive lewat opsi Keluarkan sebelum mencabut kabel agar file tidak terpotong. Jangan mereset pabrik unit sewaan kecuali penyedia memintanya. Urutan ini sengaja memisahkan salinan dan penghapusan: kamu baru menghapus setelah file terbukti bisa diputar dari tempat lain. Prosedur pengembalian dan pemeriksaan unit dikonfirmasi lewat WhatsApp."
+    },
+    {
+      "h": "Batas Lain Selain Penyimpanan: RAM 8 GB dan Panas",
+      "p": "Selain ruang simpan, dua batas lain perlu diketahui. RAM 8 GB cukup untuk timeline pendek dengan beberapa lapis video dan teks, tetapi proyek dengan banyak efek atau banyak aplikasi terbuka akan mulai tersendat, jadi tutup peramban dan aplikasi chat saat render. MacBook Air M1 tidak punya kipas, sehingga render panjang berurutan dapat membuat chip menurunkan kecepatan agar tetap sejuk. MacBook Pro M1 punya kipas dan lebih nyaman untuk render beruntun. Keduanya berspesifikasi sama menurut daftar Techpora, yaitu M1, 8 GB, SSD 256 GB, dan tarifnya sama. Pilih Pro bila proyekmu banyak render panjang, dan Air bila kebutuhanmu ringan dan kamu ingin unit yang lebih ringan dibawa. Bila proyekmu berat, misalnya video 4K dengan banyak lapisan, tanyakan dulu lewat WhatsApp apakah unit cocok, daripada memaksakan dan kehilangan waktu kerja."
+    },
+    {
+      "h": "Data Techpora dan Cara Memesan yang Rapi",
+      "p": "Dari catatan pesanan Techpora yang tidak dibatalkan, pesanan MacBook sejak akhir Oktober sampai pertengahan Desember 2026 baru 8, terlalu sedikit untuk dihitung persentase. Polanya kasar saja: pesanan MacBook cenderung lebih panjang daripada pesanan laptop biasa, sebagian dipesan harian dan sebagian mingguan. Itu cocok dengan proyek editing yang butuh beberapa hari berturut-turut. Sebelum memesan, kirim empat hal lewat WhatsApp: tanggal mulai dan selesai, perkiraan jam footage, hasil hitung bitrate dari satu klipmu, dan apakah unit perlu diantar. Techpora berbasis di Rawamangun, Jakarta Timur, dan mengantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak. Untuk durasi pendek, lihat paket harian di Jakarta; bila masih ragu soal tarif, semuanya ada di halaman harga resmi. Dengan empat info itu, kami bisa menjawab cepat apakah unit cocok untuk proyekmu."
+    }
+  ],
+  "cta": {
+    "heading": "Cek MacBook untuk Proyek Videomu",
+    "body": "Kirim tanggal mulai dan selesai, perkiraan jam footage, serta alamat antar lewat WhatsApp 0821-7798-4041 untuk cek unit. Detail syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa MacBook untuk edit video. Tanggal mulai: ... Tanggal selesai: ... Perkiraan jam footage: ... Bitrate klip (Mbps): ... Alamat antar: ...",
+    "internalPath": "/sewa-macbook",
+    "internalLabel": "Lihat halaman sewa MacBook"
+  },
+  "related": [
+    "sewa-macbook-jakarta-editing-desain",
+    "sewa-macbook-pengguna-windows-20-menit",
+    "sewa-laptop-desain-spanduk-hitung-file"
+  ],
+  "keywords": [
+    "sewa macbook",
+    "sewa macbook untuk edit video",
+    "macbook air m1 256gb editing",
+    "hitung ukuran footage video",
+    "sewa macbook harian",
+    "sewa macbook mingguan"
+  ],
+  "contextLinks": [
+    {
+      "section": 1,
+      "anchor": "sewa MacBook untuk editing",
+      "to": "/sewa-macbook"
+    },
+    {
+      "section": 5,
+      "anchor": "Cek tarif lengkap di halaman harga",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 8,
+      "anchor": "paket harian di Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ]
+}

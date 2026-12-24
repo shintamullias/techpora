@@ -81,7 +81,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Ubah slide 16:9 ke 4:3 tanpa gambar gepeng: urutan di PowerPoint dan Google Slides, apa yang harus digeser manual, dan cek dari proyektor — sore Rabu
 - [ ] Printer macet di tengah cetak laporan akhir tahun: cara menarik kertas sesuai arah jalur, halaman mana yang harus diulang, dan cara mencetak sisanya saja — sore Rabu
 - [x] Desain spanduk/backdrop di laptop 8 GB: hitung piksel dan MB dari ukuran cetak, mitos skala 1:10, uji 15 menit — pagi Kamis (terbit 17 Des 2026: sewa-laptop-desain-spanduk-hitung-file)
-- [ ] Editor video pendek: hitung GB footage per jam dari bitrate HP, ruang kosong minimum di SSD 256GB, dan urutan pindah file sebelum unit dikembalikan — pagi Kamis
+- [x] Editor video pendek: hitung GB footage per jam dari bitrate HP, ruang kosong minimum di SSD 256GB, dan urutan pindah file sebelum unit dikembalikan — pagi Kamis (terbit 24 Des 2026: sewa-macbook-edit-video-hitung-gb-footage; bitrate dari klip sendiri + 3 ember ruang + hitung biaya MacBook + data 8 pesanan)
 - [ ] Ekspor file cetak dari laptop pinjaman: font hilang, teks dikonversi ke kurva, tepi lebihan, dan cek hasil PDF 10 poin sebelum dikirim ke percetakan — sore Kamis
 - [ ] Lupa kata sandi akun Microsoft atau PIN Windows di laptop pribadi H-1 tenggat: jalur pemulihan resmi, apa yang menghapus data, dan cara kerja sementara — troubleshooting — sore Kamis
 - [ ] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis
@@ -110,3 +110,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Proyektor sewaan: cek 10 menit saat unit tiba (fokus, keystone, port HDMI, kipas, lampu) dan foto kondisi awal — lembar serah terima siap salin — pagi Rabu (giliran proyektor)
 - [ ] Proyektor menampilkan gambar tetapi warna hijau/ungu atau berkedip: bedakan masalah kabel, lampu, dan pengaturan warna dengan uji pola, plus apa yang boleh dibuka sendiri — troubleshooting — sore Rabu
 - [ ] Printer tidak terdeteksi laptop sewaan lewat USB atau Wi-Fi: urutan satu perubahan per percobaan, cek kabel data, antrean cetak, dan driver — lembar catatan 5 baris — sore Rabu
+- [ ] Podcast/video wawancara di laptop sewaan: hitung ukuran rekaman audio WAV vs MP3 per jam, ruang untuk 3 tamu, dan urutan cadangan sebelum unit dikembalikan — pagi Kamis
+- [ ] Render video panjang di MacBook Air tanpa kipas vs Pro berkipas: uji sederhana 10 menit untuk melihat penurunan kecepatan karena panas, dan cara menjadwalkan render per sesi — pagi Kamis
