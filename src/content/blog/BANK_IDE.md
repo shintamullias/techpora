@@ -84,7 +84,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Editor video pendek: hitung GB footage per jam dari bitrate HP, ruang kosong minimum di SSD 256GB, dan urutan pindah file sebelum unit dikembalikan — pagi Kamis (terbit 24 Des 2026: sewa-macbook-edit-video-hitung-gb-footage; bitrate dari klip sendiri + 3 ember ruang + hitung biaya MacBook + data 8 pesanan)
 - [ ] Ekspor file cetak dari laptop pinjaman: font hilang, teks dikonversi ke kurva, tepi lebihan, dan cek hasil PDF 10 poin sebelum dikirim ke percetakan — sore Kamis
 - [ ] Lupa kata sandi akun Microsoft atau PIN Windows di laptop pribadi H-1 tenggat: jalur pemulihan resmi, apa yang menghapus data, dan cara kerja sementara — troubleshooting — sore Kamis
-- [ ] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis
+- [x] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis (terbit sore Kamis 24 Des 2026: lembar-serah-terima-laptop-masuk-servis; 5 blok lembar + rujukan Microsoft/Apple + hitung sewa pengganti 10 & 14 hari dari tarif resmi)
 - [ ] Foto dokumen pakai HP jadi PDF rapi untuk lamaran kerja: atur cahaya, luruskan, gabung halaman, dan cek ukuran sebelum kirim surel — langkah 10 menit — pagi Jumat
 - [ ] Seleksi kerja BUMN/swasta dengan tes online bersama: uji kecepatan unggah dan jeda koneksi dari hitungan ukuran soal, plus rencana bila listrik padam — sore Jumat
 - [ ] Rekaman jawaban video asinkron (HireVue-style) di psikotes: atur batas waktu menjawab, latar, dan cara uji kirim ulang bila unggahan macet — checklist H-1 — sore Jumat
@@ -112,3 +112,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Printer tidak terdeteksi laptop sewaan lewat USB atau Wi-Fi: urutan satu perubahan per percobaan, cek kabel data, antrean cetak, dan driver — lembar catatan 5 baris — sore Rabu
 - [ ] Podcast/video wawancara di laptop sewaan: hitung ukuran rekaman audio WAV vs MP3 per jam, ruang untuk 3 tamu, dan urutan cadangan sebelum unit dikembalikan — pagi Kamis
 - [ ] Render video panjang di MacBook Air tanpa kipas vs Pro berkipas: uji sederhana 10 menit untuk melihat penurunan kecepatan karena panas, dan cara menjadwalkan render per sesi — pagi Kamis
+- [ ] Pasang ulang laptop setelah servis atau instal ulang: urutan 12 langkah (pembaruan, driver, akun, aplikasi berlisensi, cadangan otomatis) dan cara menguji 15 menit sebelum dipakai kerja — checklist — sore Kamis
+- [ ] Ganti HP dan pindah autentikator 2FA: hitung jumlah akun penting, urutan pindah, dan kode cadangan yang dicetak sebelum HP lama dijual — daftar 10 akun — sore Kamis

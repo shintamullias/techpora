@@ -1,0 +1,83 @@
+{
+  "slug": "lembar-serah-terima-laptop-masuk-servis",
+  "title": "Laptop Masuk Servis? Isi Lembar 1 Halaman Ini Dulu",
+  "description": "Laptop mau diservis? Catat nomor seri, kunci BitLocker atau Find My, backup, dan janji teknisi di satu lembar, plus hitung sewa laptop pengganti 10 atau 14 hari",
+  "category": "Panduan",
+  "date": "2026-12-24",
+  "readMinutes": 7,
+  "intro": "Sebelum laptop diserahkan ke tempat servis, isi satu lembar berisi lima blok: identitas unit beserta foto kondisinya, janji teknisi (lama pengerjaan dan batas biaya), kunci dan akun, status cadangan data, serta rencana laptop pengganti. Lembar ini mencegah tiga masalah klasik: unit kembali tanpa kejelasan apa yang diganti, data hilang karena penyimpanan diganti atau sistem diinstal ulang, dan kerja terhenti lebih lama dari perkiraan. Panduan ini memuat templat yang bisa langsung disalin, rujukan resmi Microsoft dan Apple untuk kunci BitLocker dan Find My, serta hitungan biaya sewa laptop pengganti selama 10 dan 14 hari dari tarif resmi Techpora.",
+  "sections": [
+    {
+      "h": "Kenapa Servis Perlu Lembar, Bukan Sekadar Ingatan",
+      "p": "Laptop biasanya masuk servis di hari yang paling tidak enak: layar mati menjelang tenggat, atau baterai bermasalah dan kamu panik. Dalam situasi itu kita cenderung hanya mengingat satu pertanyaan, yaitu kapan jadi, lalu lupa mencatat hal yang menentukan hasil akhirnya. Padahal sebagian besar kerepotan setelah servis bukan soal mesinnya. Yang sering terjadi: nomor tiket terlupa, tidak ingat apakah goresan itu sudah ada sebelum diserahkan, tidak jelas apakah teknisi boleh mengganti suku cadang tanpa bertanya, atau laptop tidak bisa dibuka karena kunci enkripsinya tersimpan di akun yang kata sandinya lupa. Satu lembar yang diisi sepuluh menit memaksamu mengumpulkan semuanya sebelum melangkah ke meja servis. Bagian berikut menyusun lembar itu menjadi lima blok: identitas unit, janji teknisi, kunci dan akun, data, serta rencana laptop pengganti. Semuanya bisa diisi di ponsel dan dikirim ke dirimu sendiri lewat WhatsApp atau surel."
+    },
+    {
+      "h": "Blok 1: Identitas Unit dan Foto Kondisi",
+      "p": "Tulis merek, tipe, dan nomor seri. Nomor seri biasanya tercetak pada stiker di bagian bawah laptop atau bisa dilihat di pengaturan sistem; foto stikernya sekalian supaya tidak salah ketik. Lalu foto kondisi luar dari enam sisi: tutup atas, layar menyala, keyboard, sisi kiri, sisi kanan, dan bagian bawah. Perbesar pada goresan, penyok di sudut, dan engsel, karena itulah yang paling sering diperdebatkan saat unit kembali. Foto menyimpan tanggal dan jam pengambilan di metadatanya, jadi kamu tidak perlu menambah keterangan. Catat juga kelengkapan yang kamu serahkan: charger, tas, mouse, atau tidak ada sama sekali. Sebagian orang sengaja hanya membawa laptop tanpa aksesori agar tidak ada yang tertinggal; itu boleh, asal ditulis. Terakhir, foto tanda terima dan nomor tiket begitu diberikan petugas, lalu simpan satu album bersama foto unitmu. Sekitar tujuh foto sudah cukup untuk menghindari debat panjang."
+    },
+    {
+      "h": "Blok 2: Janji Teknisi yang Harus Ditulis",
+      "p": "Tanyakan lima hal dan tulis jawabannya bersama nama petugas dan jam kamu bertanya. Pertama, kerusakan yang dilaporkan, dengan kata-katamu sendiri supaya tidak berubah menjadi daftar lain di nota. Kedua, perkiraan lama pengerjaan dalam hari kerja, dan apakah kamu akan dikabari bila meleset. Ketiga, batas biaya yang boleh dikerjakan tanpa menghubungimu; isi angkanya sendiri, jangan dibiarkan kosong. Keempat, apakah kamu akan dimintai persetujuan sebelum suku cadang diganti. Kelima, apakah ada kemungkinan data terhapus, misalnya bila penyimpanan diganti atau sistem diinstal ulang, serta apakah pekerjaan itu bergaransi dan berapa lamanya menurut nota. Jangan menebak jawabannya dari pengalaman orang lain, sebab tiap tempat servis punya kebijakan berbeda. Jawaban nanti kami kabari boleh diterima, asal kamu catat bersama jam bertanya. Dengan begitu kamu punya alasan yang jelas untuk menagih kabar pada hari yang dijanjikan."
+    },
+    {
+      "h": "Blok 3: Kunci Enkripsi dan Akun yang Terkunci",
+      "p": "Pemeriksaan ini paling sering terlewat. Untuk laptop Windows, cari tahu apakah penyimpanannya terenkripsi BitLocker; bila ya, pastikan kamu bisa menemukan recovery key. Menurut halaman dukungan Microsoft, kunci bisa ada di akun Microsoft (aka.ms/myrecoverykey, dibuka dari perangkat lain), di akun kantor atau sekolah (aka.ms/aadrecoverykey, kadang lewat bagian IT), di kertas cetakan, atau di flash drive. Cocokkan Key ID dengan yang tampil di layar. Untuk Mac, halaman dukungan Apple berjudul Get your Mac ready for service menyarankan: backup, matikan Find My Mac (atau hapus dari icloud.com/find bila tidak bisa dari Mac), lalu aktifkan FileVault atau hapus semua konten dan pengaturan. Bawa nota pembelian bila ada, tanda pengenal, kata sandi Apple Account, serta nama dan kata sandi akun macOS. Di kedua jenis laptop, tanyakan apakah teknisi cukup memakai akun pengguna sementara, sehingga kata sandi akun utamamu tidak perlu diserahkan."
+    },
+    {
+      "h": "Blok 4: Data, Cadangan yang Diuji Bukan Sekadar Disalin",
+      "p": "Aturan sederhananya: jangan menyerahkan laptop sebelum ada dua salinan data penting di luar laptop itu, dan satu di antaranya di tempat berbeda, misalnya flash drive dan penyimpanan awan. Kerangka lengkapnya ada di artikel aturan backup 3-2-1 di blog ini. Yang jarang dilakukan adalah mengujinya. Setelah menyalin, buka tiga berkas acak dari salinan, bukan dari laptop: satu dokumen, satu foto atau video, dan satu berkas dari folder yang paling sering berubah. Bila ketiganya terbuka dengan isi lengkap, salinan layak dipercaya. Lalu tulis di lembar tiga hal: lokasi salinan, waktu menyalin, dan folder yang tidak ikut tersalin beserta alasannya. Catat pula aplikasi berlisensi yang harus dipasang ulang bila sistem diinstal, misalnya aplikasi kantor atau desain, lengkap dengan akun yang dipakai masuk. Daftar tiga baris ini menghemat jam-jam pertama setelah laptop kembali, saat kamu sudah dikejar pekerjaan yang tertunda."
+    },
+    {
+      "h": "Blok 5: Hitung Laptop Pengganti dari Tarif Resmi",
+      "p": "Hitung dulu sebelum memutuskan. Pakai tarif resmi Techpora untuk HP 14s: Rp79.000 per hari, Rp450.000 per minggu, Rp1.400.000 per bulan. Contoh (bukan data pelanggan): servis diperkirakan 10 hari. Harian murni, 10 × Rp79.000 = Rp790.000. Satu paket mingguan ditambah 3 hari harian, Rp450.000 + (3 × Rp79.000) = Rp687.000. Untuk 14 hari, harian murni menjadi Rp1.106.000, sedangkan dua paket mingguan Rp900.000. Titik impas harian ke mingguan ada di hari keenam, karena 5 hari harian Rp395.000 masih di bawah Rp450.000, sedangkan 6 hari Rp474.000 sudah di atasnya. Karena servis sering molor, ambil durasi sesuai perkiraan terpendek, lalu tanyakan lewat WhatsApp apakah bisa diperpanjang, daripada membayar di muka untuk perkiraan terpanjang. Bila kebutuhanmu hanya beberapa hari, sewa laptop harian di Jakarta sudah cukup. Syarat dan ketersediaan unit dikonfirmasi lewat WhatsApp."
+    },
+    {
+      "h": "Kapan Tidak Perlu Laptop Pengganti",
+      "p": "Tidak semua servis menuntut laptop pengganti, dan menghitung ini jujur bisa menghemat uang. Tanyakan tiga hal. Apakah pekerjaanmu selama menunggu hanya mengetik, membaca, atau rapat daring, yang bisa dikerjakan dari ponsel dengan keyboard tambahan atau dari laptop teman? Apakah semua berkasmu sudah ada di penyimpanan awan atau cadangan yang diuji, sehingga bisa dibuka dari perangkat mana pun? Apakah ada tenggat keras dalam beberapa hari ini, seperti ujian daring, sidang, atau pengiriman proyek? Bila jawabannya ya, ya, tidak, tunggu saja. Bila ada aplikasi berat, berkas besar, atau tenggat yang tidak bisa digeser, laptop pengganti hampir selalu lebih murah daripada kehilangan hari kerja. Contoh sederhana: tulis nilai satu hari tertundamu sendiri dalam rupiah, kalikan dengan perkiraan hari servis, lalu bandingkan dengan hitungan di blok sebelumnya. Hitungan itu hanya untukmu, jadi pakailah angka yang kamu percaya. Jika kamu memilih laptop pengganti, minta unit yang spesifikasinya setara dengan kebutuhan kerjamu."
+    },
+    {
+      "h": "Saat Laptop Kembali: Uji 15 Menit Sebelum Meninggalkan Meja",
+      "p": "Jangan bawa pulang laptop sebelum diuji di tempat. Pertama, cocokkan nomor seri dengan lembarmu dan bandingkan kondisi luar dengan foto. Kedua, nyalakan dan masuk ke akun; periksa layar, keyboard, kamera, mikrofon, speaker, semua port USB, Wi-Fi, dan pengisian daya. Ketiga, buka tiga berkas dari folder yang paling sering kamu pakai untuk memastikan data utuh. Keempat, minta nota rinci yang menyebut pekerjaan dan suku cadang yang diganti, beserta garansi yang tertulis. Kelima, kembalikan pengaturan keamanan: aktifkan lagi Find My Mac bila tadi dimatikan, ganti kata sandi bila sempat diberikan, dan simpan recovery key yang baru bila enkripsi diatur ulang. Jika ada yang janggal, katakan saat itu juga dan tulis di lembar, karena klaim yang diajukan sehari kemudian jauh lebih sulit dibuktikan. Uji 15 menit ini terasa merepotkan, tetapi lebih murah daripada mengulang servis."
+    },
+    {
+      "h": "Templat Lembar 1 Halaman yang Bisa Disalin",
+      "p": "Salin ke aplikasi catatan lalu isi titik-titiknya. Satu: merek, tipe, nomor seri, nomor tiket, tanggal serah, kelengkapan yang dibawa, dan jumlah foto di album. Dua: kerusakan yang dilaporkan, perkiraan hari kerja, batas biaya tanpa konfirmasi, persetujuan sebelum ganti suku cadang, risiko data terhapus, garansi, serta nama petugas dan jam bertanya. Tiga: lokasi recovery key, status Find My, kata sandi yang diserahkan atau akun sementara. Empat: lokasi cadangan, waktu salin, tiga berkas yang sudah diuji, folder yang tidak tersalin, dan daftar aplikasi berlisensi. Lima: durasi laptop pengganti, tanggal mulai, dan batas biaya menunggu. Enam, diisi saat kembali: nomor seri cocok, hasil uji 15 menit, nota rinci, dan garansi tertulis. Kirim lembar ini ke dirimu sendiri sebelum menyerahkan unit, supaya tersimpan di luar laptop yang sedang dikerjakan. Dengan enam baris itu, servis berikutnya akan jauh lebih tenang."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Diservis dan Kerja Tetap Jalan?",
+    "body": "Kirim tanggal mulai, perkiraan lama servis, dan lokasimu lewat WhatsApp 0821-7798-4041. Admin Techpora cek ketersediaan unit; syarat dan ongkos antar dikonfirmasi sebelum kamu memesan.",
+    "waMessage": "Halo Techpora, laptop saya sedang masuk servis dan saya perlu laptop pengganti. Tanggal mulai: ... Perkiraan servis (hari): ... Lokasi: ... Kebutuhan kerja: ... Boleh dicek ketersediaannya?",
+    "internalPath": "/sewa-laptop-harian-jakarta",
+    "internalLabel": "Lihat sewa laptop harian Jakarta"
+  },
+  "related": [
+    "backup-file-skripsi-aturan-3-2-1",
+    "laptop-minta-recovery-key-bitlocker",
+    "sewa-laptop-mahasiswa-saat-laptop-diservis"
+  ],
+  "keywords": [
+    "laptop masuk servis",
+    "persiapan sebelum servis laptop",
+    "backup data sebelum servis laptop",
+    "lembar serah terima servis laptop",
+    "sewa laptop pengganti saat servis"
+  ],
+  "contextLinks": [
+    {
+      "section": 6,
+      "anchor": "tarif resmi Techpora",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 6,
+      "anchor": "sewa laptop harian di Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "laptop pengganti",
+      "to": "/sewa-laptop-jakarta-pribadi"
+    }
+  ]
+}
