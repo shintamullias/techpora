@@ -104,7 +104,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Gabungkan dan bersihkan CSV dari Google Form: responden ganda, format tanggal, dan teks angka — 8 cek sebelum masuk SPSS, dengan contoh file — sore Senin
 - [ ] Pola hari mulai sewa dari data Techpora (Senin–Minggu) dan hubungannya dengan tanggal gajian/akhir pekan: kapan memesan agar unit pasti ada, tanpa janji stok — pagi Selasa
 - [ ] Berapa lama sebenarnya sewa mingguan dipakai? Bandingkan durasi pesanan mingguan Techpora dengan 7 hari penuh dan cara menyesuaikan jam kembali — data agregat — sore Minggu
-- [ ] Sitasi dan daftar pustaka berantakan setelah revisi dosen: cek silang kutipan di teks vs daftar pustaka dengan tabel 3 kolom, cara mendeteksi sumber yatim, dan uji 10 menit sebelum cetak jilid — langkah demi langkah — sore Jumat
+- [x] Sitasi dan daftar pustaka berantakan setelah revisi dosen: cek silang kutipan di teks vs daftar pustaka dengan tabel 3 kolom, cara mendeteksi sumber yatim, dan uji 10 menit sebelum cetak jilid — langkah demi langkah — sore Jumat (terbit sore Jumat 25 Des 2026: sitasi-yatim-cek-silang-daftar-pustaka-skripsi; tabel 3 kolom + cari nama-tahun + hitung 45 sumber ≈ 85 menit + cek akhir di PDF)
 - [ ] Cetak jilid skripsi di Bandung dari laptop pinjaman/sewaan: cek PDF 8 poin (font tertanam, margin jilid, halaman kosong), hitung lembar dan waktu cetak dari uji 5 halaman — pagi Jumat
 - [ ] Printer sewaan kehabisan tinta di tengah cetak: cara membaca level tangki, isi ulang tanpa tumpah, dan uji nozzle sesudahnya — troubleshooting 8 langkah — sore Rabu
 - [ ] Proyektor sewaan: cek 10 menit saat unit tiba (fokus, keystone, port HDMI, kipas, lampu) dan foto kondisi awal — lembar serah terima siap salin — pagi Rabu (giliran proyektor)
@@ -116,3 +116,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Ganti HP dan pindah autentikator 2FA: hitung jumlah akun penting, urutan pindah, dan kode cadangan yang dicetak sebelum HP lama dijual — daftar 10 akun — sore Kamis
 - [ ] Surat lamaran dan CV beda versi per perusahaan: tabel pelacak kirim (tanggal, versi CV, kontak, status) dan jadwal tindak lanjut H+3/H+7 dari satu lembar — templat — pagi Jumat
 - [ ] Unggah foto KTP dan ijazah ke portal lowongan: apa yang boleh disensor, cara memberi tanda air "untuk lamaran PT-X", dan cara menghapus metadata lokasi foto HP — checklist keamanan data — sore Jumat
+- [ ] Lampiran skripsi (kuesioner, transkrip, tabel besar) membengkak: cara memberi nomor lampiran, merujuknya dari bab, dan memeriksa tidak ada lampiran yatim sebelum jilid — checklist — sore Jumat
+- [ ] Pindah komputer di tengah penulisan skripsi (laptop lama ke laptop sewaan): cek font, gaya Word, dan pustaka Mendeley/Zotero tidak berubah — uji buka 10 menit dengan 5 titik periksa — pagi Kamis

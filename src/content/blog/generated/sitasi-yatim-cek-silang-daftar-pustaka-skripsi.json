@@ -1,0 +1,83 @@
+{
+  "slug": "sitasi-yatim-cek-silang-daftar-pustaka-skripsi",
+  "title": "Kutipan Ada, Daftar Pustaka Hilang? Cek Silang Skripsi",
+  "description": "Cocokkan kutipan di teks dengan daftar pustaka skripsi memakai tabel tiga kolom dan fitur cari Word. Ada contoh hitung waktu 45 sumber dan cek akhir di PDF.",
+  "category": "Mahasiswa",
+  "date": "2026-12-25",
+  "readMinutes": 7,
+  "intro": "Cara paling cepat mengecek rujukan skripsi: catat setiap kutipan di teks ke tabel tiga kolom (kutipan, lokasi, status di daftar pustaka), cari nama dan tahunnya dengan fitur cari, lalu baca daftar pustaka dari atas dan tandai entri yang sudah terpakai. Kutipan tanpa entri berarti harus dilengkapi, entri tanpa kutipan berarti dihapus atau dikutip. Untuk 45 sumber, contoh hitungan di bawah menunjukkan pekerjaannya sekitar satu sore, jauh lebih singkat daripada membaca ulang seluruh naskah.",
+  "sections": [
+    {
+      "h": "Dua Salah yang Paling Sering Dicoret di Bagian Rujukan",
+      "p": "Saat dosen membaca daftar pustaka, ada dua jenis salah yang gampang terlihat. Pertama, kutipan di teks tidak punya pasangan di daftar pustaka: kamu menulis (Rahman, 2019) di Bab 2, tetapi tidak ada entri Rahman 2019 di bagian akhir. Kedua, kebalikannya: ada entri di daftar pustaka yang tidak pernah dikutip di naskah. Dalam panduan ini kedua kasus itu disebut kutipan yatim dan pustaka menganggur; istilah itu buatan kami untuk memudahkan, bukan istilah baku. Keduanya muncul karena naskah skripsi ditulis berbulan-bulan, direvisi berkali-kali, dan paragraf dipindah atau dihapus tanpa menyentuh daftar di belakang. Ketidakcocokan tahun dan ejaan nama penulis juga sering ikut terbawa. Kabar baiknya, pemeriksaannya mekanis. Kamu tidak perlu paham isi setiap sumber ulang, cukup mencocokkan nama dan tahun di dua tempat dengan tabel kecil dan fitur cari. Pekerjaannya membosankan tetapi pasti selesai, dan lebih baik dikerjakan sendiri sebelum dosen yang menemukannya."
+    },
+    {
+      "h": "Tabel Tiga Kolom untuk Mencocokkan Teks dan Daftar",
+      "p": "Buat tabel di lembar terpisah, jangan di dalam naskah. Kolom pertama berisi kutipan persis seperti tertulis di teks, misalnya Rahman 2019. Kolom kedua berisi lokasinya: bab dan halaman, atau cukup nomor halaman jika naskahmu belum bersusun rapi. Kolom ketiga berisi status di daftar pustaka dengan tiga pilihan: cocok, beda tahun atau ejaan, dan tidak ada. Satu baris mewakili satu sumber, bukan satu kemunculan, sehingga sumber yang dikutip sepuluh kali cukup ditulis sekali dengan lokasi pertamanya. Setelah semua kutipan di teks tercatat, balik arah: baca daftar pustaka dari atas ke bawah dan beri tanda pada setiap entri yang sudah ada di tabel. Entri yang tidak tertandai adalah pustaka menganggur. Baris berstatus tidak ada adalah kutipan yatim. Dengan tiga kolom itu, hasil kerjamu juga bisa dikirim ke dosen sebagai bukti bahwa rujukan sudah diperiksa, tanpa perlu menjelaskan panjang lebar lewat pesan singkat."
+    },
+    {
+      "h": "Memakai Fitur Cari Supaya Tidak Membaca Ulang Seluruh Naskah",
+      "p": "Jangan membaca ulang seratus halaman hanya untuk mencari kutipan. Di Word, tekan Ctrl+F di Windows atau Cmd+F di Mac untuk membuka pencarian dokumen, lalu ketik nama belakang penulis diikuti tahun, misalnya Rahman, 2019. Hasil pencarian menunjukkan berapa kali pola itu muncul dan di halaman mana. Jika kutipan itu ada di teks tetapi pencarian nama di bagian daftar pustaka tidak menemukan apa pun, catat sebagai tidak ada. Jika hanya satu hasil dan letaknya di daftar pustaka, sumber itu menganggur. Cara ini bergantung pada ejaan yang konsisten, sehingga hasil kosong bisa berarti salah ketik, bukan sumbernya hilang. Karena itu, kalau pencarian nama lengkap tidak ketemu, coba lagi dengan nama belakang saja, atau dengan tahun saja. Pola kutipan tiap kampus berbeda, ada yang memakai nama dan tahun dalam kurung, ada yang memakai angka. Untuk gaya angka, urutan di teks harus sama dengan nomor di daftar, dan cara pencocokan yang sama tetap bisa dipakai."
+    },
+    {
+      "h": "Hitung Waktunya: Contoh 45 Sumber",
+      "p": "Supaya pekerjaan ini bisa dijadwalkan, hitung dengan rumus sederhana: jumlah sumber dikali menit per sumber, ditambah sekitar seperlima untuk memperbaiki temuan. Ini hanya contoh hitungan, bukan data pengguna. Misalkan skripsimu memuat 45 sumber unik. Ukur dulu lima sumber pertama dengan stopwatch di HP, dan anggaplah rata-rata satu setengah menit per sumber. Maka 45 dikali 1,5 menit sama dengan 67,5 menit, atau sekitar 70 menit. Tambahan seperlimanya, sekitar 14 menit, untuk memperbaiki entri sehingga totalnya sekitar 85 menit. Itu cukup untuk satu sore, tidak perlu begadang. Kalau angka ukuranmu ternyata tiga menit per sumber karena banyak ejaan yang janggal, kalikan ulang dan pindahkan pekerjaan ke dua sesi. Menghitung dulu juga mencegah kebiasaan menunda dengan alasan pekerjaannya terasa tak berujung. Begitu angka total ada, tentukan hari dan jam mulainya, lalu masukkan ke kalender HP sebagai satu blok tetap."
+    },
+    {
+      "h": "Pola Salah yang Layak Dicurigai Lebih Dulu",
+      "p": "Dalam praktik, beberapa pola layak dicek paling awal. Tahun yang berbeda antara teks dan daftar, misalnya 2019 di teks tetapi 2018 di daftar, biasanya muncul saat kamu mengganti ke edisi atau versi yang lebih baru. Ejaan nama penulis asing sering berbeda karena diketik dari ingatan. Untuk sumber dengan tiga penulis atau lebih, periksa apakah gaya et al. di teks sudah sesuai pedoman kampusmu, karena aturan jumlah penulis bisa berbeda. Kutipan sekunder, yaitu mengutip penulis A yang dikutip di buku penulis B, harus mengikuti format yang diminta kampus. Dua karya penulis yang sama di tahun yang sama biasanya perlu pembeda huruf, seperti 2020a dan 2020b, dan huruf itu harus ada di dua tempat. Terakhir, periksa urutan abjad daftar pustaka, karena entri baru yang ditambahkan belakangan sering tertinggal di bagian paling bawah. Semua pola ini bisa kamu ceklis satu per satu tanpa perlu membuka ulang sumber aslinya."
+    },
+    {
+      "h": "Aplikasi Referensi Membantu, tetapi Tidak Menggantikan Pengecekan",
+      "p": "Mendeley, Zotero, dan fitur sitasi bawaan Word memang mengurangi salah ketik, karena kutipan dan daftar dibangun dari satu sumber data. Namun ada celah yang tetap harus dicek. Entri yang diimpor dari situs jurnal kadang membawa nama penulis dengan huruf kapital atau urutan yang tidak sesuai gaya kampus. Entri yang kamu ketik manual di sebagian bab dan memakai aplikasi di bab lain akan membuat dua sistem hidup berdampingan. Kutipan yang diketik tangan tidak ikut diperbarui ketika entri diubah. Bila naskah dikerjakan di dua laptop, versi pustaka yang berbeda bisa membuat daftar di satu berkas tidak sama dengan berkas lain. Jadi, setelah aplikasi memperbarui daftar, tetap jalankan pemeriksaan tabel tiga kolom di atas, setidaknya untuk sumber yang diketik manual. Panduan pemakaian aplikasi itu sendiri tersedia di perpustakaan kampus, sehingga yang perlu kamu tambahkan adalah kebiasaan memeriksa hasil akhirnya, bukan sekadar mempercayai tombol perbarui."
+    },
+    {
+      "h": "Putaran Terakhir Sebelum Cetak atau Kirim PDF",
+      "p": "Lakukan pemeriksaan ini pada versi yang akan dicetak jilid atau dikirim, bukan pada berkas kerja. Ekspor dulu naskah ke PDF, lalu buka PDF itu dan pakai pencarian untuk tiga hal. Pertama, cari kata Gambar atau Tabel yang bertulis kesalahan referensi, karena rujukan silang yang rusak kadang menampilkan teks galat saat diekspor. Kedua, cari lima nama penulis yang paling sering muncul dan pastikan ejaannya konsisten dengan daftar pustaka. Ketiga, buka halaman daftar pustaka dan periksa apakah entri panjang terpotong di batas halaman atau terbaca utuh. Setelah itu simpan dua salinan: berkas Word dan PDF dengan tanggal di nama berkas. Jika kampusmu meminta pengumpulan melalui sistem unggah, pastikan ukuran berkas masih dalam batas yang diminta. Pemeriksaan di PDF penting karena itulah versi yang benar-benar dilihat dosen, dan perbedaan tampilan antar komputer bisa membuat nomor halaman atau potongan entri bergeser tanpa kamu sadari."
+    },
+    {
+      "h": "Kalau Laptop Bermasalah di Tengah Pengecekan",
+      "p": "Pengecekan rujukan sering dikerjakan di hari-hari terakhir, tepat ketika laptop tua mulai lambat membuka naskah panjang. Langkah pertama tetap menyelamatkan berkas: salin naskah dan tabel pemeriksaanmu ke flashdisk atau penyimpanan daring, dan nama berkasnya sertakan tanggal. Jika laptop harus diperbaiki beberapa hari, sewa laptop untuk skripsi bisa menjadi jembatan, asalkan kamu membawa berkas Word, PDF, dan berkas pustaka dari aplikasi referensi. Tarif resmi Techpora untuk HP 14s adalah Rp79.000 per hari, Rp450.000 per minggu, dan Rp1.400.000 per bulan. Dengan hitungan sederhana, enam hari harian berarti 6 dikali Rp79.000 sama dengan Rp474.000, sehingga paket mingguan lebih murah bila masa pakaimu mencapai enam hari. Rincian lengkap bisa dilihat di daftar harga resmi, termasuk pilihan unit lain. Bila cukup satu sore, sewa harian mungkin sudah memadai, dan kalau tidak, pilih paket yang pas dengan tanggal pengumpulanmu."
+    },
+    {
+      "h": "Pertanyaan yang Sering Muncul",
+      "p": "Apakah semua sumber di daftar pustaka harus dikutip di teks? Aturan umum di banyak kampus menyatakan daftar pustaka hanya memuat sumber yang dikutip, tetapi sebagian program studi memakai istilah bibliografi untuk bacaan tambahan, jadi ikuti buku pedoman fakultasmu. Bagaimana jika sumbernya ternyata tidak bisa ditemukan lagi? Cari ulang lewat judul di pangkalan data kampus atau di perpustakaan, dan bila tetap tidak ketemu, tanyakan ke dosen pembimbing apakah kutipan itu perlu diganti dengan sumber lain. Apakah satu tabel sudah cukup untuk skripsi kelompok? Ya, asalkan satu orang menjadi pemegang berkas induk dan yang lain mengirim entri baru lewat pesan atau lembar bersama. Berapa kali sebaiknya pengecekan dilakukan? Minimal dua kali: setelah revisi besar terakhir, dan sehari sebelum cetak atau kirim. Jika jumlah revisi masih banyak, lakukan pengecekan ringan setiap akhir bab agar tumpukan pekerjaan di akhir tidak terasa berat."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Skripsi Bermasalah Saat Tenggat Dekat?",
+    "body": "Kirim tanggal pengumpulan dan lama waktu yang kamu butuhkan lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya butuh laptop untuk menyelesaikan skripsi. Tanggal mulai: ... Perkiraan lama pakai: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-laptop-skripsi",
+    "internalLabel": "Lihat sewa laptop untuk skripsi"
+  },
+  "related": [
+    "format-skripsi-word-daftar-isi-nomor-halaman",
+    "revisi-skripsi-komentar-dosen-tabel-pelacak",
+    "backup-file-skripsi-aturan-3-2-1"
+  ],
+  "keywords": [
+    "cek daftar pustaka skripsi",
+    "kutipan tidak ada di daftar pustaka",
+    "cara mencocokkan sitasi dan daftar pustaka",
+    "daftar pustaka tidak sesuai kutipan",
+    "revisi daftar pustaka skripsi"
+  ],
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "sewa laptop untuk skripsi",
+      "to": "/sewa-laptop-skripsi"
+    },
+    {
+      "section": 7,
+      "anchor": "daftar harga resmi",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 7,
+      "anchor": "sewa harian",
+      "to": "/sewa-laptop-harian-jakarta"
+    }
+  ]
+}
