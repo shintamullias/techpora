@@ -85,7 +85,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Ekspor file cetak dari laptop pinjaman: font hilang, teks dikonversi ke kurva, tepi lebihan, dan cek hasil PDF 10 poin sebelum dikirim ke percetakan — sore Kamis
 - [ ] Lupa kata sandi akun Microsoft atau PIN Windows di laptop pribadi H-1 tenggat: jalur pemulihan resmi, apa yang menghapus data, dan cara kerja sementara — troubleshooting — sore Kamis
 - [x] Sebelum laptop masuk servis: catat recovery key, cabut akun, dan foto kondisi unit — lembar serah terima 1 halaman siap salin — sore Kamis (terbit sore Kamis 24 Des 2026: lembar-serah-terima-laptop-masuk-servis; 5 blok lembar + rujukan Microsoft/Apple + hitung sewa pengganti 10 & 14 hari dari tarif resmi)
-- [ ] Foto dokumen pakai HP jadi PDF rapi untuk lamaran kerja: atur cahaya, luruskan, gabung halaman, dan cek ukuran sebelum kirim surel — langkah 10 menit — pagi Jumat
+- [x] Foto dokumen pakai HP jadi PDF rapi untuk lamaran kerja: atur cahaya, luruskan, gabung halaman, dan cek ukuran sebelum kirim surel — langkah 10 menit — pagi Jumat (terbit 25 Des 2026: sewa-laptop-tes-kerja-online-pdf-lamaran-hp; folder 5 PDF + rumus ukuran mentah + 8 langkah foto + hitung sewa harian vs mingguan)
 - [ ] Seleksi kerja BUMN/swasta dengan tes online bersama: uji kecepatan unggah dan jeda koneksi dari hitungan ukuran soal, plus rencana bila listrik padam — sore Jumat
 - [ ] Rekaman jawaban video asinkron (HireVue-style) di psikotes: atur batas waktu menjawab, latar, dan cara uji kirim ulang bila unggahan macet — checklist H-1 — sore Jumat
 - [ ] Sertifikat dan ijazah digital dari kampus: cara memeriksa keaslian, mengunduh ulang, dan menyimpan salinan aman sebelum dipakai melamar — langkah demi langkah — pagi Jumat
@@ -114,3 +114,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Render video panjang di MacBook Air tanpa kipas vs Pro berkipas: uji sederhana 10 menit untuk melihat penurunan kecepatan karena panas, dan cara menjadwalkan render per sesi — pagi Kamis
 - [ ] Pasang ulang laptop setelah servis atau instal ulang: urutan 12 langkah (pembaruan, driver, akun, aplikasi berlisensi, cadangan otomatis) dan cara menguji 15 menit sebelum dipakai kerja — checklist — sore Kamis
 - [ ] Ganti HP dan pindah autentikator 2FA: hitung jumlah akun penting, urutan pindah, dan kode cadangan yang dicetak sebelum HP lama dijual — daftar 10 akun — sore Kamis
+- [ ] Surat lamaran dan CV beda versi per perusahaan: tabel pelacak kirim (tanggal, versi CV, kontak, status) dan jadwal tindak lanjut H+3/H+7 dari satu lembar — templat — pagi Jumat
+- [ ] Unggah foto KTP dan ijazah ke portal lowongan: apa yang boleh disensor, cara memberi tanda air "untuk lamaran PT-X", dan cara menghapus metadata lokasi foto HP — checklist keamanan data — sore Jumat
