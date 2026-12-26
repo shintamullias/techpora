@@ -211,12 +211,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
     },
     {
-      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
-      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     },
     {
-      "slug": "tugas-besar-kelompok-bandung-gabung-file",
-      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
     }
   ],
   "sewa-laptop-bogor": [
@@ -237,12 +237,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
     },
     {
-      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
-      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     },
     {
-      "slug": "tugas-besar-kelompok-bandung-gabung-file",
-      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
+      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
     }
   ],
   "sewa-laptop-bandung": [
@@ -267,14 +267,18 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Dekat Stasiun Bandung: Rencana Ambil Unit"
     },
     {
-      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
-      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     }
   ],
   "sewa-laptop-jogja": [
     {
       "slug": "sewa-laptop-jogja-kerja-remote-hitung-durasi",
       "title": "Sewa Laptop Jogja untuk Kerja Remote: Hitung Durasinya"
+    },
+    {
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     },
     {
       "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
@@ -291,10 +295,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "tugas-besar-kelompok-bandung-gabung-file",
       "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
-    },
-    {
-      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
-      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
     }
   ],
   "sewa-laptop-rawamangun": [
@@ -319,8 +319,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Terdekat: Jam Ambil dari 225 Pesanan Techpora"
     },
     {
-      "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
-      "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     }
   ],
   "sewa-laptop-pulogadung": [
@@ -351,6 +351,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
   ],
   "sewa-laptop-cempaka-putih": [
     {
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
+    },
+    {
       "slug": "bimbingan-online-dari-kos-jogja-uji-15-menit",
       "title": "Bimbingan Online dari Kos di Jogja: Uji 15 Menit Dulu"
     },
@@ -369,10 +373,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "laptop-libur-semester-dibawa-pulang-atau-ditinggal",
       "title": "Libur Semester: Laptop Dibawa Pulang atau Ditinggal di Kos?"
-    },
-    {
-      "slug": "sewa-laptop-mahasiswa-saat-laptop-diservis",
-      "title": "Sewa Laptop Mahasiswa Jakarta Saat Laptop Diservis"
     }
   ],
   "sewa-laptop-matraman": [
@@ -571,16 +571,16 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk WFH & Kerja Remote di Jakarta"
     },
     {
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
+    },
+    {
       "slug": "sewa-laptop-senin-jumat-3-minggu",
       "title": "Kerja Senin–Jumat, Perlu Sewa Laptop Jakarta Bulanan?"
     },
     {
       "slug": "resign-pisahkan-data-laptop-kantor-h7",
       "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
-    },
-    {
-      "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
-      "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
     }
   ],
   "sewa-laptop-jakarta-pribadi": [
