@@ -671,6 +671,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Presentasi Gagal Teknis? 8 Skenario dan Rencana B-nya"
     },
     {
+      "slug": "lembar-rundown-operator-acara-cue-slide-audio",
+      "title": "Lembar Rundown Operator Acara: 5 Kolom, Satu Halaman"
+    },
+    {
       "slug": "proyektor-no-signal-ganti-satu-hal-sekali",
       "title": "Proyektor No Signal: Ganti Satu Hal, Bukan Lima Sekaligus"
     },
@@ -681,10 +685,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
-    },
-    {
-      "slug": "macbook-ke-proyektor-mirror-atau-extend",
-      "title": "MacBook ke Proyektor: Mirror atau Extend? Cek 7 Langkah"
     }
   ]
 };

@@ -93,7 +93,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Acara kantor malam hari dengan proyektor di ruang terbuka atau lobi: hitung jarak, tinggi tumpuan, dan cadangan listrik — sketsa denah dan uji 15 menit saat senja — sore Sabtu
 - [ ] Undian doorprize dan pembagian kelompok acak dari satu laptop: templat Excel/Google Sheets tanpa rumus rumit, cara membekukan hasil undian agar tidak berubah, dan cadangan bila file terkunci — pagi Sabtu (giliran event)
 - [ ] Layar proyektor darurat: seprai, dinding, atau layar tripod — uji kontras dan kerataan 10 menit, cara meregangkan kain tanpa kerut, dan cat dinding yang cocok — sore Rabu
-- [ ] Operator acara RT/gereja/masjid: lembar rundown 1 halaman dengan kolom cue slide, audio, dan cadangan, plus cara serah operator saat bergantian — sore Sabtu
+- [x] Operator acara RT/gereja/masjid: lembar rundown 1 halaman dengan kolom cue slide, audio, dan cadangan, plus cara serah operator saat bergantian — sore Sabtu (terbit sore Sabtu 26 Des 2026: lembar-rundown-operator-acara-cue-slide-audio; 5 kolom + contoh syukuran 2 jam + rumus penyangga 27 menit + naskah serah-terima + hitung paket Rp279.000/Rp358.000)
 - [ ] Sewa laptop untuk libur panjang Januari–Maret 2027: peta tanggal merah dan cuti bersama (cek SKB 3 Menteri 2027) vs titik impas harian–mingguan–bulanan per unit resmi — kalender hitung — pagi Minggu
 - [ ] Salah hitung jam kembali: 5 situasi umum (telat 2 jam, macet di tol, kereta terlambat, kantor tutup, unit dititip orang lain) dan kalimat WhatsApp yang tepat untuk memberi kabar lebih awal — panduan — pagi Minggu
 - [ ] Pelanggan UMKM hampers butuh stiker segel dan label halal/komposisi: uji tahan gesek dan basah dari hasil cetak tinta, plus aturan umum label pangan kemasan (cek BPOM/BPJPH) — sore Rabu
@@ -121,3 +121,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Pindah komputer di tengah penulisan skripsi (laptop lama ke laptop sewaan): cek font, gaya Word, dan pustaka Mendeley/Zotero tidak berubah — uji buka 10 menit dengan 5 titik periksa — pagi Kamis
 - [ ] Panitia wisuda/syukuran lulusan di Jogja: pembagian laptop per peran (registrasi, slide, dokumentasi), cadangan, dan hitungan tarif harian vs mingguan dari jadwal rundown — pagi Sabtu (giliran Jogja/event)
 - [ ] Pindahan kos di Jogja saat libur semester: bawa laptop sewaan atau kembalikan dulu? Hitung jam serah terima 24 jam, pengemasan aman di motor/kereta, dan lembar foto kondisi unit — pagi Sabtu (giliran Jogja)
+- [ ] MC dan operator tidak sinkron: kode isyarat tangan dan kata sandi pendek (mis. "lanjut", "tahan", "hitam") untuk acara tanpa headset, plus uji 3 menit sebelum buka acara — sore Sabtu
+- [ ] Proyektor di ruang aula siang hari dengan tirai tipis: ukur terang ruang dengan lembar uji teks 3 ukuran huruf dari baris belakang dan tentukan tirai mana yang ditutup — sore Rabu

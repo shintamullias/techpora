@@ -1,0 +1,79 @@
+{
+  "slug": "lembar-rundown-operator-acara-cue-slide-audio",
+  "title": "Lembar Rundown Operator Acara: 5 Kolom, Satu Halaman",
+  "description": "Operator slide acara RT atau syukuran tak perlu bingung: susun lembar rundown 5 kolom (cue, layar, audio, cadangan), hitung waktu cadangan, dan uji 15 menit",
+  "category": "Event",
+  "date": "2026-12-26",
+  "readMinutes": 7,
+  "intro": "Operator acara paling sering salah karena tidak tahu isyarat berikutnya, bukan karena alatnya rusak. Artikel ini memberi templat lembar rundown satu halaman dengan lima kolom (jam, isyarat, layar, audio, cadangan), contoh acara syukuran 2 jam, rumus waktu cadangan, naskah serah-terima operator, dan uji 15 menit sebelum tamu datang.",
+  "sections": [
+    {
+      "h": "Operator Tidak Gagal karena Alat, tetapi karena Tidak Tahu Apa Berikutnya",
+      "p": "Di acara RT, syukuran, ibadah, atau pelatihan kecil, operator slide biasanya relawan yang dipanggil dua jam sebelumnya. Alatnya sudah ada, tetapi tidak ada yang memberi tahu kapan slide berganti, siapa memberi isyarat, dan apa yang dilakukan bila laptop macet. Akibatnya gambar terlambat satu lagu, layar masih menampilkan judul acara saat sambutan selesai, atau operator terpaksa bertanya keras-keras kepada MC. Satu lembar rundown khusus operator memecahkan sebagian besar masalah itu. Lembar ini berbeda dari rundown panitia yang hanya memuat jam dan nama acara: isinya adalah isyarat (cue), apa yang tampil di layar, apa yang terdengar, dan apa yang dilakukan bila gagal. Bagian berikut menyajikan susunan lima kolom, contoh yang bisa disalin, hitungan waktu cadangan, naskah serah-terima operator, dan kesalahan yang paling sering terjadi."
+    },
+    {
+      "h": "Lima Kolom yang Dipakai Operator, Bukan Sepuluh",
+      "p": "Rundown panitia umumnya penuh nama pengisi dan keterangan, padahal operator hanya perlu lima kolom. Kolom pertama, jam rencana, berfungsi sebagai patokan kasar, bukan perintah. Kolom kedua, isyarat (cue), berisi kalimat atau kejadian yang memicu perpindahan, misalnya 'MC mengucapkan: mari kita sambut' atau 'pembicara menutup map'. Kolom ketiga, layar, menulis apa yang harus tampil: nomor slide, judul video, atau layar hitam. Kolom keempat, audio, menulis sumber suara: mikrofon, laptop, atau tidak ada. Kolom kelima, cadangan, menulis langkah bila bagian itu gagal. Tambahkan satu kolom opsional untuk nama penanggung jawab bagian, tetapi jangan lebih. Cetak lembar ini di satu halaman A4 dengan huruf cukup besar agar terbaca di bawah lampu redup. Kolom isyarat paling penting, karena operator yang hanya melihat jam akan salah sedikit demi sedikit, sedangkan operator yang menunggu isyarat jelas akan tetap tepat meski acara molor."
+    },
+    {
+      "h": "Contoh Lembar untuk Acara Syukuran 2 Jam",
+      "p": "Berikut contoh, bukan acara nyata, untuk syukuran pukul 19.00 sampai 21.00. Baris satu: 18.30, tamu datang, layar menampilkan slide judul, audio musik pelan dari laptop, cadangan: foto statis bila musik bermasalah. Baris dua: 19.00, MC membuka, layar tetap judul, audio mikrofon MC, cadangan: MC bicara tanpa mikrofon sambil operator menukar baterai. Baris tiga: 19.10, doa dan sambutan, layar hitam agar perhatian tertuju ke pembicara, audio mikrofon. Baris empat: 19.25, tayangan foto kenangan, layar slide 2 sampai 30, audio lagu dari laptop, cadangan: foto diganti PDF di flashdisk. Baris lima: 20.00, makan malam, layar menampilkan kuis atau daftar menu, audio musik pelan. Baris enam: 20.40, ucapan penutup, layar slide terima kasih. Enam baris dengan lima kolom sudah cukup untuk mengatur seluruh acara, dan kamu bisa menambah baris untuk acara yang lebih panjang tanpa mengubah susunan."
+    },
+    {
+      "h": "Hitung Waktu Cadangan dengan Rumus Sederhana",
+      "p": "Acara jarang selesai tepat waktu, jadi lembar operator perlu memuat penyangga. Rumus yang mudah: jumlahkan durasi tiap bagian, lalu tambahkan sekitar 10 persen untuk keterlambatan, dan tambahan lima menit untuk setiap perpindahan yang melibatkan video atau pergantian laptop. Contoh hitungan: acara 120 menit dengan 14 isyarat. Sepuluh persen dari 120 adalah 12 menit. Bila ada tiga perpindahan video, tambahkan 3 kali 5 menit, yaitu 15 menit. Total penyangga 27 menit, sehingga jam selesai yang aman adalah 147 menit setelah mulai, bukan 120. Angka 10 persen dan lima menit adalah asumsi kasar untuk contoh ini; sesuaikan dengan pengalaman acaramu sendiri. Hitungan ini berguna saat berbicara dengan pengurus gedung atau musala: ia menjawab pertanyaan 'sampai jam berapa kami memakai ruangan' dengan angka, bukan firasat. Tulis jam selesai aman itu di bagian atas lembar, lalu beri tahu MC agar ia tidak menjanjikan jam pulang yang mustahil."
+    },
+    {
+      "h": "Susun Slide Mengikuti Lembar, Bukan Sebaliknya",
+      "p": "Banyak operator memulai dari file slide yang sudah jadi lalu mencocokkan rundown, padahal sebaiknya urutannya dibalik. Setelah lembar selesai, bangun satu file presentasi dengan slide yang diberi nomor sesuai baris lembar, misalnya slide 1 untuk baris satu, slide 2 untuk baris tiga. Beri satu slide pemisah hitam di antara bagian agar layar tidak tiba-tiba menampilkan isi bagian berikutnya. Gunakan huruf yang sama di semua slide, minimal 32 poin untuk teks pendek, dan hindari latar bergambar yang mengganggu keterbacaan. Di PowerPoint, mengetik nomor slide lalu menekan Enter saat tayangan berjalan akan melompat ke slide itu, sehingga operator tidak perlu mengklik berkali-kali bila acara berubah urutan. Tombol B atau titik membuat layar hitam sementara, dan W membuatnya putih; kedua pintasan ini berguna saat pembicara mengganti topik. Simpan salinan PDF dari file yang sama di flashdisk dan di HP, supaya ada jalan keluar bila aplikasi presentasi menolak terbuka."
+    },
+    {
+      "h": "Serah-Terima Operator: Tiga Kalimat yang Wajib Diucapkan",
+      "p": "Acara panjang sering membuat operator bergantian, dan di situlah gambar sering salah. Saat bergantian, operator lama dan baru berdiri berdampingan selama satu bagian penuh, bukan berpindah di tengah kalimat. Operator lama mengucapkan tiga kalimat: 'Kita sekarang di baris sekian, layar menampilkan ini', 'Isyarat berikutnya adalah ini, dan itu memicu slide sekian', serta 'Bila gagal, lakukan ini dari kolom cadangan'. Operator baru mengulang ketiganya dengan suaranya sendiri sebelum menyentuh laptop. Setelah itu operator lama menggeser kursi, bukan mengambil kembali laptop sambil berbicara. Cara ini memerlukan sekitar satu menit dan menghilangkan sebagian besar kesalahan perpindahan. Tuliskan juga kata sandi laptop dan lokasi pengisi daya pada pojok lembar agar operator baru tidak harus bertanya kepada panitia di tengah acara. Jangan lupa mematikan notifikasi sebelum bergantian, karena pesan pribadi yang muncul pada layar besar bisa jadi cerita yang diingat lebih lama daripada acaranya."
+    },
+    {
+      "h": "Kesalahan Umum dan Cara Mengujinya dalam 15 Menit",
+      "p": "Beberapa kesalahan berulang di acara kecil: layar laptop berada dalam mode duplikat sehingga catatan operator ikut terlihat penonton, pemutar video mencari file di folder yang tidak ikut dibawa, volume laptop menyala saat pembicara memakai mikrofon sehingga terdengar gaung, dan baterai laptop turun karena pengisi daya terlepas. Lakukan uji 15 menit sebelum tamu datang. Menit 0 sampai 3: sambungkan proyektor dan tekan Windows dan P untuk memilih mode, lalu periksa apakah Presenter View tampil di laptop saja. Menit 3 sampai 7: jalankan satu video dan satu lagu dari awal sampai bunyi mengalir lewat pengeras suara. Menit 7 sampai 11: loncat ke slide acak dengan mengetik nomornya. Menit 11 sampai 15: cabut pengisi daya sebentar untuk memastikan baterai bekerja, lalu pasang kembali. Catat hasil di bagian bawah lembar. Bila ada satu saja uji yang gagal, pindahkan baris itu ke kolom cadangan dan beri tahu MC."
+    },
+    {
+      "h": "Perangkat Cadangan: Kapan Menyewa dan Berapa Biayanya",
+      "p": "Lembar rundown mengurangi kegagalan manusia, tetapi tidak menggantikan perangkat yang rusak. Bila acara pentingnya satu malam saja, menyewa untuk sehari sering lebih masuk akal daripada meminjam laptop dan proyektor yang belum tentu cocok. Berdasarkan daftar Techpora, HP 14s harian Rp79.000 dan proyektor Epson EB-E600 3500 lumens Rp200.000, sehingga satu paket sehari Rp279.000. Memakai ViewSonic SP3 Rp150.000 sebagai pengganti proyektor, totalnya Rp229.000. Menambah satu laptop cadangan seharga Rp79.000 membuat paket dengan Epson menjadi Rp358.000. Itu hitungan sederhana tanpa biaya antar; biaya antar mengikuti jarak, dan ketersediaan unit dikonfirmasi lewat WhatsApp. Laptop kedua tidak harus dipasang ke proyektor; cukup dibuka dengan file yang sama dan diletakkan di dekat operator, sehingga bila laptop utama macet, pergantian memakan waktu detik, bukan menit. Untuk acara yang mengharuskan kejelasan, selisih ratusan ribu rupiah itu biasanya lebih murah daripada menunda acara."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh Laptop dan Proyektor untuk Acara Sehari?",
+    "body": "Kirim tanggal acara, jumlah tamu, dan lokasi lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak. Ketersediaan dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa laptop dan proyektor untuk acara sehari. Tanggal: ... Jumlah tamu: ... Lokasi: ... Perlu laptop cadangan: ya/tidak",
+    "internalPath": "/sewa-laptop-harian-jakarta",
+    "internalLabel": "Lihat sewa laptop harian Jakarta"
+  },
+  "related": [
+    "rencana-b-presentasi-8-kegagalan-teknis",
+    "jarak-proyektor-ke-layar-sewa-jakarta",
+    "nobar-tahun-baru-proyektor-halaman-jam-mulai"
+  ],
+  "keywords": [
+    "rundown operator acara",
+    "cue sheet slide acara",
+    "operator proyektor acara RT",
+    "sewa laptop dan proyektor acara",
+    "checklist operator slide"
+  ],
+  "contextLinks": [
+    {
+      "section": 8,
+      "anchor": "HP 14s harian Rp79.000",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 8,
+      "anchor": "proyektor Epson EB-E600",
+      "to": "/sewa-proyektor-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "Presenter View",
+      "to": "/sewa-laptop-event-jakarta"
+    }
+  ]
+}
