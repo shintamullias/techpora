@@ -21,7 +21,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Pekerja kontrak 3 bulan: sewa bulanan vs kredit laptop — hitungan total biaya jujur — pagi Selasa
 
 ## Data Techpora (hitung dari Supabase, agregat & anonim)
-- [ ] Kapan orang paling banyak menyewa laptop? Pola hari & jam ambil dari data pesanan Techpora — sore Minggu
+- [x] Kapan orang paling banyak menyewa laptop? Pola hari & jam ambil dari data pesanan Techpora — sore Minggu (terbit sore Minggu 27 Des 2026: hari-paling-ramai-sewa-laptop-data-231-pesanan; pola hari mulai 231 pesanan + 86% tercatat hari yang sama + hitung paket mingguan HP 14s/ThinkPad)
 - [x] Harian atau bulanan? Durasi sewa yang paling sering dipilih pelanggan Techpora dan alasannya — pagi Selasa (terbit 8 Des 2026: 104-pesanan-lama-sewa-laptop-harian; tanpa klaim alasan karena tidak tercatat)
 - [ ] Unit apa yang paling sering disewa mahasiswa vs pekerja? (kategori, bukan nama) — pagi Jumat
 
@@ -125,3 +125,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Proyektor di ruang aula siang hari dengan tirai tipis: ukur terang ruang dengan lembar uji teks 3 ukuran huruf dari baris belakang dan tentukan tirai mana yang ditutup — sore Rabu
 - [ ] Sewa laptop untuk ujian akhir semester genap dan libur Lebaran 2027 di Jakarta Timur: peta tanggal UAS vs 6–15 Maret, jam serah terima dekat kampus Rawamangun, dan hitung hari kosong bila UAS bergeser — kalender hitung — pagi Senin
 - [ ] Tarif bulanan vs mingguan berulang untuk proyek 5 minggu: hitung 1 bulanan + 1 mingguan + sisa harian vs 5 mingguan per unit resmi, dengan tabel titik impas hari ke-28 sampai ke-35 — pagi Selasa
+- [ ] Pesan mendadak hari yang sama: daftar 6 info yang membuat konfirmasi sewa laptop cukup satu balasan WhatsApp, plus pesan siap salin untuk 3 situasi (sidang, rapat, acara) — sore Kamis
+- [ ] Pola lama sewa per hari mulai dari data Techpora: apakah pesanan akhir pekan lebih pendek dari pesanan awal pekan? Hitung durasi per hari mulai dan cara memilih jam kembali — pagi Selasa
