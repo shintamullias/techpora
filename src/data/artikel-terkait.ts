@@ -75,8 +75,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
     },
     {
-      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
-      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
+      "slug": "sewa-laptop-jakarta-timur-data-ambil-atau-antar-230-pesanan",
+      "title": "9 dari 10 Penyewa Datang ke Toko? Sewa Laptop Jakarta Timur"
     }
   ],
   "sewa-laptop-jakarta-barat": [
@@ -381,6 +381,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Murah untuk Mahasiswa Rawamangun (UNJ & Sekitar)"
     },
     {
+      "slug": "sewa-laptop-jakarta-timur-data-ambil-atau-antar-230-pesanan",
+      "title": "9 dari 10 Penyewa Datang ke Toko? Sewa Laptop Jakarta Timur"
+    },
+    {
       "slug": "sewa-laptop-jakarta-timur-naik-lrt",
       "title": "Naik LRT demi Sewa Laptop Jakarta Timur? Awas Jam 20.00"
     },
@@ -395,10 +399,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-harian-jakarta-timur-per-kawasan",
       "title": "Sewa Laptop Harian Jakarta Timur: Panduan per Kawasan"
-    },
-    {
-      "slug": "sewa-laptop-jakarta-timur-ambil-atau-antar",
-      "title": "Sewa Laptop Jakarta Timur: Ambil Sendiri atau Diantar?"
     }
   ],
   "sewa-laptop-event-jakarta": [
