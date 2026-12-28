@@ -1,0 +1,73 @@
+{
+  "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+  "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek",
+  "description": "Pilih laptop semester genap per jurusan: salin syarat minimum dan rekomendasi aplikasi, isi lembar 4 kolom, cocokkan dengan spesifikasi unit, lalu uji seminggu.",
+  "category": "Mahasiswa",
+  "date": "2026-12-28",
+  "readMinutes": 6,
+  "intro": "Laptop untuk jurusan apa pun paling aman dipilih dari persyaratan sistem aplikasi yang wajib dipakai, bukan dari nama merek. Salin angka minimum dan rekomendasi dari halaman resmi tiap aplikasi, tulis di lembar empat kolom, lalu cocokkan dengan spesifikasi laptop yang kamu incar. Contohnya AutoCAD 2026 mencantumkan RAM 8 GB sebagai basic dan 32 GB sebagai rekomendasi, jarak yang besar. Di bawah ini langkahnya, termasuk cara menguji seminggu sebelum memutuskan.",
+  "sections": [
+    {
+      "h": "Mulai dari Aplikasi Wajib, Bukan dari Merek",
+      "p": "Pertanyaan \"laptop apa yang cocok untuk jurusan saya?\" sering dijawab dengan nama merek atau angka harga. Padahal yang menentukan laptop cukup atau tidak adalah aplikasi yang dipakai dosen untuk tugas dan ujian, karena tiap aplikasi punya halaman persyaratan sistem resmi dari pembuatnya. Langkah pertama sederhana: tanyakan ke dosen, kakak tingkat, atau lihat RPS mata kuliah semester genap, lalu tulis tiga sampai lima aplikasi yang benar-benar wajib. Pisahkan dari aplikasi yang hanya \"disarankan\" atau yang bisa diganti versi gratis berbasis web. Dengan daftar pendek itu, kamu tidak lagi membandingkan puluhan laptop, melainkan mencocokkan satu lembar catatan dengan beberapa kemungkinan unit. Kalau jurusanmu belum jelas aplikasinya, tunda keputusan sampai minggu pertama kuliah selesai; banyak mata kuliah baru menyebut perangkat lunaknya di pertemuan pertama."
+    },
+    {
+      "h": "Basic dan Recommended: Dua Kolom yang Sering Terlewat",
+      "p": "Hampir semua halaman persyaratan sistem punya dua tingkat: minimum atau \"basic\", dan yang direkomendasikan. Minimum berarti aplikasi bisa dipasang dan dibuka, bukan berarti nyaman dipakai mengerjakan tugas. Direkomendasikan adalah kondisi yang dianggap pembuatnya layak untuk kerja sehari-hari. Kesalahan paling umum adalah membaca angka minimum lalu merasa aman, padahal tugas yang dikerjakan di kelas biasanya lebih berat dari berkas contoh pembuat aplikasi. Cara membacanya: tulis dua angka itu berdampingan, lalu tandai mana yang kamu butuhkan. Untuk tugas ringan dengan berkas kecil, mendekati minimum bisa cukup. Untuk proyek besar seperti gambar kerja berlapis atau gambar beresolusi tinggi, patokannya angka rekomendasi. Perhatikan juga baris lain selain RAM, yaitu ruang disk, resolusi layar, dan kartu grafis, karena satu baris yang tidak terpenuhi sudah cukup membuat aplikasi tersendat."
+    },
+    {
+      "h": "Contoh Nyata: Angka Persyaratan AutoCAD 2026",
+      "p": "Sebagai contoh baca, ringkasan persyaratan sistem AutoCAD 2026 mencantumkan memori \"Basic: 8 GB\" dan \"Recommended: 32 GB\", ruang disk 10,0 GB dengan saran memakai SSD, serta resolusi layar konvensional 1920 × 1080. Perhatikan jaraknya: angka minimum dan rekomendasi terpaut empat kali lipat. Artinya laptop berRAM 8 GB mungkin bisa membuka AutoCAD untuk gambar sederhana, tetapi belum tentu nyaman untuk gambar kerja bangunan bertingkat dengan banyak lapisan. Angka ini hanya contoh cara membaca, dan versi aplikasi kampusmu bisa berbeda, jadi buka halaman resmi Autodesk untuk versi yang kamu pakai dan salin angkanya sendiri. Ulangi kebiasaan yang sama untuk aplikasi lain, seperti Adobe Photoshop atau Android Studio: buka halaman resmi, salin kolom minimum dan rekomendasi, lalu masukkan ke lembar pencocokan di bagian berikutnya. Jangan percaya angka dari kolom komentar atau video yang tidak menyebut versi."
+    },
+    {
+      "h": "Peta Jurusan ke Aplikasi: Contoh, Bukan Aturan Kampus",
+      "p": "Di bawah ini contoh pemetaan kasar untuk membantumu bertanya, bukan daftar resmi kampus mana pun. Akuntansi dan manajemen biasanya berkutat dengan lembar kerja, aplikasi akuntansi, dan dokumen PDF, sehingga bebannya ringan sampai sedang, kecuali berkas Excel-nya sangat besar. Hukum dan ilmu sosial dominan di pengolah kata, pembaca PDF, aplikasi sitasi, dan banyak tab peramban terbuka; di sini yang terasa adalah memori saat belasan tab menyala, bukan prosesor. Teknik sipil, arsitektur, dan mesin sering memakai perangkat gambar teknik atau simulasi yang bebannya naik cepat. Desain komunikasi visual memakai aplikasi gambar dan tata letak dengan berkas berukuran besar. Informatika memakai editor kode, mesin virtual, atau emulator yang menelan memori. Tulis jurusanmu, lalu isi aplikasi sebenarnya dari silabus, karena dua kampus bisa memilih perangkat lunak yang berbeda untuk jurusan yang sama."
+    },
+    {
+      "h": "Lembar Pencocokan Empat Kolom",
+      "p": "Buat tabel dengan empat kolom di kertas atau catatan ponsel. Kolom satu: nama aplikasi beserta versi yang diminta dosen. Kolom dua: angka minimum dari halaman resmi, mencakup RAM, ruang disk, dan resolusi layar. Kolom tiga: angka rekomendasi dari halaman yang sama. Kolom empat: ukuran berkas tugas terbesar yang pernah atau akan kamu kerjakan, yang bisa kamu lihat dari berkas contoh atau tugas semester lalu. Setelah terisi, beri tanda centang pada baris yang terlampaui oleh laptop incaran, lalu tanda silang pada yang tidak. Aturannya: tiga aplikasi wajib harus lolos minimal di kolom dua, dan aplikasi yang paling sering dipakai sebaiknya mendekati kolom tiga. Kalau ada satu baris silang pada aplikasi wajib, jangan dibujuk oleh diskon. Cari opsi lain atau pakai laboratorium kampus untuk bagian yang berat, dan simpan lembar ini sebagai bukti saat bertanya ke penjual maupun penyedia sewa."
+    },
+    {
+      "h": "Empat Tingkat Unit Techpora dan Batasnya",
+      "p": "Untuk mencocokkan lembar tadi dengan unit sewa, ini spesifikasi laptop Techpora yang tercatat di situs: HP 14s dengan AMD A9, RAM 8 GB, SSD 512 GB plus HDD 1 TB; ThinkPad, VivoBook, dan RedmiBook 15 dengan Core i3, RAM 8 GB, SSD 256 GB; Acer Aspire 5 dengan Core i5, RAM 8 GB, SSD 256 GB; serta MacBook Air M1 dan MacBook Pro M1 dengan RAM 8 GB dan SSD 256 GB. Perhatikan bahwa semuanya berRAM 8 GB. Jadi bila aplikasi wajibmu merekomendasikan 16 GB atau 32 GB, jujur saja: unit sewa bukan jawaban untuk proyek terberatmu, dan lebih baik memakai laboratorium kampus atau komputer berspesifikasi lebih tinggi. Untuk pekerjaan dokumen, sitasi, rapat daring, dan lembar kerja berukuran wajar, spesifikasi ini lazim dipakai. Tanyakan lewat WhatsApp bila ragu, sebutkan aplikasi dan versinya."
+    },
+    {
+      "h": "Uji Seminggu Sebelum Memutuskan: Hitung Biayanya",
+      "p": "Cara yang jarang dipakai adalah menguji dulu sebelum membeli. Pasang aplikasi wajib di laptop pinjaman atau sewaan selama seminggu pertama kuliah, kerjakan tugas pertama, lalu catat apakah ada yang tersendat. Hitungannya memakai tarif resmi di situs: HP 14s harian Rp79.000, sehingga 7 hari harian menjadi 7 × Rp79.000 = Rp553.000, sedangkan paket mingguan Rp450.000, selisih Rp103.000 lebih murah. Bila uji berhasil dan kamu lanjut sebulan, paket bulanan HP 14s Rp1.400.000; sedangkan empat paket mingguan berturut-turut menjadi 4 × Rp450.000 = Rp1.800.000, yaitu Rp400.000 lebih mahal dari bulanan. Dengan begitu kamu tahu kapan berganti paket. Tarif unit lain, seperti ThinkPad atau Acer Aspire 5, ada di halaman harga. Hasil uji ini juga membantumu memutuskan apakah perlu membeli laptop dengan RAM lebih besar, atau cukup menyewa saat semester padat."
+    },
+    {
+      "h": "Jadwal Minggu Pertama Semester Genap",
+      "p": "Kalender akademik berbeda tiap kampus, jadi cek jadwal kuliah semester genap di portal kampusmu dan jangan mengandalkan tanggal teman. Dari tanggal kuliah pertama, mundurlah begini. Tiga hari sebelumnya: kumpulkan daftar aplikasi dari RPS atau grup angkatan, lalu isi lembar pencocokan. Dua hari sebelumnya: unduh aplikasi dari sumber resmi kampus atau pembuatnya, aktifkan lisensi mahasiswa bila tersedia, dan tes buka satu berkas contoh. Satu hari sebelumnya: cadangkan berkas penting, cek baterai dan pengisi daya, serta uji koneksi Wi-Fi kampus. Hari pertama: catat aplikasi tambahan yang disebut dosen. Hari ketiga sampai ketujuh: kerjakan tugas pertama sebagai ujian beban nyata. Kalau ada yang tersendat, tulis aplikasinya, tindakan yang sedang dilakukan, dan pesan galat yang muncul, lalu tentukan: tambah kapasitas, ganti unit, atau pindah pekerjaan berat ke laboratorium."
+    }
+  ],
+  "cta": {
+    "heading": "Mau Uji Aplikasi Kuliahmu Seminggu Dulu?",
+    "body": "Kirim daftar aplikasi dan versinya lewat WhatsApp 0821-7798-4041 untuk menanyakan unit yang tersedia dan paket yang pas dengan jadwal kuliahmu.",
+    "waMessage": "Halo Techpora, saya mahasiswa jurusan [isi jurusan] dan ingin menguji laptop seminggu. Aplikasi wajib saya:",
+    "internalPath": "/sewa-laptop-mahasiswa-jakarta",
+    "internalLabel": "Lihat sewa laptop untuk mahasiswa"
+  },
+  "related": [
+    "ram-8gb-atau-16gb-untuk-laptop-kerja-kuliah",
+    "persiapan-laptop-semester-genap-h-14",
+    "baca-kode-prosesor-laptop-i3-i5-i7"
+  ],
+  "keywords": "laptop sesuai jurusan kuliah, spesifikasi laptop semester genap, cara membaca persyaratan sistem aplikasi, laptop untuk mahasiswa teknik desain akuntansi, RAM 8GB cukup untuk kuliah",
+  "contextLinks": [
+    {
+      "section": 6,
+      "anchor": "daftar harga sewa laptop",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 7,
+      "anchor": "sewa laptop harian Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "sewa laptop bulanan",
+      "to": "/sewa-laptop-jakarta-bulanan"
+    }
+  ]
+}

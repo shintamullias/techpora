@@ -29,7 +29,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Checklist laptop & printer untuk usaha hampers/PO Lebaran 2027 — sore Minggu (terbit 20 Des 2026: hampers-lebaran-2027-hitung-cetak-label-kartu; jadwal mundur dari 8 Maret + rumus lembar + uji 5 lembar + hitung sewa Epson L3210)
 - [x] Nobar & acara RT pakai proyektor: lumens, layar, dan jarak yang pas — sore Rabu (terbit pagi Rabu 9 Des 2026: jarak-proyektor-ke-layar-sewa-jakarta; fokus jarak & ukuran layar)
 - [ ] Persiapan perangkat untuk pameran di JIExpo/ICE BSD: booth interaktif, laptop, layar — pagi Sabtu
-- [ ] Awal semester genap: laptop apa yang cukup untuk tiap jurusan (teknik, desain, akuntansi, hukum) — sore Senin
+- [x] Awal semester genap: laptop apa yang cukup untuk tiap jurusan (teknik, desain, akuntansi, hukum) — sore Senin (terbit sore Senin 28 Des 2026: laptop-sesuai-jurusan-baca-syarat-aplikasi; lembar 4 kolom syarat aplikasi + contoh AutoCAD 2026 8 GB vs 32 GB + hitung uji seminggu HP 14s Rp553.000 vs Rp450.000)
 - [ ] Laptop lama tidak kuat aplikasi terbaru: tanda-tanda dan kapan lebih hemat sewa sementara — sore Kamis
 
 ## Lokal (Bandung/Jogja/Jakarta Timur — hanya fakta terverifikasi)
@@ -130,3 +130,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [x] Data Techpora: cara terima sewa laptop Jakarta Timur, 210 dari 230 pesanan ambil sendiri, 20 antar-jemput — pagi Senin (terbit 28 Des 2026: sewa-laptop-jakarta-timur-data-ambil-atau-antar-230-pesanan; data jarak antar 18 pesanan + mitos vs fakta + rumus waktu 3 baris + kartu keputusan 4 pertanyaan)
 - [ ] Pesanan tanpa antar di Techpora: berapa menit rata-rata kunjungan serah terima di toko dan apa yang bisa disiapkan agar lebih singkat (dokumen, jam, metode bayar) — hanya pola kualitatif tanpa data pribadi — pagi Senin
 - [ ] Kantor di Cakung atau Kawasan Industri Pulogadung menunjuk satu penerima unit untuk 2–3 laptop mingguan: lembar serah terima, jam tanda tangan, dan aturan pengganti bila penerima cuti — pagi Senin
+- [ ] Lisensi mahasiswa gratis (Microsoft 365, Adobe, JetBrains, Autodesk): cara memeriksa hak lisensi dari email kampus sebelum pasang aplikasi di laptop pinjaman, dan cara mencabut lisensi saat unit dikembalikan — checklist — sore Kamis
+- [ ] Lembar uji beban 20 menit untuk laptop yang baru diterima: buka tiga aplikasi wajib, tiga puluh tab, dan rapat video bersamaan sambil mencatat suhu, kipas, dan kecepatan — templat catatan siap salin — sore Senin

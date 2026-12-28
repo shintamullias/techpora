@@ -211,12 +211,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
     },
     {
-      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
-      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     },
     {
-      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
-      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     }
   ],
   "sewa-laptop-bogor": [
@@ -237,12 +237,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Sidang Skripsi di Jakarta"
     },
     {
-      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
-      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     },
     {
-      "slug": "sewa-laptop-jogja-presentasi-kelompok-gantian",
-      "title": "Sewa Laptop Jogja Patungan Lima Anggota, Berapa Per Orang?"
+      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
+      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     }
   ],
   "sewa-laptop-bandung": [
@@ -267,8 +267,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Dekat Stasiun Bandung: Rencana Ambil Unit"
     },
     {
-      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
-      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     }
   ],
   "sewa-laptop-jogja": [
@@ -293,8 +293,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Libur Semester: Laptop Dibawa Pulang atau Ditinggal di Kos?"
     },
     {
-      "slug": "tugas-besar-kelompok-bandung-gabung-file",
-      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     }
   ],
   "sewa-laptop-rawamangun": [
@@ -319,8 +319,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Terdekat: Jam Ambil dari 225 Pesanan Techpora"
     },
     {
-      "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
-      "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     }
   ],
   "sewa-laptop-pulogadung": [
@@ -351,6 +351,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
   ],
   "sewa-laptop-cempaka-putih": [
     {
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
+    },
+    {
       "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
       "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     },
@@ -369,10 +373,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-untuk-skripsi-cek-syarat-software",
       "title": "Sewa Laptop untuk Skripsi: Cek Syarat SPSS sampai NVivo"
-    },
-    {
-      "slug": "laptop-libur-semester-dibawa-pulang-atau-ditinggal",
-      "title": "Libur Semester: Laptop Dibawa Pulang atau Ditinggal di Kos?"
     }
   ],
   "sewa-laptop-matraman": [
@@ -523,12 +523,12 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Tugas Akhir & Skripsi Jakarta"
     },
     {
-      "slug": "tugas-besar-kelompok-bandung-gabung-file",
-      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
+      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
+      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     },
     {
-      "slug": "susunan-slide-sidang-skripsi",
-      "title": "Menyusun PPT Sidang Skripsi 15 Menit dalam 12 Slide"
+      "slug": "tugas-besar-kelompok-bandung-gabung-file",
+      "title": "Tugas Besar Kelompok di Bandung: Gabung File Tanpa Kacau"
     }
   ],
   "sewa-laptop-harian-jakarta": [
