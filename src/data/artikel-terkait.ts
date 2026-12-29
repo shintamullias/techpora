@@ -571,16 +571,16 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk WFH & Kerja Remote di Jakarta"
     },
     {
+      "slug": "proyek-5-minggu-sewa-laptop-jakarta-bulanan-atau-mingguan",
+      "title": "Proyek 35 Hari: Sewa Laptop Jakarta Bulanan Tambah Harian"
+    },
+    {
       "slug": "sewa-laptop-jogja-libur-semester-hitung-hari",
       "title": "Hitung Hari Libur UGM, Lalu Pilih Paket Sewa Laptop Jogja"
     },
     {
       "slug": "sewa-laptop-senin-jumat-3-minggu",
       "title": "Kerja Senin–Jumat, Perlu Sewa Laptop Jakarta Bulanan?"
-    },
-    {
-      "slug": "resign-pisahkan-data-laptop-kantor-h7",
-      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
     }
   ],
   "sewa-laptop-jakarta-pribadi": [
