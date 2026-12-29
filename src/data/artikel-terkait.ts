@@ -29,6 +29,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
   ],
   "sewa-laptop-jakarta-selatan": [
     {
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
+    },
+    {
       "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
       "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     },
@@ -47,10 +51,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-kantor-stock-opname",
       "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
-    },
-    {
-      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
-      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     }
   ],
   "sewa-laptop-jakarta-timur": [
@@ -89,6 +89,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
     },
     {
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
+    },
+    {
       "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
       "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     },
@@ -99,10 +103,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "resign-pisahkan-data-laptop-kantor-h7",
       "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
-    },
-    {
-      "slug": "rental-laptop-jakarta-timur-kantor-sementara",
-      "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
     }
   ],
   "sewa-laptop-jakarta-utara": [
@@ -121,6 +121,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     },
     {
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
+    },
+    {
       "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
       "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     },
@@ -135,14 +139,14 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "rental-laptop-jakarta-timur-kantor-sementara",
       "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
-    },
-    {
-      "slug": "sewa-laptop-kantor-stock-opname",
-      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
     }
   ],
   "sewa-laptop-tangerang": [
     {
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
+    },
+    {
       "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
       "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     },
@@ -161,14 +165,14 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-kantor-stock-opname",
       "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
-    },
-    {
-      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
-      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     }
   ],
   "sewa-laptop-bekasi": [
     {
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
+    },
+    {
       "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
       "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     },
@@ -187,10 +191,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-kantor-stock-opname",
       "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
-    },
-    {
-      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
-      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     }
   ],
   "sewa-laptop-depok": [
@@ -293,8 +293,8 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Libur Semester: Laptop Dibawa Pulang atau Ditinggal di Kos?"
     },
     {
-      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
-      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
     }
   ],
   "sewa-laptop-rawamangun": [
@@ -485,6 +485,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop untuk Perusahaan & Kantor Jakarta"
     },
     {
+      "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+      "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor"
+    },
+    {
       "slug": "sewa-laptop-pulogadung-izin-gerbang-kantor",
       "title": "Sewa Laptop Pulogadung ke Kantor: Urus Izin Gerbang Dulu"
     },
@@ -499,10 +503,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "rental-laptop-jakarta-timur-kantor-sementara",
       "title": "Rental Laptop Jakarta Timur untuk Kantor Sementara"
-    },
-    {
-      "slug": "sewa-laptop-kantor-stock-opname",
-      "title": "Sewa Laptop Kantor untuk Stock Opname: Hitung per Tim"
     }
   ],
   "sewa-laptop-mahasiswa-jakarta": [

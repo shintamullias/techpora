@@ -1,0 +1,73 @@
+{
+  "slug": "workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor",
+  "title": "Workation Jogja Seminggu: Setup Kerja Tanpa Laptop Kantor",
+  "description": "Kerja remote seminggu di Jogja tanpa bawa laptop kantor: hitung biaya 7 hari, pilih unit, uji kuota hotspot 30 menit, dan checklist keluar akun.",
+  "category": "Lokasi",
+  "readMinutes": 6,
+  "date": "2026-12-29",
+  "intro": "Workation di Jogja seminggu tanpa laptop kantor aman dijalani bila tiga lapis siap: laptop yang bisa dipakai sejak hari pertama, akses kerja lewat peramban tanpa menyimpan berkas di perangkat, dan internet cadangan yang sudah diuji. Panduan ini menghitung biaya tujuh hari dari tarif resmi, membantu memilih unit, dan memberi jadwal H-3 sampai hari terakhir.",
+  "sections": [
+    {
+      "h": "Jawaban Singkat: Tiga Lapis yang Harus Ada Sebelum Berangkat",
+      "p": "Kerja remote seminggu di Jogja tanpa membawa laptop kantor hanya butuh tiga lapis siap. Lapis pertama, laptop yang bisa dipakai sejak jam pertama kamu tiba, entah milik sendiri, pinjaman, atau sewaan. Lapis kedua, akses ke pekerjaan lewat peramban atau aplikasi kantor, bukan lewat file yang tersimpan di komputer. Lapis ketiga, internet cadangan, karena rapat video yang putus di tengah jalan lebih merugikan daripada ongkos sewa seminggu. Jika salah satu lapis kosong, kamu akan menghabiskan hari pertama untuk mencari jalan keluar, padahal kantor tetap mengharapkan kamu muncul di rapat pagi. Artikel ini memakai bingkai pekerja yang menginap di sekitar Prawirotaman, Condongcatur, atau dekat kampus UGM dan UNY, lalu menuntunmu lewat hitungan biaya tujuh hari, pilihan unit, pengaturan akun, dan uji 30 menit di hari pertama. Contoh angka semuanya dihitung dari tarif resmi Techpora."
+    },
+    {
+      "h": "Mengapa Laptop Kantor Sebaiknya Tidak Ikut Naik Kereta",
+      "p": "Ada tiga alasan umum orang memilih tidak membawa laptop kantor saat bekerja dari kota lain. Pertama, kebijakan: sebagian kantor tidak mengizinkan perangkat perusahaan dibawa keluar kota tanpa izin. Kedua, risiko: laptop yang tertinggal di bagasi, tertukar, atau terkena tumpahan kopi di kafe berarti urusan dengan tim IT dan kemungkinan penggantian biaya. Ketiga, beban: tas yang lebih ringan membuat perjalanan lebih nyaman, terutama bila kamu juga membawa pakaian untuk seminggu. Meski begitu, tanyakan dulu ke atasan atau tim IT apakah kamu boleh bekerja memakai perangkat selain milik kantor. Sebagian perusahaan hanya mengizinkan akses lewat VPN atau desktop virtual, sebagian lain melarang sama sekali. Jangan menyewa laptop sebelum jawabannya jelas, karena unit sewaan akan sia-sia bila kebijakan kantor tidak mengizinkannya. Tulis jawaban itu, termasuk aplikasi yang boleh dibuka, supaya bisa kamu tunjukkan bila ada yang bertanya."
+    },
+    {
+      "h": "Kerja Tanpa Menyimpan Data Kantor di Laptop Sementara",
+      "p": "Aturan praktisnya sederhana: anggap laptop sementara sebagai jendela, bukan lemari. Buka surel, dokumen bersama, dan alat kerja lewat peramban, simpan berkas hanya di penyimpanan awan kantor, dan jangan mengaktifkan simpan kata sandi di peramban. Gunakan profil tamu atau jendela penyamaran untuk sesi kerja, lalu keluar dari semua akun saat berhenti. Siapkan juga daftar delapan hal sebelum mengembalikan unit: keluar dari surel, keluar dari aplikasi obrolan, cabut akun dari pengaturan sistem, hapus unduhan, kosongkan tempat sampah, hapus riwayat peramban, cabut perangkat dari autentikasi dua langkah, dan periksa tidak ada berkas bernama \"final\" tertinggal di desktop. Bila kantormu mewajibkan VPN, tanyakan apakah klien VPN boleh dipasang di perangkat non-kantor, karena itu keputusan IT, bukan keputusan penyedia sewa. Untuk pekerjaan yang menyentuh data pelanggan, tanyakan juga apakah rekaman layar atau tangkapan layar diperbolehkan."
+    },
+    {
+      "h": "Hitungan Biaya 7 Hari: Harian atau Mingguan",
+      "p": "Berikut hitungan dari tarif resmi. HP 14s: tujuh hari harian Rp79.000 × 7 = Rp553.000, paket mingguan Rp450.000, selisih Rp103.000. ThinkPad: Rp100.000 × 7 = Rp700.000 melawan Rp650.000, selisih Rp50.000. ASUS VivoBook: Rp135.000 × 7 = Rp945.000 melawan Rp850.000, selisih Rp95.000. MacBook Air M1: Rp250.000 × 7 = Rp1.750.000 melawan Rp1.500.000, selisih Rp250.000. Titik impasnya jatuh di hari keenam atau ketujuh: untuk HP 14s, lima hari harian masih Rp395.000 sehingga lebih murah, tetapi enam hari menjadi Rp474.000 dan mingguan sudah unggul. Karena itu, bila kamu hanya bekerja lima hari di Jogja, pesan harian. Bila menginap tujuh hari termasuk akhir pekan, mingguan hampir selalu lebih hemat. Asumsi hitungan ini: paket mingguan untuk tujuh hari berturut-turut dan ongkos antar tidak dihitung; konfirmasi jam terima dan kembali lewat WhatsApp sebelum memesan."
+    },
+    {
+      "h": "Memilih Unit Sesuai Jenis Pekerjaan",
+      "p": "Pilih unit dari pekerjaan paling berat dalam seminggu, bukan dari rata-rata. HP 14s berspesifikasi AMD A9, RAM 8GB, SSD 512GB ditambah HDD 1TB, cukup untuk surel, spreadsheet, dokumen, dan rapat video dengan satu atau dua jendela terbuka. ThinkPad dan VivoBook sama-sama i3 dengan RAM 8GB dan SSD 256GB; keduanya masuk akal bila kamu menginginkan keyboard yang nyaman untuk mengetik laporan panjang. Acer Aspire 5 berprosesor i5 lebih cocok bila ada spreadsheet besar. Bila pekerjaanmu desain atau penyuntingan video, halaman layanan Jogja menyebut MacBook Air M1 sebagai unit favorit kreator, dengan RAM 8GB dan SSD 256GB. Tulis kebutuhanmu dalam satu kalimat, misalnya \"rapat video empat jam dan spreadsheet 30 ribu baris\", lalu minta rekomendasi. Jangan memilih unit termurah bila kamu akan membuka rapat video, dokumen, dan puluhan tab sekaligus sepanjang hari."
+    },
+    {
+      "h": "Internet Tiga Lapis dan Uji Kuota 30 Menit",
+      "p": "Wi-Fi penginapan adalah lapis pertama, hotspot HP lapis kedua, dan tempat kerja cadangan lapis ketiga, misalnya kafe atau ruang kerja bersama di sekitar Prawirotaman atau Condongcatur. Periksa jam buka dan ketersediaan colokan sebelum menjadikannya andalan. Untuk lapis kedua, ukur sendiri, jangan menebak: sambungkan laptop ke hotspot, jalankan rapat video selama 30 menit seperti biasa, lalu lihat penggunaan data di pengaturan HP. Kalikan dua untuk mendapat kebutuhan per jam, lalu kalikan jumlah jam rapat per hari dan jumlah hari. Contoh hitungan (bukan data nyata): bila 30 menit memakai 0,4 GB, satu jam 0,8 GB, empat jam rapat per hari selama lima hari berarti 16 GB. Lakukan uji ini pada hari pertama, saat masih ada waktu mengganti paket data. Matikan kamera di rapat yang tidak mewajibkannya dan turunkan kualitas video bila kuota menipis."
+    },
+    {
+      "h": "Jadwal H-3 sampai Hari Terakhir",
+      "p": "Susun jadwal mundur supaya tidak ada yang mepet. H-3: pastikan kebijakan kantor, tentukan unit, dan kirim pesanan lewat WhatsApp beserta lokasi penginapan di Jogja serta jam yang kamu perlukan. H-1: kirim daftar aplikasi yang kamu butuhkan, misalnya peramban, aplikasi rapat, dan pembaca PDF, lalu siapkan pengisi daya, headset, serta kabel. Hari pertama: terima unit, foto kondisinya, nyalakan, uji pengisi daya, uji kamera dan mikrofon, lalu jalankan uji hotspot 30 menit sebelum rapat pertama. Hari kedua sampai keenam: pakai seperti biasa, simpan berkas hanya di penyimpanan kantor, dan catat bila ada gangguan sehingga bisa dilaporkan segera. Hari terakhir: jalankan daftar delapan hal tadi, kemasi unit bersama kelengkapannya, lalu sepakati jam kembali supaya hitungan 24 jam tidak terlewat. Seluruh jadwal ini bisa dikerjakan dalam sepuluh menit per hari."
+    },
+    {
+      "h": "Kesalahan Umum dan Pertanyaan yang Sering Muncul",
+      "p": "Kesalahan paling sering adalah menunda uji internet sampai menit sebelum rapat, disusul lupa membawa pengisi daya cadangan, dan menyimpan berkas kerja di desktop laptop sementara. Kesalahan lain: memesan harian untuk tujuh hari padahal mingguan lebih murah, atau sebaliknya memesan mingguan untuk lima hari kerja. Pertanyaan umum: apakah boleh menginstal aplikasi? Tanyakan lebih dulu, dan hapus bila selesai. Bagaimana jika rapat mendadak pindah ke jam lain? Hitungan 24 jam tetap perlu disepakati, jadi kabari lebih awal bila jam kembali bergeser. Bagaimana jika unit bermasalah di hari ketiga? Laporkan lewat WhatsApp dengan foto layar atau video singkat, bukan menunggu sampai hari terakhir. Terakhir, jangan mengandalkan satu lapis saja. Pekerja yang tampak tenang di rapat adalah mereka yang sudah punya jalan keluar untuk laptop, kuota, dan tempat kerja sebelum masalah muncul."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Siap untuk Seminggu Kerja di Jogja",
+    "body": "Kirim tanggal tiba, lokasi penginapan di Jogja, dan jenis pekerjaan lewat WhatsApp 0821-7798-4041. Minta total sewa dan ongkos antar sebelum memesan.",
+    "waMessage": "Halo Techpora, saya akan kerja remote seminggu di Jogja dan butuh laptop sewaan. Tanggal tiba, lokasi penginapan, dan jenis pekerjaan saya:",
+    "internalPath": "/sewa-laptop-jogja",
+    "internalLabel": "Lihat sewa laptop Jogja"
+  },
+  "related": [
+    "bimbingan-online-dari-kos-jogja-uji-15-menit",
+    "wfa-nataru-hitung-kuota-rapat-laptop",
+    "sewa-laptop-jogja-libur-semester-hitung-hari"
+  ],
+  "keywords": "workation jogja, kerja remote di jogja, sewa laptop jogja mingguan, kerja tanpa laptop kantor, sewa laptop untuk wfa",
+  "contextLinks": [
+    {
+      "section": 3,
+      "anchor": "Daftar harga resmi sewa laptop",
+      "to": "/harga-sewa-laptop"
+    },
+    {
+      "section": 4,
+      "anchor": "Unit dan area layanan sewa laptop Jogja",
+      "to": "/sewa-laptop-jogja"
+    },
+    {
+      "section": 4,
+      "anchor": "Sewa MacBook untuk kerja kreatif",
+      "to": "/sewa-macbook"
+    }
+  ]
+}

@@ -33,7 +33,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Laptop lama tidak kuat aplikasi terbaru: tanda-tanda dan kapan lebih hemat sewa sementara — sore Kamis
 
 ## Lokal (Bandung/Jogja/Jakarta Timur — hanya fakta terverifikasi)
-- [ ] Workation di Jogja: setup kerja remote 1 minggu tanpa bawa laptop kantor — sore Selasa
+- [x] Workation di Jogja: setup kerja remote 1 minggu tanpa bawa laptop kantor — sore Selasa (terbit sore Selasa 29 Des 2026: workation-jogja-seminggu-setup-kerja-tanpa-laptop-kantor; kebijakan kantor + hitung 7 hari + uji kuota hotspot 30 menit + daftar 8 hal sebelum kembali)
 - [ ] Mahasiswa rantau di Bandung: laptop untuk semester pertama, beli atau sewa dulu? — pagi Rabu (giliran Bandung)
 - [ ] Rawamangun–UNJ: titik print, coworking, dan tempat kerja dekat kampus (cek data terbaru) — pagi Senin
 
@@ -134,3 +134,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Lembar uji beban 20 menit untuk laptop yang baru diterima: buka tiga aplikasi wajib, tiga puluh tab, dan rapat video bersamaan sambil mencatat suhu, kipas, dan kecepatan — templat catatan siap salin — sore Senin
 - [ ] Pekerja proyek 6–8 minggu di Jakarta dengan dua laptop untuk dua orang: hitung sewa dua unit bulanan vs satu unit bergantian shift, dan aturan siapa yang menyimpan unit di akhir pekan — hitungan 2 skenario — pagi Selasa
 - [ ] Sewa laptop 10 hari kerja di tengah bulan (mis. cuti panjang Nataru atau masa kontrak pendek): bandingkan 1 mingguan + 3 harian vs 2 mingguan dengan hitungan hari ke-8 sampai ke-14 untuk HP 14s dan ThinkPad — tabel titik impas — pagi Selasa
+- [ ] Laptop sewaan dipakai bergantian di kamar kos bersama: pembagian akun pengguna Windows, jadwal pakai, dan cara memisahkan berkas pribadi dua orang — checklist — sore Selasa (giliran Bandung)
+- [ ] Pindah dari Wi-Fi kos ke hotspot di tengah rapat video: uji transisi 5 menit, pengaturan prioritas jaringan, dan cara mencegah peserta mendengar jeda — troubleshooting — sore Rabu
