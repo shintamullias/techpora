@@ -256,7 +256,7 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     },
     {
       "slug": "sewa-laptop-bandung-seminar-sehari-jadwal-mundur",
-      "title": "Sewa Laptop Bandung Seminar Sehari: Atur dari Jam Tampil"
+      "title": "Jadwal Mundur Sewa Laptop Bandung untuk Seminar Sehari"
     },
     {
       "slug": "revisi-skripsi-komentar-dosen-tabel-pelacak",
@@ -416,7 +416,7 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     },
     {
       "slug": "sewa-laptop-bandung-seminar-sehari-jadwal-mundur",
-      "title": "Sewa Laptop Bandung Seminar Sehari: Atur dari Jam Tampil"
+      "title": "Jadwal Mundur Sewa Laptop Bandung untuk Seminar Sehari"
     },
     {
       "slug": "meja-registrasi-seminar-hitung-antrean",
@@ -671,6 +671,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Presentasi Gagal Teknis? 8 Skenario dan Rencana B-nya"
     },
     {
+      "slug": "proyektor-warna-aneh-berkedip-uji-pola-3-menit",
+      "title": "Proyektor Warna Aneh atau Berkedip? Uji Pola 3 Menit"
+    },
+    {
       "slug": "lembar-rundown-operator-acara-cue-slide-audio",
       "title": "Lembar Rundown Operator Acara: 5 Kolom, Satu Halaman"
     },
@@ -681,10 +685,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "nobar-tahun-baru-proyektor-halaman-jam-mulai",
       "title": "Nobar Malam Tahun Baru di Halaman: Mulai Jam Berapa?"
-    },
-    {
-      "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
-      "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
     }
   ]
 };

@@ -1,0 +1,80 @@
+{
+  "slug": "proyektor-warna-aneh-berkedip-uji-pola-3-menit",
+  "title": "Proyektor Warna Aneh atau Berkedip? Uji Pola 3 Menit",
+  "description": "Gambar proyektor kehijauan, keunguan, atau berkedip? Pakai uji pola enam warna untuk membedakan masalah kabel, pengaturan, atau unit, plus batas aman perbaikan.",
+  "category": "Panduan",
+  "readMinutes": 6,
+  "date": "2026-12-30",
+  "intro": "Kalau gambar proyektor tampil tetapi warnanya kehijauan, keunguan, atau berkedip, jangan langsung menyalahkan lampu. Buat enam slide polos (putih, hitam, merah, hijau, biru, dan gradasi abu), tampilkan satu per satu selama tiga menit, lalu cocokkan hasilnya dengan tabel gejala di bawah. Pola itu memisahkan tiga tersangka: kabel, pengaturan, atau unit proyektor. Langkah perbaikan di sini mengacu pada panduan resmi Epson, dan kami menambahkan batas waktu serta hitungan biaya unit cadangan dari tarif Techpora.",
+  "sections": [
+    {
+      "h": "Warna Aneh Itu Gejala, Bukan Diagnosis",
+      "p": "Beda dengan No Signal, masalah warna dan kedipan terasa lebih membingungkan karena gambarnya ada. Slide terbaca, tetapi wajah peserta tampak kehijauan, latar putih jadi kebiruan, atau layar berdenyut tiap beberapa detik. Dari depan, penyebabnya tampak sama padahal bisa berasal dari tiga tempat berbeda: sambungan kabel yang tidak utuh, pengaturan sinyal atau mode warna yang tidak cocok dengan sumbernya, atau komponen di dalam proyektor. Menebak sambil menekan semua tombol di remote membuat waktu habis tanpa kejelasan. Karena itu urutan kerjanya dibalik: uji dulu dengan pola yang sederhana dan bisa diulang, baca hasilnya, baru ubah satu hal. Panduan ini sengaja ditulis untuk operator acara, dosen, atau panitia yang harus memutuskan dalam hitungan menit, bukan teknisi yang punya waktu seharian."
+    },
+    {
+      "h": "Uji Pola Enam Slide: Buat Sendiri dalam Dua Menit",
+      "p": "Buka PowerPoint atau Google Slides, lalu buat enam slide yang masing-masing berisi satu warna penuh tanpa teks: putih, hitam, merah, hijau, biru, dan satu slide gradasi dari hitam ke putih lewat abu-abu. Simpan sebagai file bernama uji-proyektor di flashdisk dan di cloud, supaya selalu ada saat dibutuhkan. Tampilkan satu per satu dalam mode layar penuh dan perhatikan tiga hal: apakah warna yang tampil memang warna yang diminta, apakah salah satu warna hilang atau pucat, dan apakah gradasinya halus atau berundak-undak. Slide putih juga berguna untuk melihat bercak atau noda; slide hitam menunjukkan seberapa pekat hitamnya. Seluruh uji ini cukup tiga menit. Angka itu saran kerja kami, bukan ketentuan pabrikan, tetapi gunanya jelas: kamu punya bukti yang bisa dibandingkan sebelum dan sesudah tiap perubahan."
+    },
+    {
+      "h": "Membaca Hasil: Tabel Gejala ke Tersangka",
+      "p": "Cocokkan yang kamu lihat dengan pola berikut. Satu warna hilang atau seluruh gambar condong ke satu warna di semua slide: curigai kabel atau konektor, terutama jika kamu memakai VGA, karena sinyal merah, hijau, dan biru berjalan di jalur terpisah. Hitam tampak abu-abu dan putih tampak redup pada sumber HDMI: curigai pengaturan rentang video atau mode warna. Warna benar di sebagian slide tetapi gradasi berundak: curigai pengaturan sinyal atau kualitas kabel. Gambar berdenyut tanpa memandang warna: lihat bagian berkedip di bawah. Bercak yang sama muncul di posisi yang sama pada semua slide, termasuk saat sumber diganti: itu mengarah ke unit, bukan ke kabel atau laptopmu. Tabel ini bukan vonis pasti, tetapi menyempitkan tersangka sebelum kamu menukar apa pun, sehingga percobaan berikutnya terarah."
+    },
+    {
+      "h": "Langkah 1 sampai 3: Kabel, Input Signal, dan Kabel Pendek",
+      "p": "Mulai dari yang termurah. Satu: cabut dan colok ulang kabel di kedua ujung sampai rapat. Epson menyebut langkah ini untuk semua kasus warna menyimpang, dan untuk sambungan non-HDMI menyarankan melepas lalu memasang ulang, atau mencoba kabel lain. Dua: kalau kamu memakai VGA dari komputer dan gambar tampak kemerahan atau keunguan, panduan Epson untuk model EX3260 menyarankan mengatur Input Signal ke Auto, lalu ke RGB bila belum membaik. Untuk sumber komponen seperti pemutar DVD, pengaturan yang disarankan adalah Component. Tiga: ganti kabel dengan yang lebih pendek; Epson juga menyebut kabel lebih pendek sebagai salah satu solusi kalau warna atau kecerahan tidak benar. Setelah tiap langkah, tampilkan lagi slide uji, bukan slide acaramu, supaya perubahan terlihat jelas."
+    },
+    {
+      "h": "Langkah 4 dan 5: Mode Warna, Rentang Video, dan Menu Gambar",
+      "p": "Kalau kabel sudah beres tetapi warna masih terasa salah, buka pengaturan gambar. Epson menyarankan mencoba tombol Color Mode di remote untuk berpindah antar mode warna, lalu menyesuaikan Brightness, Contrast, Tint, dan Color Saturation pada menu Image untuk sumber yang sedang dipakai. Panduan yang sama menyebut pengaturan Video Range atau EDID di menu Signal, jika tersedia, sebagai salah satu penyebab hitam tampak abu-abu atau detail gelap hilang. Menu dan namanya berbeda antar model, jadi baca buku panduan unit yang kamu pegang. Aturan satu perubahan per percobaan tetap berlaku: ubah satu pengaturan, lihat slide uji, catat hasilnya. Kalau setelah mengubah pengaturan keadaannya makin kacau, kembali ke mode awal; sebagian model menyediakan menu reset untuk itu."
+    },
+    {
+      "h": "Berkedip: Tiga Hal yang Disebut Panduan Epson",
+      "p": "Untuk gambar yang berkedip, panduan Epson menyebut tiga langkah berurutan. Pertama, jika layar berkedip hanya saat sinyal video masuk, ganti kabel penghubung antara proyektor dan perangkat sumber. Kedua, jika pengaturan Light Output berada di Low atau Eco, ubah ke High, lalu proyeksikan gambar sekitar dua jam untuk melihat apakah kedipan masih terjadi. Ketiga, lepas semua kabel dari proyektor, pastikan tidak ada sinyal masuk, lalu pakai opsi Reset All Config di menu Reset untuk mengembalikan semua pengaturan. Langkah kedua jelas tidak cocok untuk acara yang dimulai sepuluh menit lagi, jadi anggap ia pekerjaan setelah acara atau saat gladi. Yang bisa dilakukan seketika adalah mengganti kabel dan menukar sumber ke laptop lain: kalau kedipan hilang, masalahnya bukan proyektor."
+    },
+    {
+      "h": "Yang Boleh Dibuka Sendiri dan yang Tidak",
+      "p": "Aturan sederhananya: semua yang ada di luar casing boleh kamu sentuh, semua yang ada di dalamnya tidak. Boleh: kabel, adaptor, port, remote, menu pengaturan, dan penukaran sumber. Tidak: membuka bodi proyektor, mencabut atau mengganti lampu, atau membersihkan bagian optik dengan alat seadanya. Alasannya praktis, bukan hanya aturan sewa: lampu yang baru dimatikan masih panas, bagian dalam unit membawa listrik, dan membongkar tanpa alat serta pengetahuan bisa merusak unit lebih parah dari masalah awalnya. Kalau pola uji menunjuk ke unit, yakni bercak tetap di posisi yang sama pada semua slide, hentikan, matikan unit sesuai prosedur pendinginan, dan hubungi pemilik atau penyedia sewa. Foto layar uji dan catat jam kejadian; informasi itu mempercepat penggantian, apalagi bila kamu sedang menyewa."
+    },
+    {
+      "h": "Jatah Waktu dan Hitung Biaya Unit Cadangan (Contoh)",
+      "p": "Beri dirimu jatah total sepuluh menit: tiga menit uji pola, lima menit untuk lima langkah di atas, dua menit untuk memutuskan. Kalau habis, pindah ke rencana cadangan, entah proyektor kedua, layar monitor besar, atau cetakan slide. Berikut contoh hitungan, bukan kasus nyata: sebuah seminar sehari butuh proyektor pengganti. Dari data tarif Techpora, ViewSonic SP3 harian Rp150.000 dan Epson EB-E600 harian Rp200.000. Karena masing-masing tarif harian, biaya cadangan satu hari adalah angka itu sendiri, belum termasuk biaya antar yang menyesuaikan jarak. Bandingkan dengan biaya mengulang acara atau mengecewakan peserta, lalu putuskan sebelum hari H apakah unit kedua layak dibawa. Untuk gladi, cukup uji pola tadi di ruang yang sama, di jam yang sama dengan acara."
+    }
+  ],
+  "cta": {
+    "heading": "Butuh Proyektor Cadangan untuk Acara Berikutnya?",
+    "body": "Kalau uji pola menunjuk ke unit atau kamu ingin punya cadangan untuk acara penting, tanyakan ketersediaan proyektor Techpora lewat WhatsApp. Sebutkan tanggal, ukuran ruangan, dan jenis sumbernya.",
+    "waMessage": "Halo Techpora, saya mau tanya sewa proyektor untuk acara tanggal [tanggal] di [lokasi]. Sumbernya laptop lewat HDMI. Apakah ada unit tersedia?",
+    "internalPath": "/sewa-proyektor-jakarta",
+    "internalLabel": "Lihat sewa proyektor Jakarta"
+  },
+  "related": [
+    "proyektor-no-signal-ganti-satu-hal-sekali",
+    "cara-menyambung-proyektor-ke-laptop",
+    "sewa-proyektor-jakarta-pilih-unit-sesuai-ruangan"
+  ],
+  "keywords": [
+    "proyektor gambar hijau",
+    "proyektor berkedip",
+    "proyektor warna ungu",
+    "uji pola proyektor",
+    "troubleshooting proyektor",
+    "sewa proyektor jakarta"
+  ],
+  "contextLinks": [
+    {
+      "section": 6,
+      "anchor": "laptop lain",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 8,
+      "anchor": "proyektor pengganti",
+      "to": "/sewa-proyektor-jakarta"
+    },
+    {
+      "section": 8,
+      "anchor": "data tarif Techpora",
+      "to": "/harga-sewa-laptop"
+    }
+  ]
+}

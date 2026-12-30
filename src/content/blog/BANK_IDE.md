@@ -109,7 +109,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Cetak jilid skripsi di Bandung dari laptop pinjaman/sewaan: cek PDF 8 poin (font tertanam, margin jilid, halaman kosong), hitung lembar dan waktu cetak dari uji 5 halaman — pagi Jumat
 - [ ] Printer sewaan kehabisan tinta di tengah cetak: cara membaca level tangki, isi ulang tanpa tumpah, dan uji nozzle sesudahnya — troubleshooting 8 langkah — sore Rabu
 - [ ] Proyektor sewaan: cek 10 menit saat unit tiba (fokus, keystone, port HDMI, kipas, lampu) dan foto kondisi awal — lembar serah terima siap salin — pagi Rabu (giliran proyektor)
-- [ ] Proyektor menampilkan gambar tetapi warna hijau/ungu atau berkedip: bedakan masalah kabel, lampu, dan pengaturan warna dengan uji pola, plus apa yang boleh dibuka sendiri — troubleshooting — sore Rabu
+- [x] Proyektor menampilkan gambar tetapi warna hijau/ungu atau berkedip: bedakan masalah kabel, lampu, dan pengaturan warna dengan uji pola, plus apa yang boleh dibuka sendiri — troubleshooting — sore Rabu (terbit sore Rabu 30 Des 2026: proyektor-warna-aneh-berkedip-uji-pola-3-menit; uji pola 6 slide + tabel gejala ke tersangka + langkah dari panduan Epson + batas yang boleh dibuka + hitung unit cadangan Rp150.000/Rp200.000)
 - [ ] Printer tidak terdeteksi laptop sewaan lewat USB atau Wi-Fi: urutan satu perubahan per percobaan, cek kabel data, antrean cetak, dan driver — lembar catatan 5 baris — sore Rabu
 - [ ] Podcast/video wawancara di laptop sewaan: hitung ukuran rekaman audio WAV vs MP3 per jam, ruang untuk 3 tamu, dan urutan cadangan sebelum unit dikembalikan — pagi Kamis
 - [ ] Render video panjang di MacBook Air tanpa kipas vs Pro berkipas: uji sederhana 10 menit untuk melihat penurunan kecepatan karena panas, dan cara menjadwalkan render per sesi — pagi Kamis
@@ -138,3 +138,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Pindah dari Wi-Fi kos ke hotspot di tengah rapat video: uji transisi 5 menit, pengaturan prioritas jaringan, dan cara mencegah peserta mendengar jeda — troubleshooting — sore Rabu
 - [ ] Wisuda di Bandung dari luar kota: keluarga butuh laptop dan printer untuk slide foto dan cetak ucapan — jadwal mundur dari jam prosesi dan daftar bawaan — pagi Rabu (giliran Bandung)
 - [ ] Kelas pelatihan satu hari di aula Bandung: hitung jumlah unit laptop per peserta, kabel ekstensi, dan cadangan 1 unit — rumus + tabel contoh — pagi Sabtu (giliran event)
+- [ ] Proyektor terlalu panas atau mati sendiri di tengah acara: arti lampu indikator, jeda pendinginan sebelum dicabut, dan cara menata ventilasi di meja — troubleshooting sesuai buku panduan pabrikan — sore Rabu
+- [ ] Tinta atau toner printer bergaris dan pudar saat cetak undangan massal: uji pola garis, pembersihan kepala cetak dari menu resmi, dan kapan berhenti lalu pindah ke unit cadangan — sore Rabu
