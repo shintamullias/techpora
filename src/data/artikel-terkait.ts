@@ -255,6 +255,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Nugas di Bandung Saat Hujan: Isi Tas Agar Laptop Aman"
     },
     {
+      "slug": "sewa-laptop-bandung-seminar-sehari-jadwal-mundur",
+      "title": "Sewa Laptop Bandung Seminar Sehari: Atur dari Jam Tampil"
+    },
+    {
       "slug": "revisi-skripsi-komentar-dosen-tabel-pelacak",
       "title": "Revisi Skripsi dari Komentar Dosen: Tabel Pelacak Sederhana"
     },
@@ -265,10 +269,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "sewa-laptop-dekat-stasiun-bandung-rencana-ambil-unit",
       "title": "Sewa Laptop Dekat Stasiun Bandung: Rencana Ambil Unit"
-    },
-    {
-      "slug": "laptop-sesuai-jurusan-baca-syarat-aplikasi",
-      "title": "Laptop Sesuai Jurusan: Baca Syarat Aplikasi, Bukan Merek"
     }
   ],
   "sewa-laptop-jogja": [
@@ -415,16 +415,16 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop + Proyektor untuk Presentasi Jakarta"
     },
     {
+      "slug": "sewa-laptop-bandung-seminar-sehari-jadwal-mundur",
+      "title": "Sewa Laptop Bandung Seminar Sehari: Atur dari Jam Tampil"
+    },
+    {
       "slug": "meja-registrasi-seminar-hitung-antrean",
       "title": "Berapa Meja Registrasi Agar Seminar Tak Antre Panjang?"
     },
     {
       "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
       "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
-    },
-    {
-      "slug": "sewa-laptop-hackathon-lomba-coding-jakarta",
-      "title": "Sewa Laptop untuk Hackathon & Lomba Coding"
     }
   ],
   "sewa-laptop-ujian-online": [
