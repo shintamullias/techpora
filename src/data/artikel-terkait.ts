@@ -623,16 +623,16 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Footage 2 Jam Muat? Hitung Dulu Sebelum Sewa MacBook 256 GB"
     },
     {
+      "slug": "sewa-laptop-desain-grafis-revisi-klien-10-cek",
+      "title": "Sewa Laptop Desain Grafis: 10 Cek Revisi Klien dan Cetak"
+    },
+    {
       "slug": "sewa-laptop-freelancer-jakarta-hitung-per-proyek",
       "title": "Sewa Laptop Freelancer Jakarta: Hitung Biaya per Proyek"
     },
     {
       "slug": "macbook-ke-proyektor-mirror-atau-extend",
       "title": "MacBook ke Proyektor: Mirror atau Extend? Cek 7 Langkah"
-    },
-    {
-      "slug": "sewa-macbook-pengguna-windows-20-menit",
-      "title": "Sewa MacBook, Biasa Pakai Windows? Kuasai 20 Menit Pertama"
     }
   ],
   "sewa-printer-jakarta": [
