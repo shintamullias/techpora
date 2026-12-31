@@ -51,7 +51,10 @@ export function TabLeads({ setGalat }: { setGalat: (s: string) => void }) {
     for (const l of data) m.set(l.halaman || "-", (m.get(l.halaman || "-") || 0) + 1);
     return [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
   }, [data]);
-  const tampil = filter === "semua" ? data : data.filter((l) => l.status === filter);
+  // Lead "Baru" lebih dari 24 jam = belum ditindaklanjuti.
+  const basi = (l: Lead) => l.status === "baru" && Date.now() - new Date(l.dibuat_pada).getTime() > 864e5;
+  const nBasi = data.filter(basi).length;
+  const tampil = filter === "semua" ? data : filter === "basi" ? data.filter(basi) : data.filter((l) => l.status === filter);
 
   return (
     <div className="space-y-5">
@@ -80,6 +83,12 @@ export function TabLeads({ setGalat }: { setGalat: (s: string) => void }) {
           </table>
         </div>
       </div>
+
+      {nBasi > 0 && (
+        <button onClick={() => setFilter("basi")} className="w-full rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-left text-sm text-amber-900">
+          <b>{nBasi} lead belum ditindaklanjuti lebih dari 24 jam.</b> Cocokkan dengan chat WA (kode Ref), balas, lalu ubah statusnya. Untuk sewa 3 hari ke atas, tawarkan paket mingguan.
+        </button>
+      )}
 
       <div className="flex flex-wrap gap-2">
         {[{ v: "semua", l: "Semua" }, ...STATUS].map((s) => (

@@ -27,6 +27,7 @@ export type Pelanggan = {
   blacklist_alasan?: string | null;
   catatan_internal?: string | null;
   dihubungi_pada?: string | null;
+  sumber?: string | null;
 };
 
 /** Kategori aset sewa. Satu unit selalu milik tepat satu kategori. */
