@@ -8,7 +8,7 @@ const path = require('path'); const fs = require('fs');
   const conf = JSON.parse(fs.readFileSync(path.join(__dirname, 'brands.json'), 'utf8'));
   const a = [...conf.tiktok, ...(conf.reels || [])].find(x => x.username === spec.akun); if (!a) { console.error('akun TikTok/Reels tidak dikenal'); process.exit(1); }
   const ig = conf.akun.find(x => x.username === a.sumberIG) || {};
-  const B = { ...ig, ...a, wa: conf.wa, tema: conf.tema[a.brand], logo: ig.logo, logoDark: ig.logoDark };
+  const B = { ...ig, ...a, wa: conf.wa, tema: conf.tema[a.temaVideo || a.brand], logo: ig.logo, logoDark: ig.logoDark };
   const v3 = (spec.versi || 3) >= 3;
   const base = f.replace(/\.json$/, ''); const wav = base + '_musik.wav'; const sfxf = base + '_sfx.json';
   // ---- voice over (opsional): adegan dengan "vo" -> TTS neural, durasi adegan menyesuaikan narasi

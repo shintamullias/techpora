@@ -1,4 +1,6 @@
-# Autofeed harian: 8 Instagram (+1 Reels MacBook) + 2 video TikTok + 5 Threads sewa laptop
+# Autofeed harian: 8 Instagram feed + 8 Reels IG + 2 video TikTok + 5 Threads sewa laptop
+
+> **BERSIHKAN REPLIZ (WAJIB tiap sesi, Shinta 1 Jan 2027: "selalu hapus konten repliz yang sudah uploaded"):** di awal sesi jalankan `python3 bersih.py --go`. Skrip menyimpan ringkasan ke `riwayat_log.jsonl` (dipakai riwayat.py untuk rotasi) lalu menghapus dari Repliz HANYA jadwal berstatus `success` milik akun di brands.json. Postingan yang sudah tayang di IG/TikTok/Threads TIDAK ikut terhapus (docs Repliz). Jadwal `pending` dan `error` jangan dihapus. `riwayat_log.jsonl` ikut di-commit supaya sesi berikutnya tetap tahu riwayatnya.
 
 > WAJIB (Shinta, 20 Des 2026): baca KPI.md di folder ini setiap sesi. Peningkatan harian (langkah 2) dan konten hari ini harus mengejar satu indikator KPI (pengikut @techpora.id, chat WA/leads, tautan ke halaman uang) dan lebih baik dari kemarin; laporkan indikator yang dikejar + perbaikannya.
 
@@ -34,7 +36,7 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 | Akun | Brand (tema video) | Kota | Jam |
 |---|---|---|---|
 | @sewalaptopbogorr | RENTOP (gelap + oranye) | Bogor | 15:00 |
-| @sewalaptopjakartaa | Techpora (biru + kuning) | Jakarta | 16:00 |
+| @sewalaptopjakartaa | Techpora, tema video **OREN** (`temaVideo: rentop`, logo tetap Techpora; permintaan pemilik 1 Jan 2027, JANGAN biru) | Jakarta | 16:00 |
 **VARIASI FORMAT VIDEO (WAJIB, Shinta 20 Des 2026: "jangan monoton, sesuai konten yang diangkat")** — berlaku untuk TikTok dan Reels (@techpora.macbook). Sebelum menulis naskah, tentukan dulu topik, lalu pilih FORMAT yang paling cocok dengan topik itu:
 | Format | Cocok untuk | Struktur adegan |
 |---|---|---|
@@ -61,7 +63,7 @@ Aturan naskah supaya pelafalan JELAS:
 - Kalimat pendek (5–12 kata per adegan), bahasa lisan santai, satu ide per adegan; adegan pertama = hook pertanyaan (≤ 2 detik pertama sudah bicara).
 - Angka ditulis dengan kata di `vo` ("tujuh puluh sembilan ribu"), lalu `"vo_teks"` versi tulisan untuk subtitle: token `Rp79rb{4}` = menggantikan 4 kata ucapan.
 - JANGAN "H-1/H-3" di narasi (terdengar "hamil satu"): pakai "sehari sebelum", "tiga hari sebelum".
-- Kata asing/merek: `tts.py` punya KAMUS pelafalan (chat→chet, RENTOP→Rentop). Kata baru yang terdengar aneh → tambahkan ke KAMUS.
+- Kata asing/merek: `tts.py` punya KAMUS pelafalan (chat→chet, RENTOP→Rentop) dan ejaan ElevenLabs otomatis (M1→"M satu", i5→"i lima"). WAJIB cek Whisper SEBELUM menjadwalkan (termasuk sebelum `sebar.py --go`). Kata baru yang terdengar aneh → tambahkan ke KAMUS.
 - CTA penutup: "Yuk, chat WhatsApp sekarang!" (nomor tampil di layar, tidak dibacakan).
 - WAJIB cek pelafalan: `pip install -q edge-tts faster-whisper`, lalu transkripsi audio video (model Whisper "small", bahasa id; decode audio dulu ke float32 16 kHz dengan ffmpeg, jangan kirim path mp4 langsung). Kalau ada kata yang salah dengar, ubah ejaan/kalimat dan render ulang.
 
@@ -86,11 +88,24 @@ Adegan v3 (`tipe`):
 - `info` {latar:"jalan"|"kamar", header, nilai1? (teks yang dicoret), nilai2 (angka: "79000"), satuan?, sub, produk?, karakter[]}
 - `kalender` {label, atas, dari, sampai, teks}
 - `daftar` {header, baris[[gambar,nama,harga]], jeda?, catatan?}
-- `cta` {atas?, bawah?, pelanggan?}
+- `cta` {atas?, harga?, bawah?, pelanggan?}
+- `vs` {judul{label,teks:""}, kiri{nama,sub,img?}, kanan{...}, baris[[label, teks kiri, teks kanan, unggul "k"|"n"|"="]] (3–4 baris), kesimpulan, karakter[]?}
+- `spek` {judul, produk, nama, harga?, baris[[ikon cpu|ram|ssd|layar|baterai|berat|os|grafis, nilai, arti]] (3–4 baris)}
+- `rekom` {judul, ikon?, header, kebutuhan[3 teks], unit[[gambar, nama, spek, harga]] (1–3 unit, unit pertama = rekomendasi utama)}
 Karakter: {peran: mahasiswa|mahasiswi|pekerja|dosen|admin|kurir|bapak, ekspresi: senyum|senang|kaget|sedih|datar, pose: diam|dadah|hore|pegang|tunjuk, x?, s?, flip?, angguk?, nangis?}. Judul maks ±6 kata (kapital otomatis), teks pil maks ±5 kata. Ganti `seed` tiap video. Gaya lama v2 (pastel) hanya jika `"versi":2`.
 
 Langkah: tulis `out/<tgl>/vid_<akun>.json` → `node render_video.js out/<tgl>/vid_<akun>.json` (±2 menit) → BUKA `vid_<akun>_cover.jpg` (cover: judul terbaca, tidak terpotong) dan `vid_<akun>_cek.jpg` (1 frame per adegan: lengan/stiker tidak menutup wajah, teks tidak menabrak) dan cek teks tidak terpotong/tumpang tindih, harga & WA benar → caption `out/<tgl>/tt_<akun>.txt` (200–450 karakter, kalimat pertama memuat kata kunci, harga dari daftar fakta, "Chat WA 0821-7798-4041", 4–5 hashtag huruf kecil termasuk #sewalaptop<kota> + #fyp) → `python3 tiktok.py --akun <akun> --video out/<tgl>/vid_<akun>.mp4 --caption out/<tgl>/tt_<akun>.txt --tanggal <besok> --tag <pilar>:<topik-singkat> --go` (tag dipakai riwayat.py untuk rotasi pilar).
 Jika render video gagal total, cadangannya foto: `--png out/<tgl>/<akunIG>.png` (laporkan ke pemilik).
+
+## ANIMASI VARIATIF SEMUA AKUN (Shinta 1 Jan 2027) — Reels IG untuk 7 akun IG lain (brands.json > reels)
+Tiap akun IG sekarang juga dapat 1 Reels animasi per hari (jam di brands.json > reels: techpora.id 12:00, bogor 18:30, bekasii 19:00, jogjaa 19:30, bandungg 20:00, depokk 20:30, jakarta.co 21:00). Tujuannya sales + evergreen + SEO + perbandingan sekaligus.
+- **SATU NASKAH, BANYAK AKUN (hemat kredit):** naskah video TikTok Bogor dipakai untuk Reels grup `rentop` + `laptora`, naskah TikTok Jakarta untuk grup `techpora`. `python3 sebar.py --spec <spec> --caption <txt> --tanggal <besok> --tag <pilar>:<topik>:<format> --grup rentop --go` (ulang untuk `laptora`, `techpora`). Tema, logo, dan kota otomatis per akun; `{kota}`, `{brand}`, `{hashtag}` di spec/caption diganti otomatis. `vo` JANGAN memuat `{kota}` → suara diambil dari cache (0 kredit ElevenLabs untuk akun ke-2 dst).
+- **FORMAT EDUKASI BARU (wajib dipakai minimal 3× seminggu, bergantian):**
+  - `vs` = perbandingan 2 hal (Core i3 vs Ryzen 3, Air vs Pro, harian vs bulanan, ThinkPad vs VivoBook). Contoh `contoh/variasi/vs_i3_ryzen3.json`.
+  - `spek` = arti spesifikasi satu unit (CPU/RAM/SSD/layar/baterai/berat → artinya untuk pemakai). Dipakai di contoh yang sama.
+  - `rekom` = "laptop yang cocok untuk ..." (anak arsitek, DKV, akuntansi, programmer, content creator, admin kantor, guru, event): checklist kebutuhan → unit dari katalog. Contoh `contoh/variasi/rekom_arsitek.json`.
+  - Bank topik: bedanya i3/i5/Ryzen, RAM 8GB cukup untuk apa, SSD vs HDD, laptop untuk AutoCAD/SketchUp, untuk Canva/Photoshop, untuk coding, untuk ujian online, untuk Zoom/meeting, spesifikasi minimal skripsi, MacBook vs Windows, HP 14s vs ThinkPad.
+  - JUJUR: unit & spek HANYA dari brands.json > harga (tidak ada unit Ryzen 3 dan laptop gaming di katalog; pengetahuan umum boleh, tapi yang ditawarkan hanya unit yang ada). Pekerjaan berat (render 3D, game) → "chat dulu, admin bantu cek", jangan janji lancar.
 
 ## Threads (percakapan) — brands.json > threads
 | Akun | Brand | Kota | Jam |
@@ -131,4 +146,4 @@ Rotasi: setiap akun jangan memakai layout yang sama dengan 4 postingan autofeed 
 8. Buat kolase 6 gambar IG (PIL, 3×2) dan kirim ke pemilik lewat SendUserFile + ringkasan singkat: akun IG (jam, judul, unit), 2 TikTok (jam), dan kalimat utama 5 Threads. Sebutkan pemilik bisa membatalkan dari dashboard Repliz sebelum jam tayang.
 9. Cek juga jadwal kemarin & hari ini: kalau ada status `failed`/`error` di akun-akun ini, laporkan dan jadwalkan ulang bila masih masuk akal.
 
-Jangan memposting ke akun di luar brands.json, jangan menghapus jadwal lain, jangan mengubah harga/WA tanpa persetujuan pemilik.
+Jangan memposting ke akun di luar brands.json, jangan menghapus jadwal selain yang dihapus `bersih.py` (status success di akun kita), jangan mengubah harga/WA tanpa persetujuan pemilik.

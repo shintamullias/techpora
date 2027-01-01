@@ -44,7 +44,9 @@ def _kredit(n=0):
     d[hari] = d.get(hari, 0) + n; f.write_text(json.dumps(d)); return d[hari]
 EL_SET = {"stability": 0.62, "similarity_boost": 0.75, "style": 0.12, "use_speaker_boost": True, "speed": 0.98}
 ANGKA = ["nol", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan"]
-def lafal_el(tok):  # ejaan khusus ElevenLabs (dicek Whisper): "M1" terdengar "MCU" -> "M satu"
+def lafal_el(tok):  # ejaan khusus ElevenLabs (dicek Whisper): "M1" terdengar "MCU" -> "M satu", "i5" -> "i lima"
+    # "i5" terdengar "iFyme"/"iMac" (Whisper, 1 Jan 2027) -> "i lima"; berlaku juga i3/i7/i9
+    tok = re.sub(r"\bi([3579])\b", lambda m: "i " + ANGKA[int(m.group(1))], tok)
     return re.sub(r"\bM([0-9])\b", lambda m: "M " + ANGKA[int(m.group(1))], tok)
 
 def eleven(text, voice, out):

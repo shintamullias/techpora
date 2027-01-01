@@ -1,0 +1,81 @@
+{
+ "akun": "sewalaptopbogorr",
+ "versi": 3,
+ "pilar": "sales",
+ "format": "cocok-untuk",
+ "seed": 44,
+ "suara": "gadis",
+ "vo_rate": "+4%",
+ "scenes": [
+  {
+   "tipe": "kampus",
+   "beats": 6,
+   "judul": {
+    "label": "ANAK ARSITEK",
+    "teks": "Laptop buat AutoCAD & SketchUp?"
+   },
+   "karakter": [
+    {
+     "peran": "mahasiswi",
+     "ekspresi": "sedih"
+    }
+   ],
+   "vo": "Anak arsitek, laptop lemot pas buka AutoCAD?"
+  },
+  {
+   "tipe": "rekom",
+   "beats": 13,
+   "judul": {
+    "label": "YANG COCOK",
+    "teks": ""
+   },
+   "ikon": "📐",
+   "header": "Kebutuhan anak arsitek",
+   "kebutuhan": [
+    "Prosesor minimal Core i5",
+    "RAM 8GB, SSD biar cepat",
+    "Layar lega buat gambar kerja"
+   ],
+   "unit": [
+    [
+     "acer.png",
+     "Acer Aspire 5",
+     "i5 · 8GB · SSD 256GB",
+     "Rp175rb"
+    ],
+    [
+     "macbook.png",
+     "MacBook Air M1",
+     "M1 · 8GB · SSD 256GB",
+     "Rp250rb"
+    ]
+   ],
+   "vo": "Cari prosesor minimal Core i5, RAM delapan giga, dan SSD. Pilihannya Acer Aspire 5, atau MacBook Air M1.",
+   "vo_teks": "Cari prosesor minimal Core i5, RAM 8GB{2}, dan SSD. Pilihannya Acer Aspire 5, atau MacBook Air M1."
+  },
+  {
+   "tipe": "info",
+   "beats": 7,
+   "header": "Sewa laptop {kota}",
+   "nilai2": "175000",
+   "sub": "Acer Aspire 5 · i5 · 8GB · tanpa deposit",
+   "produk": "acer.png",
+   "karakter": [
+    {
+     "peran": "mahasiswi",
+     "pose": "hore",
+     "ekspresi": "senang"
+    }
+   ],
+   "vo": "Acer i5 mulai seratus tujuh puluh lima ribu per hari.",
+   "vo_teks": "Acer i5 mulai Rp175rb{5} per hari."
+  },
+  {
+   "tipe": "cta",
+   "beats": 7,
+   "harga": "Rp175rb",
+   "atas": "Laptop i5 untuk arsitek",
+   "vo": "Hubungi WhatsApp kami sekarang!"
+  }
+ ]
+}

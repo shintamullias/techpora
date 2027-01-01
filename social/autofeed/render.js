@@ -9,6 +9,8 @@ const { chromium } = require('playwright'); const path = require('path'); const 
     const S = JSON.parse(fs.readFileSync(f, 'utf8'));
     const a = conf.akun.find(x => x.username === S.akun); if (!a) { console.error('akun tidak dikenal:', S.akun); process.exitCode = 1; continue; }
     const B = { ...a, wa: conf.wa, tema: conf.tema[a.brand], fitur: conf.fitur_default };
+    // pricelist selalu bertanggal (permintaan pemilik: pricelist harus kelihatan di-update tiap minggu)
+    if (S.layout === 'pricelist' && S.update === true) { const d = new Date(process.env.TGL || Date.now()); S.update = d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' }).toUpperCase(); }
     if (S.layout === 'pricelist' && !S.tabel) S.tabel = Object.entries(conf[a.harga || 'harga']).filter(([n]) => !S.saring || n.includes(S.saring)).map(([n, v]) => [v[0], n, v[1].split(' · ').slice(0, 2).join(' · '), v[2], v[3], v[4]]);
     S.seed = S.seed || [...(S.akun + S.layout + (S.judul || []).join(''))].reduce((s, c) => s + c.charCodeAt(0), 0);
     await p.evaluate(([S, B]) => window.render(S, B), [S, B]);

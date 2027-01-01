@@ -1,0 +1,123 @@
+{
+ "akun": "sewalaptopjakartaa",
+ "versi": 3,
+ "pilar": "seo",
+ "format": "perbandingan",
+ "seed": 31,
+ "suara": "gadis",
+ "vo_rate": "+4%",
+ "scenes": [
+  {
+   "tipe": "kamar",
+   "beats": 6,
+   "judul": {
+    "label": "BINGUNG PILIH?",
+    "teks": "Core i3 atau Ryzen 3?"
+   },
+   "karakter": [
+    {
+     "peran": "mahasiswa",
+     "ekspresi": "kaget"
+    }
+   ],
+   "stiker": {
+    "teks": "HMM?",
+    "x": 660,
+    "y": 820,
+    "b": 2
+   },
+   "vo": "Core i3 atau Ryzen 3, mending yang mana?"
+  },
+  {
+   "tipe": "vs",
+   "beats": 12,
+   "judul": {
+    "label": "ADU SPEK",
+    "teks": ""
+   },
+   "kiri": {
+    "nama": "Core i3",
+    "sub": "Intel"
+   },
+   "kanan": {
+    "nama": "Ryzen 3",
+    "sub": "AMD"
+   },
+   "baris": [
+    [
+     "Office & browsing",
+     "Lancar",
+     "Lancar",
+     "="
+    ],
+    [
+     "Grafis bawaan",
+     "Standar",
+     "Umumnya lebih kuat",
+     "n"
+    ],
+    [
+     "Kelas",
+     "Entry level",
+     "Entry level",
+     "="
+    ]
+   ],
+   "kesimpulan": "Buat kuliah & kerja kantor, dua-duanya cukup. Kuncinya RAM 8GB + SSD.",
+   "vo": "Untuk Office dan browsing, dua-duanya lancar. Grafis bawaan Ryzen umumnya lebih kuat. Tapi kuncinya ada di RAM delapan giga dan SSD.",
+   "vo_teks": "Untuk Office dan browsing, dua-duanya lancar. Grafis bawaan Ryzen umumnya lebih kuat. Tapi kuncinya ada di RAM 8GB{2} dan SSD."
+  },
+  {
+   "tipe": "spek",
+   "beats": 9,
+   "judul": {
+    "label": "CONTOHNYA",
+    "teks": ""
+   },
+   "produk": "thinkpad.png",
+   "nama": "Lenovo ThinkPad",
+   "harga": "Rp100rb/hari",
+   "baris": [
+    [
+     "cpu",
+     "Intel Core i3",
+     "Cukup untuk Office, Zoom, browsing"
+    ],
+    [
+     "ram",
+     "RAM 8GB",
+     "Multitasking tetap aman"
+    ],
+    [
+     "ssd",
+     "SSD 256GB",
+     "Nyala & buka aplikasi cepat"
+    ]
+   ],
+   "vo": "Contohnya ThinkPad Core i3, RAM delapan giga, pakai SSD. Cukup untuk tugas dan meeting.",
+   "vo_teks": "Contohnya ThinkPad Core i3, RAM 8GB{2}, pakai SSD. Cukup untuk tugas dan meeting."
+  },
+  {
+   "tipe": "info",
+   "beats": 8,
+   "header": "Sewa laptop {kota}",
+   "nilai2": "100000",
+   "sub": "ThinkPad i3 · 8GB · SSD · tanpa deposit",
+   "produk": "thinkpad.png",
+   "karakter": [
+    {
+     "peran": "mahasiswa",
+     "pose": "hore",
+     "ekspresi": "senang"
+    }
+   ],
+   "vo": "Sewa ThinkPad mulai seratus ribu per hari, tanpa deposit.",
+   "vo_teks": "Sewa ThinkPad mulai Rp100rb{3} per hari, tanpa deposit."
+  },
+  {
+   "tipe": "cta",
+   "beats": 7,
+   "vo": "Hubungi WhatsApp kami sekarang!"
+  }
+ ]
+}

@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Riwayat & slot kosong 7 hari ke depan untuk semua akun di brands.json (Instagram, TikTok, Threads).
+"""Riwayat (Repliz + riwayat_log.jsonl) & slot kosong 7 hari ke depan untuk semua akun di brands.json (Instagram, TikTok, Threads).
   python3 riwayat.py
 """
 import datetime, json
 from jadwal import semua_jadwal, WIB, ROOT
 conf = json.loads((ROOT / "brands.json").read_text())
 S = semua_jadwal(); now = datetime.datetime.now(WIB)
+# jadwal yang sudah tayang dihapus dari Repliz oleh bersih.py; ringkasannya tersimpan di riwayat_log.jsonl
+_log = ROOT / "riwayat_log.jsonl"
+if _log.exists():
+    _ids = {s["_id"] for s in S}
+    S += [r for r in (json.loads(l) for l in _log.read_text().splitlines() if l.strip()) if r["_id"] not in _ids]
 for platform, daftar in (("INSTAGRAM", conf["akun"]), ("TIKTOK", conf.get("tiktok", [])), ("REELS", conf.get("reels", [])), ("THREADS", conf.get("threads", []))):
     print(f"===== {platform}")
     for a in daftar:

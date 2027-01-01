@@ -1,0 +1,149 @@
+{
+ "akun": "techpora.macbook",
+ "versi": 3,
+ "pilar": "sales",
+ "format": "pricelist",
+ "seed": 52,
+ "suara": "gadis",
+ "vo_rate": "+4%",
+ "scenes": [
+  {
+   "tipe": "kantor",
+   "beats": 6,
+   "judul": {
+    "label": "UPDATE 4 JAN 2027",
+    "teks": "Harga sewa MacBook minggu ini"
+   },
+   "karakter": [
+    {
+     "peran": "pekerja",
+     "ekspresi": "kaget"
+    }
+   ],
+   "stiker": {
+    "teks": "CEK!",
+    "x": 660,
+    "y": 820,
+    "b": 2
+   },
+   "vo": "Ini harga sewa MacBook minggu ini."
+  },
+  {
+   "tipe": "daftar",
+   "beats": 11,
+   "header": "MacBook Air · per hari",
+   "jeda": 0.6,
+   "baris": [
+    [
+     "macbook.png",
+     "Air M1",
+     "Rp250rb"
+    ],
+    [
+     "macbook.png",
+     "Air M2",
+     "Rp300rb"
+    ],
+    [
+     "macbook.png",
+     "Air M3",
+     "Rp350rb"
+    ],
+    [
+     "macbook.png",
+     "Air M4",
+     "Rp400rb"
+    ],
+    [
+     "macbook.png",
+     "Air M5",
+     "Rp450rb"
+    ]
+   ],
+   "catatan": "Mingguan = 6 hari · Bulanan = 18 hari · tanpa deposit",
+   "vo": "MacBook Air, M1 dua ratus lima puluh ribu, sampai M5 empat ratus lima puluh ribu per hari.",
+   "vo_teks": "MacBook Air, M1 Rp250rb{5}, sampai M5 Rp450rb{5} per hari."
+  },
+  {
+   "tipe": "daftar",
+   "beats": 10,
+   "header": "MacBook Pro · per hari",
+   "jeda": 0.6,
+   "baris": [
+    [
+     "macbook-pro-m1.png",
+     "Pro M1",
+     "Rp250rb"
+    ],
+    [
+     "macbook-pro-m1.png",
+     "Pro M2",
+     "Rp325rb"
+    ],
+    [
+     "macbook-pro-m1.png",
+     "Pro M3",
+     "Rp400rb"
+    ],
+    [
+     "macbook-pro-m1.png",
+     "Pro M4",
+     "Rp475rb"
+    ],
+    [
+     "macbook-pro-m1.png",
+     "Pro M5",
+     "Rp550rb"
+    ]
+   ],
+   "catatan": "Mingguan = 6 hari · Bulanan = 18 hari · tanpa deposit",
+   "vo": "MacBook Pro, mulai dua ratus lima puluh ribu sampai lima ratus lima puluh ribu.",
+   "vo_teks": "MacBook Pro, mulai Rp250rb{5} sampai Rp550rb{5}."
+  },
+  {
+   "tipe": "vs",
+   "beats": 10,
+   "judul": {
+    "label": "PILIH MANA?",
+    "teks": ""
+   },
+   "kiri": {
+    "nama": "Air",
+    "sub": "Ringan · tanpa kipas",
+    "img": "macbook.png"
+   },
+   "kanan": {
+    "nama": "Pro",
+    "sub": "Kencang · kerja berat",
+    "img": "macbook-pro-m1.png"
+   },
+   "baris": [
+    [
+     "Kuliah, meeting, presentasi",
+     "Pas",
+     "Bisa",
+     "k"
+    ],
+    [
+     "Editing video & render",
+     "Ringan",
+     "Pas",
+     "n"
+    ],
+    [
+     "Harga M1 / hari",
+     "Rp250rb",
+     "Rp250rb",
+     "="
+    ]
+   ],
+   "kesimpulan": "Kerja berat? Pilih Pro. Sehari-hari? Air cukup.",
+   "vo": "Kerja berat pilih Pro, kebutuhan sehari-hari Air sudah cukup."
+  },
+  {
+   "tipe": "cta",
+   "beats": 7,
+   "vo": "Langsung hubungi WhatsApp kami sekarang!"
+  }
+ ]
+}

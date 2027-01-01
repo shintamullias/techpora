@@ -466,7 +466,8 @@
     "#RentalLaptopJakarta"
    ],
    "brandNama": "Techpora",
-   "wmH": 54
+   "wmH": 54,
+   "temaVideo": "rentop"
   }
  ],
  "threads": [
@@ -550,6 +551,111 @@
    "ctaAtas": "Sewa MacBook Jakarta",
    "ctaHarga": "Rp250rb",
    "ctaBawah": "Tanpa deposit · Air & Pro M1–M5"
+  },
+  {
+   "username": "sewalaptopjogjaa",
+   "accountId": "6ae1e831fc43f81b784065f8",
+   "brand": "laptora",
+   "kota": "Jogja",
+   "jam": "19:30",
+   "sumberIG": "sewalaptopjogjaa",
+   "brandNama": "LAPTORA",
+   "wmH": 60,
+   "platform": "instagram",
+   "hashtag": [
+    "#SewaLaptopJogja",
+    "#RentalLaptopJogja"
+   ]
+  },
+  {
+   "username": "sewalaptopdepokk",
+   "accountId": "6ae1e7e3fc43f81b7840657d",
+   "brand": "laptora",
+   "kota": "Depok",
+   "jam": "20:30",
+   "sumberIG": "sewalaptopdepokk",
+   "brandNama": "LAPTORA",
+   "wmH": 60,
+   "platform": "instagram",
+   "hashtag": [
+    "#SewaLaptopDepok",
+    "#RentalLaptopDepok"
+   ]
+  },
+  {
+   "username": "sewalaptopbogor",
+   "accountId": "6ae1dd60fc43f81b78404b32",
+   "brand": "rentop",
+   "kota": "Bogor",
+   "jam": "18:30",
+   "sumberIG": "sewalaptopbogor",
+   "brandNama": "RENTOP",
+   "wmH": 64,
+   "platform": "instagram",
+   "hashtag": [
+    "#SewaLaptopBogor",
+    "#RentalLaptopBogor"
+   ]
+  },
+  {
+   "username": "sewalaptopbekasii",
+   "accountId": "6ae1dd26fc43f81b7840487f",
+   "brand": "rentop",
+   "kota": "Bekasi",
+   "jam": "19:00",
+   "sumberIG": "sewalaptopbekasii",
+   "brandNama": "RENTOP",
+   "wmH": 64,
+   "platform": "instagram",
+   "hashtag": [
+    "#SewaLaptopBekasi",
+    "#RentalLaptopBekasi"
+   ]
+  },
+  {
+   "username": "sewalaptopbandungg",
+   "accountId": "6ae1dce1fc43f81b784047fc",
+   "brand": "rentop",
+   "kota": "Bandung",
+   "jam": "20:00",
+   "sumberIG": "sewalaptopbandungg",
+   "brandNama": "RENTOP",
+   "wmH": 64,
+   "platform": "instagram",
+   "hashtag": [
+    "#SewaLaptopBandung",
+    "#RentalLaptopBandung"
+   ]
+  },
+  {
+   "username": "sewalaptopjakarta.co",
+   "accountId": "6ae0f480fc43f81b783e8fe6",
+   "brand": "techpora",
+   "kota": "Jakarta",
+   "jam": "21:00",
+   "sumberIG": "sewalaptopjakarta.co",
+   "brandNama": "Techpora",
+   "wmH": 54,
+   "platform": "instagram",
+   "hashtag": [
+    "#SewaLaptopJakarta",
+    "#RentalLaptopJakarta"
+   ]
+  },
+  {
+   "username": "techpora.id",
+   "accountId": "6b03f3d4fc43f81b78bca7e5",
+   "brand": "techpora",
+   "kota": "Jakarta",
+   "jam": "12:00",
+   "sumberIG": "techpora.id",
+   "brandNama": "Techpora",
+   "wmH": 54,
+   "platform": "instagram",
+   "hashtag": [
+    "#Techpora",
+    "#SewaLaptopJakarta"
+   ]
   }
  ],
  "harga_mac": {
