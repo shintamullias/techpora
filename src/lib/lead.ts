@@ -84,7 +84,7 @@ function beriKode(url: string): string {
     const teks = u.searchParams.get("text") || "";
     if (teks.includes("(Ref:")) return url;
     const a = baca();
-    const asal = a.medium === "cpc" ? "iklan" : a.sumber && a.sumber !== "langsung" ? a.sumber : "";
+    const asal = a.medium === "cpc" ? "Google Ads" : a.sumber && a.sumber !== "langsung" ? a.sumber : "";
     u.searchParams.set("text", `${teks}${teks ? "\n" : ""}(Ref: ${location.pathname}${asal ? " · " + asal : ""})`);
     return u.toString();
   } catch { return url; }

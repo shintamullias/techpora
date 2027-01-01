@@ -43,6 +43,24 @@ const SUMBER_PELANGGAN: [string, string][] = [
 ];
 const KODE_SUMBER = new Set(SUMBER_PELANGGAN.map(([v]) => v));
 
+/** Tebak sumber dari pesan pertama pelanggan (kode "(Ref: …)" yang otomatis ditambahkan website / iklan IG). */
+function sumberDariPesan(t: string): string {
+  const x = t.toLowerCase();
+  if (!x.trim()) return "";
+  if (/ref:\s*ig ads|lihat iklan di instagram/.test(x)) return "instagram";
+  const m = /\(ref:[^)]*?·\s*([a-z0-9.\- ]+)/.exec(x);
+  const a = m ? m[1].trim() : "";
+  if (a === "iklan" || a.includes("google ads") || /gclid/.test(x)) return "google_ads";
+  if (a.includes("google")) return "google_organik";
+  if (a.includes("instagram")) return "instagram";
+  if (a.includes("tiktok")) return "tiktok";
+  if (a.includes("threads")) return "threads";
+  if (a.includes("facebook")) return "instagram";
+  if (/\(ref:/.test(x)) return "google_organik";
+  if (/maps|gmaps/.test(x)) return "google_maps";
+  return "";
+}
+
 type LeadTerbuka = { id: string; dibuat_pada: string; kanal: string; halaman: string | null; sumber: string | null; medium: string | null; gclid: string | null; nama: string | null; status: string };
 
 /** Terjemahkan atribusi lead website ke kode sumber pesanan. */
@@ -691,7 +709,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
             {edit && <p className="text-sm font-semibold text-foreground">Edit pesanan</p>}
             {pelanggan.length === 0 && <p className="text-sm text-destructive">Tambahkan pelanggan dulu di tab Pelanggan.</p>}
             <Kol label="Pelanggan">
-              <select value={f.pelanggan_id} onChange={(e) => s("pelanggan_id", e.target.value)} className={inp}>
+              <select value={f.pelanggan_id} onChange={(e) => { const id = e.target.value; const lama = !edit && pesanan.some((p) => p.pelanggan_id === id && p.status !== "batal"); setF((p: any) => ({ ...p, pelanggan_id: id, sumber: lama && !p.sumber ? "pelanggan_lama" : p.sumber })); }} className={inp}>
                 <option value="">— pilih —</option>
                 {pelanggan.map((p) => <option key={p.id} value={p.id}>{p.nama} · {p.wa}</option>)}
               </select>
@@ -754,6 +772,15 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                     <option value="">Pilih sumber…</option>
                     {SUMBER_PELANGGAN.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                   </select></Kol>
+                  {!edit && (
+                    <div className="col-span-2">
+                      <Kol label="Tempel pesan pertama pelanggan (opsional, sumber terisi otomatis)">
+                        <textarea rows={2} placeholder="Contoh: Halo, mau sewa laptop (Ref: /sewa-laptop-jakarta · Google Ads)" className={inp}
+                          onChange={(e) => { const t = sumberDariPesan(e.target.value); if (t) s("sumber", t); }} />
+                      </Kol>
+                      <p className="mt-1 text-[11px] text-muted-foreground">Cek pesan pertama di WA: ada “· Google Ads” / “· iklan” = Google Ads, “Ref: IG Ads” / “lihat iklan di Instagram” = Instagram, “Ref: …” tanpa kata iklan = Google (pencarian). Tidak ada Ref → tanya pelanggan “tahu Techpora dari mana?”. Pelanggan yang pernah sewa terisi “Pelanggan lama” otomatis.</p>
+                    </div>
+                  )}
                   {!edit && (
                     <Kol label="Lead website (opsional)"><select value={f.lead_id || ""} onChange={(e) => pilihLead(e.target.value)} className={inp}>
                       <option value="">{leadTerbuka.length ? "Bukan dari lead website" : "Tidak ada lead terbuka"}</option>
