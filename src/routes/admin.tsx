@@ -41,6 +41,20 @@ const SUMBER_PELANGGAN: [string, string][] = [
   ["instagram", "Instagram"], ["tiktok", "TikTok"], ["threads", "Threads"], ["pelanggan_lama", "Pelanggan lama"],
   ["referensi", "Rekomendasi teman"], ["marketplace", "Marketplace"], ["lainnya", "Lainnya"],
 ];
+const KODE_SUMBER = new Set(SUMBER_PELANGGAN.map(([v]) => v));
+
+type LeadTerbuka = { id: string; dibuat_pada: string; kanal: string; halaman: string | null; sumber: string | null; medium: string | null; gclid: string | null; nama: string | null; status: string };
+
+/** Terjemahkan atribusi lead website ke kode sumber pesanan. */
+function sumberDariLead(l: Pick<LeadTerbuka, "sumber" | "medium" | "gclid">): string {
+  const s = (l.sumber || "").toLowerCase();
+  if (l.gclid || l.medium === "cpc") return "google_ads";
+  if (s === "google") return "google_organik";
+  if (s === "ig" || s.includes("instagram")) return "instagram";
+  if (s.includes("tiktok")) return "tiktok";
+  if (s.includes("threads")) return "threads";
+  return "lainnya";
+}
 
 type Tab = "beranda" | "kalender" | "pesanan" | "tugas" | "pelanggan" | "unit" | "keuangan" | "piutang" | "voucher" | "laporan" | "whatsapp" | "admin" | "pengaturan" | "maintenance" | "ai" | "leads";
 
@@ -480,8 +494,10 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   const [batas, setBatas] = useState(30);
   const [buka, setBuka] = useState(false);
   const [edit, setEdit] = useState<string | null>(null);
-  const kosong = { pelanggan_id: "", unit_id: "", durasi_tipe: "harian" as const, durasi_jumlah: 1, mulai: "", jam: "08:00", jam_selesai: "", voucher_id: "", antar: "tidak" as const, alamat: "", jarak: "", catatan: "", sumber: "", item: [] as ItemPesanan[], status_bayar: "belum" as "belum" | "sebagian" | "lunas", dp: "", konfirmasi: true, deposit: "" };
+  const kosong = { pelanggan_id: "", unit_id: "", durasi_tipe: "harian" as const, durasi_jumlah: 1, mulai: "", jam: "08:00", jam_selesai: "", voucher_id: "", antar: "tidak" as const, alamat: "", jarak: "", catatan: "", sumber: "", lead_id: "", item: [] as ItemPesanan[], status_bayar: "belum" as "belum" | "sebagian" | "lunas", dp: "", konfirmasi: true, deposit: "" };
   const [f, setF] = useState<any>(kosong);
+  // Lead website 14 hari terakhir yang belum ditautkan ke pesanan, untuk dipilih saat mencatat booking.
+  const [leadTerbuka, setLeadTerbuka] = useState<LeadTerbuka[]>([]);
   const [sibuk, setSibuk] = useState(false);
   const [bayarUntuk, setBayarUntuk] = useState<Pesanan | null>(null);
   const [dokUntuk, setDokUntuk] = useState<Pesanan | null>(null);
@@ -490,6 +506,28 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
   const s = (k: string, v: any) => setF((p: any) => ({ ...p, [k]: v }));
 
   const tutup = () => { setBuka(false); setEdit(null); setF(kosong); };
+
+  useEffect(() => {
+    if (!buka || edit) return;
+    const dari = new Date(Date.now() - 14 * 864e5).toISOString();
+    supabase.from("leads").select("id, dibuat_pada, kanal, halaman, sumber, medium, gclid, nama, status")
+      .is("pesanan_id", null).neq("status", "gagal").gte("dibuat_pada", dari).order("dibuat_pada", { ascending: false }).limit(60)
+      .then(({ data }) => setLeadTerbuka((data as LeadTerbuka[]) || []));
+  }, [buka, edit]);
+
+  // Pesanan baru: sumber terisi otomatis (pelanggan lama → "Pelanggan lama", lalu sumber di data pelanggan). Admin tetap bisa mengganti.
+  useEffect(() => {
+    if (edit || !f.pelanggan_id || f.sumber) return;
+    const pernah = pesanan.some((p) => p.pelanggan_id === f.pelanggan_id && p.status !== "batal");
+    const dariPel = pelanggan.find((x) => x.id === f.pelanggan_id)?.sumber || "";
+    const tebak = pernah ? "pelanggan_lama" : KODE_SUMBER.has(dariPel) ? dariPel : "";
+    if (tebak) s("sumber", tebak);
+  }, [f.pelanggan_id]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const pilihLead = (id: string) => {
+    const l = leadTerbuka.find((x) => x.id === id);
+    setF((p: any) => ({ ...p, lead_id: id, sumber: l && (!p.sumber || p.sumber === "lainnya") ? sumberDariLead(l) : p.sumber }));
+  };
 
   // Dibuka dari kalender: langsung tampilkan formulir dengan unit & tanggal terisi.
   useEffect(() => {
@@ -567,6 +605,7 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
 
   const simpan = async () => {
     if (!f.pelanggan_id || !f.unit_id || !f.mulai) return setGalat("Pelanggan, unit, dan tanggal mulai wajib diisi.");
+    if (!edit && !f.sumber) return setGalat("Pilih sumber pelanggan (dari mana dia tahu Techpora) supaya iklan dan konten bisa diukur sampai jadi pesanan.");
     if (vDipilih && vDipilih.bisa_digabung === false && (f.item || []).some((i: ItemPesanan) => Number(i.jumlah) < 0))
       return setGalat(`Voucher ${vDipilih.kode} tidak bisa digabung dengan diskon lain. Hapus baris diskon atau pilih voucher lain.`);
     // Booking terkonfirmasi tidak boleh bentrok (dijaga juga oleh database); Pending boleh disimpan dulu.
@@ -601,6 +640,10 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
       setFileBukti(null);
       const { error: e2 } = await supabase.from("pembayaran").insert({ pesanan_id: hasil.id, jumlah: awal, bukti, tanggal: new Date().toISOString().slice(0, 10), metode: "transfer", catatan: f.status_bayar === "lunas" ? "Lunas saat pemesanan" : "DP saat pemesanan" });
       if (e2) { setSibuk(false); return setGalat(e2.message); }
+    }
+    if (!error && !edit && f.lead_id && hasil?.id) {
+      const { error: e3 } = await supabase.from("leads").update({ pesanan_id: hasil.id, status: "jadi" }).eq("id", f.lead_id);
+      if (e3) setGalat("Pesanan tersimpan, tapi lead gagal ditautkan: " + e3.message);
     }
     setSibuk(false);
     if (error) return setGalat(pesanGalat(error.message));
@@ -677,6 +720,16 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                   <Kol label="Jam ambil"><input type="time" value={f.jam} onChange={(e) => s("jam", e.target.value)} className={inp} /></Kol>
                   <Kol label="Jam kembali"><input type="time" value={jamKembali} onChange={(e) => s("jam_selesai", e.target.value === f.jam ? "" : e.target.value)} className={inp} /></Kol>
                 </div>
+                {f.durasi_tipe === "harian" && n >= 3 && u.mingguan > 0 && (() => {
+                  const harian = u.harian * n; const mgg = u.mingguan * Math.ceil(n / 7); const nMgg = Math.ceil(n / 7);
+                  return (
+                    <p className="rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-xs text-sky-900">
+                      Tawarkan paket mingguan: {nMgg} minggu ({nMgg * 7} hari) {rp(mgg)} vs {n} hari harian {rp(harian)}
+                      {mgg <= harian ? ` — pelanggan hemat ${rp(harian - mgg)} dan dapat ${nMgg * 7 - n} hari ekstra.` : ` — selisih ${rp(mgg - harian)} untuk ${nMgg * 7 - n} hari ekstra.`}
+                      {" "}<button type="button" onClick={() => setF((p: any) => ({ ...p, durasi_tipe: "mingguan", durasi_jumlah: nMgg }))} className="font-semibold underline">Ganti ke mingguan</button>
+                    </p>
+                  );
+                })()}
                 {f.mulai && <p className="text-xs text-muted-foreground">Ambil <b className="text-foreground">{tglIndo(f.mulai)} {f.jam}</b> · kembali <b className="text-foreground">{tglIndo(selesai)} {jamKembali}</b></p>}
                 {bentrok && (() => { const w = waktuPesanan(bentrok); return (
                   <p className="rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-800">
@@ -697,10 +750,20 @@ function TabPesanan({ pesanan, pembayaran, pelanggan, unit, voucher, set, muat, 
                 )}
                 <div className="grid grid-cols-2 gap-3">
                   <Kol label="Deposit / jaminan (Rp)"><input inputMode="numeric" value={f.deposit} onChange={(e) => s("deposit", e.target.value)} placeholder="0 = tanpa deposit" className={inp} /></Kol>
-                  <Kol label="Sumber pelanggan"><select value={f.sumber || ""} onChange={(e) => s("sumber", e.target.value)} className={inp}>
+                  <Kol label={edit ? "Sumber pelanggan" : "Sumber pelanggan *"}><select value={f.sumber || ""} onChange={(e) => s("sumber", e.target.value)} className={inp + (!edit && !f.sumber ? " border-amber-400" : "")}>
                     <option value="">Pilih sumber…</option>
                     {SUMBER_PELANGGAN.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                   </select></Kol>
+                  {!edit && (
+                    <Kol label="Lead website (opsional)"><select value={f.lead_id || ""} onChange={(e) => pilihLead(e.target.value)} className={inp}>
+                      <option value="">{leadTerbuka.length ? "Bukan dari lead website" : "Tidak ada lead terbuka"}</option>
+                      {leadTerbuka.map((l) => (
+                        <option key={l.id} value={l.id}>
+                          {tglIndo(l.dibuat_pada.slice(0, 10))} {new Date(l.dibuat_pada).toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" })} · {SUMBER_PELANGGAN.find(([v]) => v === sumberDariLead(l))?.[1]} · {l.halaman || "-"}{l.nama ? ` · ${l.nama}` : ""}
+                        </option>
+                      ))}
+                    </select></Kol>
+                  )}
                   <Kol label="Catatan"><input value={f.catatan} onChange={(e) => s("catatan", e.target.value)} className={inp} /></Kol>
                 </div>
                 {(() => { const c = pelanggan.find((x) => x.id === f.pelanggan_id); return c?.blacklist ? (
