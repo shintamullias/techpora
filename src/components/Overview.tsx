@@ -88,6 +88,24 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
     const tersewaBln = hidup.filter((p) => p.status !== "menunggu").reduce((s, p) => s + hariSewa(p, awal, tambahHari(hariIni, 1)), 0);
     const utilisasi = aktif.length ? Math.round((tersewaBln / (aktif.length * hariBln)) * 100) : 0;
 
+    // Unit keluar = pesanan (bukan batal/pending) yang unitnya diambil pada bulan itu, dipecah per kategori.
+    const keluarSah = hidup.filter((p) => p.status !== "menunggu");
+    const katUnit = (p: Pesanan) => unit.find((u) => u.id === p.unit_id)?.kategori || "lainnya";
+    const daftarKat = Array.from(new Set(keluarSah.map(katUnit)));
+    const keluarPerKat = (b: string) => {
+      const o: Record<string, number> = {};
+      daftarKat.forEach((k) => { o[k] = 0; });
+      keluarSah.filter((p) => p.mulai.startsWith(b)).forEach((p) => { o[katUnit(p)] += 1; });
+      return { ...o, "Unit keluar": keluarSah.filter((p) => p.mulai.startsWith(b)).length };
+    };
+    // Banding adil: bulan ini s/d hari ini vs bulan lalu s/d tanggal yang sama.
+    const [yI, mI] = bulanIni.split("-").map(Number);
+    const bulanLalu = new Date(Date.UTC(yI, mI - 2, 1)).toISOString().slice(0, 7);
+    const tglKe = hariIni.slice(8, 10);
+    const keluarBlnIni = keluarSah.filter((p) => p.mulai.startsWith(bulanIni) && p.mulai <= hariIni).length;
+    const keluarLaluSama = keluarSah.filter((p) => p.mulai.startsWith(bulanLalu) && p.mulai.slice(8, 10) <= tglKe).length;
+    const keluarLaluPenuh = keluarSah.filter((p) => p.mulai.startsWith(bulanLalu)).length;
+
     // 6 bulan terakhir: pemasukan & okupansi
     const bulan: string[] = [];
     for (let i = 5; i >= 0; i--) { const t = new Date(Date.UTC(+bulanIni.slice(0, 4), +bulanIni.slice(5, 7) - 1 - i, 1)); bulan.push(t.toISOString().slice(0, 7)); }
@@ -102,6 +120,7 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
         Pemasukan: sah.filter((x) => bulanDari(x.tanggal) === b).reduce((s, x) => s + net(x), 0),
         Pengeluaran: biaya.filter((x) => bulanDari(x.tanggal) === b).reduce((s, x) => s + x.jumlah, 0),
         Okupansi: aktif.length ? Math.round((sewa / (aktif.length * jumlahHari)) * 100) : 0,
+        ...keluarPerKat(b),
       };
     });
 
@@ -117,6 +136,7 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
       total: aktif.length, tersedia: tersedia.length, disewa: disewa.size, akan: akan.size, maint, rusak,
       bookingHari: pesanan.filter((p) => (p.dibuat_pada || "").slice(0, 10) === hariIni || p.mulai === hariIni).filter((p) => p.status !== "batal").length,
       bookingBln: hidup.filter((p) => p.mulai.startsWith(bulanIni)).length,
+      keluarBlnIni, keluarLaluSama, keluarLaluPenuh, daftarKat,
       masukBln, keluarBln, outstanding, utang, pickup, kembali, telat, basi, utilisasi, grafik,
       kategori: Object.entries(kat).sort((a, b) => b[1] - a[1]),
       tugasHari: tugas.filter((t) => t.jatuh_tempo === hariIni && t.status !== "selesai" && t.status !== "batal").length,
@@ -177,6 +197,9 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         <Angka label="Booking hari ini" nilai={d.bookingHari} onClick={() => keTab("pesanan")} />
         <Angka label="Booking bulan ini" nilai={d.bookingBln} onClick={() => keTab("pesanan")} />
+        <Angka label="Unit keluar (bln ini)" nilai={d.keluarBlnIni}
+          nada={d.keluarBlnIni >= d.keluarLaluSama ? "text-emerald-700" : "text-rose-600"}
+          sub={`${d.keluarBlnIni - d.keluarLaluSama >= 0 ? "+" : ""}${d.keluarBlnIni - d.keluarLaluSama} vs periode sama bln lalu (${d.keluarLaluSama}) · bln lalu penuh ${d.keluarLaluPenuh}`} />
         <Angka label="Utilisasi bulan ini" nilai={`${d.utilisasi}%`} nada={d.utilisasi >= 60 ? "text-emerald-600" : "text-amber-600"} />
         <Angka label="Belum dibayar" nilai={`${d.utang.length} transaksi`} nada="text-rose-600" onClick={() => keTab("piutang")} />
         <Angka label="Pemasukan aktual (bln ini)" nilai={rp(d.masukBln)} nada="text-emerald-700" onClick={() => keTab("keuangan")} />
@@ -215,6 +238,24 @@ export default function Overview({ pesanan, pembayaran, unit, tugas, biaya, keTa
           </div>
         </Kotak>
       </div>
+
+      <Kotak judul="Unit keluar per bulan">
+        <div className="h-56">
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart data={d.grafik}>
+              <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" vertical={false} />
+              <XAxis dataKey="bulan" tick={{ fontSize: 11, fill: "#64748b" }} axisLine={false} tickLine={false} />
+              <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: "#64748b" }} axisLine={false} tickLine={false} width={32} />
+              <Tooltip formatter={(v: number, n: string) => [`${v} unit`, n]} />
+              <Legend wrapperStyle={{ fontSize: 12 }} />
+              {d.daftarKat.map((k, i) => (
+                <Bar key={k} dataKey={k} name={k.charAt(0).toUpperCase() + k.slice(1)} stackId="keluar" fill={["#0891b2", "#6366f1", "#f59e0b", "#10b981", "#f43f5e", "#64748b"][i % 6]} radius={i === d.daftarKat.length - 1 ? [4, 4, 0, 0] : undefined} />
+              ))}
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+        <p className="mt-2 text-[11px] text-muted-foreground">Dihitung dari tanggal unit diambil (pesanan batal & menunggu tidak dihitung). Bulan berjalan masih terisi sebagian.</p>
+      </Kotak>
 
       <div className="grid gap-4 lg:grid-cols-3">
         <Kotak judul={`Ambil unit · 7 hari (${d.pickup.length})`}>
