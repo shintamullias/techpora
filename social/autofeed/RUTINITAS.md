@@ -1,4 +1,4 @@
-# Autofeed harian: 8 Instagram feed + 8 Reels IG + 2 video TikTok + 5 Threads sewa laptop
+# Autofeed harian: 8 Instagram feed + 8 Reels IG + 4 video TikTok + 5 Threads sewa laptop
 
 > **BERSIHKAN REPLIZ (WAJIB tiap sesi, Shinta 1 Jan 2027: "selalu hapus konten repliz yang sudah uploaded"):** di awal sesi jalankan `python3 bersih.py --go`. Skrip menyimpan ringkasan ke `riwayat_log.jsonl` (dipakai riwayat.py untuk rotasi) lalu menghapus dari Repliz HANYA jadwal berstatus `success` milik akun di brands.json. Postingan yang sudah tayang di IG/TikTok/Threads TIDAK ikut terhapus (docs Repliz). Jadwal `pending` dan `error` jangan dihapus. `riwayat_log.jsonl` ikut di-commit supaya sesi berikutnya tetap tahu riwayatnya.
 
@@ -37,6 +37,9 @@ Tujuan: setiap hari 1 feed (gambar 1080×1350) di tiap akun, gaya clean & profes
 |---|---|---|---|
 | @sewalaptopbogorr | RENTOP (gelap + oranye) | Bogor | 15:00 |
 | @sewalaptopjakartaa | Techpora, tema video **OREN** (`temaVideo: rentop`, logo tetap Techpora; permintaan pemilik 1 Jan 2027, JANGAN biru) | Jakarta | 16:00 |
+| @sewalaptopjogjaaa (baru 1 Jan 2027) | LAPTORA (kuning-hitam) | Jogja | 13:00 |
+| @sewalaptopbandung0 (baru 1 Jan 2027) | RENTOP | Bandung | 14:00 |
+Dua akun TikTok baru TIDAK butuh naskah sendiri: pakai naskah TikTok Bogor hari itu lewat `python3 sebar.py --spec <naskah Bogor> --caption <caption TikTok template> --tanggal <besok> --tag ... --akun sewalaptopjogjaaa sewalaptopbandung0 --go` (suara dari cache, 0 kredit; tema/logo/kota otomatis). Caption TikTok pendek (200–450 karakter) + #fyp.
 **VARIASI FORMAT VIDEO (WAJIB, Shinta 20 Des 2026: "jangan monoton, sesuai konten yang diangkat")** — berlaku untuk TikTok dan Reels (@techpora.macbook). Sebelum menulis naskah, tentukan dulu topik, lalu pilih FORMAT yang paling cocok dengan topik itu:
 | Format | Cocok untuk | Struktur adegan |
 |---|---|---|

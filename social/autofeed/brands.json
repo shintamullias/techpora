@@ -468,6 +468,34 @@
    "brandNama": "Techpora",
    "wmH": 54,
    "temaVideo": "rentop"
+  },
+  {
+   "username": "sewalaptopjogjaaa",
+   "accountId": "6b37b0ed4e4dd318f09db9ac",
+   "brand": "laptora",
+   "kota": "Jogja",
+   "sumberIG": "sewalaptopjogjaa",
+   "jam": "13:00",
+   "hashtag": [
+    "#SewaLaptopJogja",
+    "#RentalLaptopJogja"
+   ],
+   "brandNama": "LAPTORA",
+   "wmH": 60
+  },
+  {
+   "username": "sewalaptopbandung0",
+   "accountId": "6b37ac5c4e4dd318f09d9c08",
+   "brand": "rentop",
+   "kota": "Bandung",
+   "sumberIG": "sewalaptopbandungg",
+   "jam": "14:00",
+   "hashtag": [
+    "#SewaLaptopBandung",
+    "#RentalLaptopBandung"
+   ],
+   "brandNama": "RENTOP",
+   "wmH": 64
   }
  ],
  "threads": [
