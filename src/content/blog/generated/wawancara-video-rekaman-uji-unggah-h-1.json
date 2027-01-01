@@ -1,0 +1,79 @@
+{
+  "slug": "wawancara-video-rekaman-uji-unggah-h-1",
+  "title": "Wawancara Video Rekaman: Uji Unggah dan Jeda Jawab H-1",
+  "description": "Diminta merekam jawaban wawancara tanpa pewawancara? Hitung ukuran rekaman dan waktu unggah, uji tiga rekaman H-1, lalu susun jadwal mundur dari tenggat.",
+  "category": "Profesional",
+  "date": "2027-01-01",
+  "readMinutes": 7,
+  "intro": "Wawancara video rekaman berarti kamu menjawab pertanyaan yang sudah direkam, sendirian di depan kamera, lalu mengunggah hasilnya sebelum tenggat. Risiko terbesarnya bukan jawabanmu, melainkan unggahan yang macet, jeda pikir yang habis, atau rekaman yang tidak bisa diulang. Hitung ukuran rekaman dan waktu unggahnya, ujilah tiga rekaman percobaan sehari sebelumnya, lalu susun jadwal mundur dari tenggat. Bila laptopmu tidak lolos uji, sewa harian selama dua hari adalah penyangga yang murah; hitungannya ada di bagian akhir.",
+  "sections": [
+    {
+      "h": "Rekam Sendiri, Tanpa Pewawancara: Yang Berubah dan Yang Tidak",
+      "p": "Pada wawancara langsung, pewawancara bisa mengulang pertanyaan, menunggu saat sinyalmu putus, atau memberi isyarat bahwa jawabanmu sudah cukup. Pada wawancara video rekaman, semua itu hilang. Pertanyaan muncul sebagai teks atau video singkat, penghitung waktu berjalan, dan kamera merekam apa adanya. Yang tidak berubah adalah isi penilaiannya: rekruter tetap ingin tahu pengalamanmu, cara berpikirmu, dan kecocokanmu dengan posisi itu. Yang berubah adalah sumber kegagalannya. Kegagalan teknis kini ada di pihakmu: kamera yang tidak terdeteksi, mikrofon yang terlalu pelan, atau koneksi yang putus di tengah unggahan. Karena tidak ada orang yang bisa menolong saat itu terjadi, persiapan teknis justru lebih penting daripada menghafal jawaban. Artikel ini membahas sisi teknisnya saja, dengan hitungan yang bisa kamu ulangi sendiri di laptopmu, dan membiarkan isi jawaban tetap menjadi urusan latihanmu."
+    },
+    {
+      "h": "Baca Aturan Pertanyaan: Lima Hal yang Bisa Berbeda Tiap Perusahaan",
+      "p": "Panduan kandidat dari beberapa penyedia platform wawancara menyebut bahwa pengaturan ditentukan oleh pihak perekrut, jadi jangan berasumsi dari pengalaman temanmu. Catat lima hal dari petunjuk yang kamu terima. Pertama, batas waktu tiap jawaban; angka yang lazim disebut adalah sekitar satu sampai tiga menit, tetapi angka pastinya ada di undanganmu. Kedua, jeda berpikir sebelum rekaman mulai, yang bisa berbeda tiap pertanyaan. Ketiga, jumlah percobaan: ada pertanyaan yang hanya boleh direkam sekali, ada yang boleh diulang. Keempat, apakah kamu boleh berhenti lalu melanjutkan nanti atau harus selesai dalam satu duduk. Kelima, tenggat beserta zona waktunya. Tulis kelimanya di kertas sebelum menyentuh kamera. Bila petunjuknya tidak jelas, tanyakan ke kontak rekruter lewat surel jauh sebelum tenggat, dan jangan menunggu sampai sehari sebelumnya."
+    },
+    {
+      "h": "Hitung Ukuran Rekaman dan Waktu Unggah: Rumus Tiga Baris",
+      "p": "Unggahan yang macet sering terjadi karena orang tidak pernah menghitung. Pakai tiga baris ini. Baris satu: total menit rekaman = jumlah pertanyaan × batas jawab. Baris dua: ukuran (MB) ≈ Mbps video ÷ 8 × 60 × menit. Baris tiga: waktu unggah (detik) = ukuran (MB) × 8 ÷ Mbps unggah. Contoh hitungan, bukan data platform mana pun: enam pertanyaan dengan batas dua menit menghasilkan 12 menit. Bila video berkecepatan 2,5 Mbps, ukurannya sekitar 2,5 ÷ 8 × 60 × 12 = 225 MB. Bila kecepatan unggah sebenarnya 5 Mbps, waktunya 225 × 8 ÷ 5 = 360 detik, sekitar 6 menit. Kecepatan unggah jarang sestabil angka di kemasan paket, jadi gandakan hasilnya menjadi 12 menit sebagai angka perencanaan. Angka bitrate dan kecepatan unggah milikmu akan berbeda; cek sendiri lewat uji kecepatan di jam yang sama dengan jam rekamanmu."
+    },
+    {
+      "h": "Uji H-1: Tiga Rekaman Percobaan, Bukan Satu",
+      "p": "Satu rekaman uji tidak cukup, karena masalah sering muncul hanya pada rekaman kedua atau ketiga saat laptop mulai hangat. Lakukan tiga rekaman masing-masing 30 detik di jam yang sama dengan jam wawancaramu. Rekaman pertama untuk gambar: lihat hasilnya, bukan layar pratinjau, dan cek apakah wajahmu terang dan tidak terpotong. Rekaman kedua untuk suara: ucapkan satu kalimat panjang, putar dengan headphone, lalu pastikan tidak ada dengung kipas atau suara ketikan. Rekaman ketiga untuk unggahan: bila platform menyediakan halaman latihan, pakai itu; bila tidak, unggah berkas 30 detik ke penyimpanan awan dan catat berapa lama prosesnya. Bandingkan hasil itu dengan hitungan rumus tadi. Bila selisihnya lebih dari dua kali lipat, pertimbangkan pindah tempat atau jam. Sambil menguji, tutup aplikasi lain yang ikut memakai kamera, karena dua aplikasi sering berebut satu kamera."
+    },
+    {
+      "h": "Latar, Cahaya, dan Kamera: Satu Cek dari Kursi",
+      "p": "Semua pengaturan visual bisa diperiksa dalam satu duduk. Duduk di kursi yang akan kamu pakai, lalu periksa empat hal. Cahaya: sumber cahaya sebaiknya berada di depanmu, misalnya menghadap jendela atau lampu meja di belakang laptop, karena cahaya dari belakang membuat wajah gelap. Latar: pilih dinding netral atau sudut rapi, dan singkirkan jemuran atau pintu yang bisa dilewati orang. Kamera: letakkan layar setinggi mata, naikkan dengan tumpukan buku bila perlu, dan lihat ke lensa saat menjawab, bukan ke wajahmu di layar. Suara: matikan kipas angin, tutup jendela bila ada lalu lintas, dan beri tahu orang serumah tentang jam rekamanmu. Panduan dari beberapa penyedia platform juga menyarankan berpakaian seperti wawancara tatap muka. Catatan kecil boleh dipakai sebagai pengingat poin, tetapi jangan dibaca seperti naskah."
+    },
+    {
+      "h": "Mitos vs Fakta: Yang Sering Bikin Panik",
+      "p": "Mitos pertama: rekaman boleh diulang sampai sempurna. Faktanya, jumlah percobaan ditetapkan perekrut, dan ada pertanyaan yang hanya memberi satu kesempatan, jadi bacalah petunjuk tiap pertanyaan. Mitos kedua: koneksi yang cepat saat tes berarti aman. Faktanya, kecepatan unggah berbeda dari kecepatan unduh dan bisa turun pada jam ramai, sehingga ujilah di jam yang sama. Mitos ketiga: laptop tipis tidak bisa merekam 12 menit. Faktanya, merekam video sebenarnya ringan untuk laptop modern; yang sering bermasalah adalah penyimpanan penuh dan aplikasi lain yang berjalan di latar. Mitos keempat: kalau unggahan macet, ulangi saja. Faktanya, mengulang tanpa tahu penyebab hanya menghabiskan waktu, jadi cek kabel atau sinyal dulu, pindahkan laptop lebih dekat ke router, lalu coba sekali lagi. Bila tenggat tinggal sedikit, hubungi kontak rekruter dengan jujur, karena beberapa perekrut bersedia menimbang permintaan perpanjangan bila alasannya jelas."
+    },
+    {
+      "h": "Jadwal Mundur dari Tenggat: Contoh Malam Hari",
+      "p": "Susun jadwal dari tenggat ke belakang, bukan dari jam kamu merasa siap. Contoh hitungan dengan tenggat pukul 23.59, enam pertanyaan, batas dua menit, dan jeda pikir satu menit per pertanyaan. Waktu rekam maksimal 12 menit, jeda pikir total 6 menit, dan unggahan yang sudah digandakan menjadi 12 menit, jadi jumlahnya 30 menit. Tambahkan penyangga 60 menit untuk hal tak terduga, sehingga totalnya 90 menit. Mundur dari 23.59, kamu sebaiknya mulai paling lambat sebelum 22.30; agar mudah diingat, anggap 22.00 sebagai batas mulai. Sebelum itu, sisakan 15 menit untuk menyalakan laptop, mengisi baterai, menutup aplikasi, dan memeriksa daftar aturan. Ada satu pengaman lagi: mulailah pada sore atau malam sebelum tenggat, bukan pada menit terakhir hari itu, karena server platform dan koneksi rumah lebih ramai menjelang tengah malam."
+    },
+    {
+      "h": "Bila Laptopmu Tidak Lolos Uji: Hitungan Sewa Dua Hari",
+      "p": "Bila tiga rekaman uji menunjukkan kamera buram, mikrofon berdesis, atau laptop tersendat, jangan menunggu hari H untuk mencari pengganti. Sewa harian selama dua hari cukup: satu hari untuk uji dan satu hari untuk rekaman asli. Dari tarif resmi Techpora, HP 14s Rp79.000 per hari, jadi dua hari Rp158.000; Lenovo ThinkPad Rp100.000 per hari, jadi dua hari Rp200.000. Selisih keduanya Rp42.000, dan keputusan itu layak dipertimbangkan bila kameramu jadi sumber masalah. Perhatikan juga bahwa tarif harian dihitung per 24 jam, sehingga ambil unit pada sore hari ketika kamu akan mengujinya. Cek halaman sewa laptop harian Jakarta untuk syarat dan alurnya, lalu tanyakan lewat WhatsApp apakah unit yang kamu inginkan tersedia pada tanggalmu. Bila laptopmu sendiri sudah lolos uji, artikel ini selesai bagimu; tidak perlu menyewa apa pun."
+    }
+  ],
+  "cta": {
+    "heading": "Tenggat Wawancara Video Sudah Dekat?",
+    "body": "Kirim tanggal dan jam tenggat, jumlah pertanyaan, dan unit yang kamu perlukan lewat WhatsApp 0821-7798-4041. Admin membantu memilih unit harian; harga resmi ada di halaman layanan dan syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya butuh laptop untuk wawancara video rekaman. Tenggat: ... Jumlah pertanyaan: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-laptop-harian-jakarta",
+    "internalLabel": "Lihat layanan sewa laptop harian Jakarta"
+  },
+  "related": [
+    "persiapan-teknis-wawancara-kerja-online",
+    "mikrofon-putus-putus-psikotes-online",
+    "kamera-tidak-terdeteksi-ujian-online"
+  ],
+  "keywords": [
+    "wawancara video rekaman",
+    "one way video interview",
+    "cara rekam jawaban wawancara online",
+    "uji unggah video wawancara",
+    "sewa laptop wawancara online"
+  ],
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "sewa laptop harian Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 3,
+      "anchor": "sewa laptop untuk ujian online",
+      "to": "/sewa-laptop-ujian-online"
+    },
+    {
+      "section": 5,
+      "anchor": "harga sewa laptop",
+      "to": "/harga-sewa-laptop"
+    }
+  ]
+}
