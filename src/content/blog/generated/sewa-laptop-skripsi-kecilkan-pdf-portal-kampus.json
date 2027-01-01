@@ -1,0 +1,79 @@
+{
+  "slug": "sewa-laptop-skripsi-kecilkan-pdf-portal-kampus",
+  "title": "Sewa Laptop Skripsi: Kecilkan PDF Tanpa Buram Sebelum Unggah",
+  "description": "PDF skripsi ditolak portal karena kebesaran? Hitung ukuran dari uji 5 halaman, kecilkan lampiran scan tanpa buram, dan cek 5 titik sebelum unggah.",
+  "category": "Mahasiswa",
+  "date": "2027-01-01",
+  "readMinutes": 7,
+  "intro": "PDF skripsi yang ditolak portal kampus karena kebesaran hampir selalu disebabkan lampiran hasil pindai, bukan naskah ketikmu. Ukur dulu lima halaman teks dan lima halaman scan, hitung batas per halaman dengan rumus sederhana, kecilkan hanya halaman gambar, lalu periksa lima titik keterbacaan sebelum mengunggah. Kalau laptopmu tersendat mengolah berkas berat menjelang tenggat, sewa laptop skripsi beberapa hari bisa jadi penyangga; tarif resminya dihitung di bagian akhir.",
+  "sections": [
+    {
+      "h": "PDF Skripsi Membengkak karena Lampiran Scan, Bukan Teksnya",
+      "p": "Portal unggah kampus biasanya menolak berkas yang melewati batas ukuran, dan penyebabnya jarang naskah ketikmu. Halaman teks dari Word hanya beberapa puluh kilobita karena yang disimpan adalah huruf, bukan gambar. Yang menggemukkan adalah halaman hasil pindai atau foto: surat izin penelitian, kuesioner yang sudah diisi, lembar pengesahan bertanda tangan, dan tabel yang ditempel sebagai gambar. Satu halaman hasil pindai resolusi tinggi bisa puluhan kali lebih berat daripada satu halaman teks. Maka langkah pertama bukan mencari aplikasi kompres, melainkan memilah mana halaman teks dan mana halaman gambar. Buka PDF-mu, gulir cepat, lalu catat nomor halaman yang berupa gambar. Kamu tidak bisa menyeleksi teks di halaman itu dengan kursor, dan itulah tandanya. Setelah tahu jumlahnya, kamu bisa menghitung berapa ruang yang harus dihemat dan di mana. Berikut caranya, dengan contoh angka yang jelas diberi label."
+    },
+    {
+      "h": "Rumus Uji 5 Halaman: Ukur Dulu, Baru Kompres",
+      "p": "Jangan menebak. Ambil lima halaman teks dan lima halaman scan, simpan masing-masing sebagai PDF terpisah, lalu lihat ukuran berkasnya di properti file. Bagi dengan lima untuk mendapat rata-rata per halaman. Rumusnya: total ≈ (rata-rata halaman teks × jumlah halaman teks) + (rata-rata halaman scan × jumlah halaman scan). Contoh hitungan, bukan data nyata siapa pun: skripsi 140 halaman, 100 halaman teks rata-rata 45 KB dan 40 halaman scan rata-rata 620 KB. Totalnya 4.500 KB ditambah 24.800 KB, yaitu 29.300 KB atau sekitar 28,6 MB. Bila batas portal-mu 20 MB (angka contoh, baca ketentuan kampusmu sendiri), sisa untuk halaman scan adalah 20.480 KB dikurangi 4.500 KB, yaitu 15.980 KB. Dibagi 40 halaman, batasnya sekitar 399 KB per halaman scan. Sekarang targetmu konkret: turunkan setiap halaman scan dari 620 KB ke bawah 400 KB, tanpa menyentuh halaman teks."
+    },
+    {
+      "h": "Kenapa Satu Halaman Scan Bisa Sebesar Itu: Hitung Pikselnya",
+      "p": "Kertas A4 berukuran sekitar 8,27 × 11,69 inci. Pada 150 dpi, itu kira-kira 1.240 × 1.753 piksel, atau 2,17 juta piksel. Pada 300 dpi, sisinya dua kali lipat sehingga menjadi sekitar 2.481 × 3.507 piksel, atau 8,70 juta piksel: empat kali lebih banyak. Bila tiap piksel berwarna disimpan 3 byte sebelum dikompres, satu halaman 150 dpi setara sekitar 6,5 MB mentah dan halaman 300 dpi sekitar 26 MB mentah. Kompresi JPEG di dalam PDF memangkasnya jauh, tetapi pola kenaikannya tetap: resolusi dua kali lipat berarti ruang sekitar empat kali lipat. Karena itu memindai lembar berisi teks hitam di atas putih pada 300 dpi berwarna sering berlebihan. Untuk dokumen teks, pemindaian 150 sampai 200 dpi biasanya masih terbaca jelas di layar. Ini alasan menurunkan resolusi ulang satu kali lebih efektif daripada menekan kualitas berkali-kali. Tetap uji hasilnya sendiri sebelum percaya angka orang lain."
+    },
+    {
+      "h": "Empat Jalur Mengecilkan PDF, Urut dari yang Paling Aman",
+      "p": "Urutan berikut mulai dari yang tidak merusak tampilan. Pertama, kecilkan gambar di sumbernya: di Word, pilih gambar, buka Picture Format lalu Compress Pictures, dan pilih resolusi lebih rendah untuk layar atau web; setelah itu ekspor ulang ke PDF dengan opsi ukuran minimum untuk publikasi daring. Kedua, bila yang kamu punya hanya PDF hasil pindai, pakai fitur pengecil berkas di pembaca PDF yang kamu punya, misalnya opsi Reduce File Size atau Optimize di Adobe Acrobat. Ketiga, pindai ulang lembar yang berat dengan pengaturan 150–200 dpi dan mode hitam putih atau skala abu-abu bila tidak ada foto berwarna. Keempat, bila portal mengizinkan beberapa berkas, pisahkan lampiran dari naskah utama; cek dulu ketentuannya, jangan menyimpulkan sendiri. Filter bawaan aplikasi pratinjau sebagian sistem kadang menghasilkan gambar terlalu buram, jadi anggap hasilnya hanya sah setelah lolos uji keterbacaan di bagian berikutnya."
+    },
+    {
+      "h": "Mitos vs Fakta Seputar Kompres PDF Skripsi",
+      "p": "Mitos pertama: mengubah nama berkas atau ekstensinya bisa mengecilkan ukuran. Fakta: ukuran ditentukan isi, bukan nama. Mitos kedua: kompres berkali-kali pasti makin kecil dan tetap bagus. Fakta: setiap putaran kompres gambar bergaya JPEG membuang detail lagi, jadi hasil akhir bisa buram dan tidak bisa dipulihkan dari berkas itu; selalu simpan PDF asli di folder terpisah dan kompres dari salinannya. Mitos ketiga: semakin rendah resolusi semakin bagus karena lolos portal. Fakta: angka kecil yang membuat tabel tak terbaca justru bisa berujung revisi dari penguji, dan itu lebih mahal daripada menambah beberapa megabita. Mitos keempat: teks di PDF hasil Word pasti besar. Fakta: teks murni kecil; yang besar gambar dan font yang ditanam berlebihan. Mitos kelima: berkas lolos unggah berarti layak dinilai. Fakta: portal hanya memeriksa ukuran dan format, bukan apakah angka di tabelmu terbaca. Yang menilai tetap manusia, dan manusia membaca di layar."
+    },
+    {
+      "h": "Uji Keterbacaan 5 Titik Sebelum Tombol Unggah Ditekan",
+      "p": "Setelah berkas mengecil, buka versi hasil dan versi asli berdampingan di layar yang sama, lalu periksa lima titik ini pada pembesaran 100 persen, bukan 25 persen. Titik 1: halaman tabel dengan huruf terkecil; angka desimal dan koma harus bisa dibedakan. Titik 2: halaman bertanda tangan dan cap; garis tanda tangan tidak boleh menjadi noda abu-abu. Titik 3: gambar atau grafik; label sumbu masih terbaca. Titik 4: lembar kuesioner; centang dan isian tulisan tangan masih jelas. Titik 5: halaman pertama dan terakhir; pastikan jumlah halaman sama dengan berkas asli. Bila satu titik gagal, jangan kompres ulang seluruh berkas; cukup ulangi halaman yang gagal dengan resolusi lebih tinggi, lalu gabungkan lagi. Catat hasil lima titik itu di baris sendiri supaya kamu tahu versi mana yang lolos. Di laptop yang cukup RAM, mengganti satu halaman di berkas ratusan halaman terasa lancar, jadi tidak perlu menunda sampai hari terakhir."
+    },
+    {
+      "h": "Jadwal Mundur Sewa Laptop Skripsi dari Tenggat Unggah (Contoh)",
+      "p": "Susun jadwal mundur dari jam batas unggah. Contoh, bukan aturan kampus mana pun: batas unggah Jumat pukul 17.00. Selasa: pilah halaman teks dan gambar, jalankan uji lima halaman, hitung target per halaman scan. Rabu: kompres salinan, lakukan uji keterbacaan lima titik, pindai ulang halaman yang gagal. Kamis: unggah satu kali percobaan bila portal menyediakan, simpan tangkapan layar tanda terima, dan salin berkas final ke dua tempat. Jumat pagi: unggah berkas final jauh sebelum jam batas, karena portal yang ramai mendekati tenggat bisa lambat. Selisih waktu itu adalah penyangga kalau laptopmu tiba-tiba bermasalah. Kompres dan pemindaian ulang memakan prosesor dan memori, jadi laptop lama dengan RAM kecil bisa tersendat. Bila unit sendiri sudah menjadi kendala, sewa laptop skripsi untuk beberapa hari lebih masuk akal daripada menunggu servis yang tanggalnya tak pasti."
+    },
+    {
+      "h": "Hitung Biaya Laptop Pengganti untuk Tiga Hari Terakhir",
+      "p": "Bila laptopmu tidak sanggup mengolah PDF berat, hitung biayanya dengan tarif resmi. HP 14s berspesifikasi AMD A9, RAM 8 GB, SSD 512 GB plus HDD 1 TB tarif harian Rp79.000. Tiga hari berarti Rp237.000. Lenovo ThinkPad i3, RAM 8 GB, SSD 256 GB tarif harian Rp100.000, sehingga tiga hari Rp300.000. Paket mingguan HP 14s Rp450.000; enam hari harian sudah Rp474.000, jadi mulai hari keenam paket mingguan lebih murah. Untuk jadwal Selasa sampai Jumat pada contoh di atas, tiga atau empat hari harian sudah cukup; cek pilihan di halaman sewa harian Jakarta dan bandingkan dengan daftar harga resmi. Ingat memindahkan berkas ke unit sewaan juga butuh waktu: salin PDF asli dan hasil kompres, lalu uji buka. Syarat pemesanan dan jaminan dikonfirmasi lewat WhatsApp, termasuk apakah unit bisa diambil di Rawamangun atau diantar ke alamatmu di Jakarta, Bekasi, Depok, dan Tangerang."
+    }
+  ],
+  "cta": {
+    "heading": "Laptop Tersendat Saat Olah PDF Skripsi?",
+    "body": "Kirim tanggal batas unggah dan lama waktu yang kamu butuhkan lewat WhatsApp 0821-7798-4041. Unit bisa diambil di Rawamangun, Jakarta Timur, atau diantar ke Jakarta, Bekasi, Depok, dan Tangerang dengan biaya sesuai jarak.",
+    "waMessage": "Halo Techpora, saya butuh laptop untuk mengolah dan mengunggah PDF skripsi. Tanggal mulai: ... Perkiraan lama pakai: ... Ambil sendiri / antar ke: ...",
+    "internalPath": "/sewa-laptop-skripsi",
+    "internalLabel": "Lihat sewa laptop untuk skripsi"
+  },
+  "related": [
+    "sitasi-yatim-cek-silang-daftar-pustaka-skripsi",
+    "backup-file-skripsi-aturan-3-2-1",
+    "format-skripsi-word-daftar-isi-nomor-halaman"
+  ],
+  "keywords": [
+    "sewa laptop skripsi",
+    "kecilkan pdf skripsi",
+    "pdf skripsi kebesaran portal kampus",
+    "cara kompres pdf scan lampiran",
+    "sewa laptop harian untuk skripsi"
+  ],
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "sewa laptop skripsi",
+      "to": "/sewa-laptop-skripsi"
+    },
+    {
+      "section": 8,
+      "anchor": "sewa harian Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 8,
+      "anchor": "daftar harga resmi",
+      "to": "/harga-sewa-laptop"
+    }
+  ]
+}
