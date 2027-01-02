@@ -1,0 +1,73 @@
+{
+  "slug": "undian-doorprize-laptop-bekukan-hasil-acak",
+  "title": "Undian Doorprize di Laptop: Bekukan Hasil Sebelum Diumumkan",
+  "description": "Undian doorprize dari satu laptop: templat 4 kolom, cara membekukan angka acak, hitung hadiah dan pemenang cadangan, bagi kelompok, plus uji 10 menit.",
+  "category": "Event",
+  "date": "2027-01-02",
+  "readMinutes": 6,
+  "intro": "Undian doorprize dari satu laptop terasa adil bila urutannya benar: beri tiap peserta satu angka acak, bekukan angka itu dengan Tempel Nilai, baru urutkan dan umumkan dari daftar yang tidak bisa berubah lagi. Tanpa langkah membekukan, rumus acak ikut berubah setiap kamu mengetik di sel lain, dan daftar pemenang bisa bergeser di depan peserta. Di bawah ini ada templat 4 kolom, hitungan hadiah dan pemenang cadangan, rumus membagi kelompok acak, uji 10 menit, serta hitungan sewa laptop cadangan dengan tarif resmi Techpora.",
+  "sections": [
+    {
+      "h": "Mengapa Angka Acak di Lembar Kerja Bisa Berubah Sendiri",
+      "p": "Fungsi acak di Excel dan Google Sheets, yaitu RAND dan RANDBETWEEN, termasuk fungsi yang dihitung ulang setiap lembar kerja dihitung ulang. Dalam mode otomatis, itu terjadi saat kamu mengubah isi sel lain, misalnya menambah satu nama atau memperbaiki salah ketik. Artinya daftar yang tadi menampilkan sepuluh pemenang bisa berganti wajah sebelum kamu sempat membacakannya. Di depan ratusan peserta, kejadian seperti ini mudah dikira curang, padahal penyebabnya murni cara kerja rumus. Karena itu aturan pertama undian digital sederhana: angka acak hanya boleh dipakai sekali, lalu dibekukan menjadi angka biasa. Setelah beku, kamu boleh menggulir, menyalin, atau mengganti huruf tebal tanpa risiko urutan bergeser. Sebelum acara, coba sendiri: ketik satu angka di sel kosong dan lihat kolom acak berubah. Kalau berubah, berarti lembarmu belum aman dipakai di panggung."
+    },
+    {
+      "h": "Templat 4 Kolom yang Cukup untuk Satu Undian",
+      "p": "Siapkan satu lembar dengan empat kolom. Kolom A berisi nomor tiket, kolom B nama atau nomor meja, kolom C angka acak dengan rumus =RAND(), dan kolom D urutan dengan rumus =RANK(C2;$C$2:$C$151) untuk daftar 150 peserta. Pemisah antar-argumen bisa berupa koma atau titik koma tergantung pengaturan regional laptop, jadi ikuti yang muncul di kotak saran rumus. Salin rumus ke seluruh baris, lalu tambahkan satu baris judul di atas agar mudah diurutkan. Nomor tiket sengaja dipisah dari nama karena sebagian peserta mendaftar dengan nama yang sama, sedangkan nomor tiket tidak pernah ganda. Cetak juga daftar mentah ini sebelum undian dimulai. Lembar cetak itu menjadi bukti bahwa semua peserta terdaftar sebelum angka acaknya dibuat, dan berguna bila ada yang bertanya mengapa namanya tidak ikut."
+    },
+    {
+      "h": "Urutan Mengundi: Bekukan Dulu, Umumkan Kemudian",
+      "p": "Urutan kerjanya enam langkah. Pertama, pastikan daftar peserta final dan tidak ada baris kosong. Kedua, biarkan kolom acak terisi. Ketiga, blok seluruh kolom C, salin, lalu tempel sebagai nilai saja: di Excel lewat pilihan Values pada Paste Options, di Google Sheets lewat Tempel Khusus lalu Nilai saja. Keempat, periksa bahwa sel C tidak lagi memuat rumus. Kelima, urutkan seluruh tabel dari angka terkecil ke terbesar berdasarkan kolom C, dengan semua kolom ikut terblok supaya nama tidak terpisah dari nomornya. Keenam, simpan berkas dengan nama yang memuat jam, misalnya undian-hasil-1530. Mulai dari langkah ketiga kamu boleh bercerita ke peserta karena hasil tidak akan bergeser lagi. Pemenang adalah baris paling atas sesuai jumlah hadiah, dan kamu membacakan dari baris itu satu per satu."
+    },
+    {
+      "h": "Hitung Hadiah, Pemenang Cadangan, dan Peluang",
+      "p": "Contoh hitungan ini hanya ilustrasi dengan angka buatan sendiri. Anggap ada 150 peserta dan 10 hadiah. Peluang tiap peserta untuk satu hadiah adalah 10 dibagi 150, atau satu dari lima belas, sekitar 6,7 persen. Siapkan juga pemenang cadangan, karena pemenang yang dipanggil belum tentu masih di ruangan. Aturan praktis yang boleh kamu ganti: cadangan sebanyak setengah jumlah hadiah, jadi lima orang pada contoh ini, yaitu urutan 11 sampai 15. Panggil nomor tiket pemenang sampai tiga kali dengan jeda sekitar sepuluh detik, lalu beralih ke cadangan berurutan. Umumkan aturan ini sebelum undian dimulai, bukan sesudah ada yang tidak hadir. Tuliskan pada lembar undian siapa yang diganti cadangan dan pukul berapa, sehingga bila ada pertanyaan, jawabannya tercatat tanpa perlu mengingat-ingat."
+    },
+    {
+      "h": "Pembagian Kelompok Acak: Satu Rumus Sisa Bagi",
+      "p": "Bila yang dibutuhkan pembagian kelompok, gunakan urutan acak yang sama, lalu tambahkan kolom E dengan rumus =MOD(D2-1;6)+1 untuk enam kelompok. Urutan acak 1 masuk kelompok 1, urutan 2 masuk kelompok 2, dan seterusnya sampai kelompok 6, kemudian kembali ke kelompok 1. Pada 150 peserta dan 10 kelompok, angka 6 diganti 10 dan tiap kelompok berisi 15 orang. Bila jumlahnya tidak habis dibagi, selisihnya tersebar rapi. Contoh, 47 peserta dalam 6 kelompok menghasilkan lima kelompok berisi 8 orang dan satu kelompok berisi 7 orang, karena 5 kali 8 ditambah 7 sama dengan 47. Bekukan kolom E sama seperti kolom C sebelum mencetak papan kelompok. Hindari mengacak ulang setelah sebagian peserta sudah berpindah meja, karena dua daftar berbeda pasti membingungkan."
+    },
+    {
+      "h": "Mitos vs Fakta Seputar Undian di Laptop",
+      "p": "Mitos pertama: undian digital pasti lebih adil daripada kocokan kertas. Faktanya, keadilannya bergantung pada urutan kerja; rumus acak yang tidak dibekukan justru lebih mudah dipertanyakan. Mitos kedua: cukup menekan tombol hitung ulang sampai nama yang diinginkan muncul. Fakta: itu bukan undian, dan peserta yang jeli akan melihat jedanya. Mitos ketiga: cadangan tidak perlu karena semua peserta pasti menunggu sampai akhir acara. Fakta: pada acara yang panjang, sebagian peserta pulang lebih awal, jadi aturan pemenang cadangan lebih baik ada sejak awal. Kocokan kertas di kotak tetap layak dipakai sebagai cadangan bila laptop bermasalah, asal aturan panggilannya sama. Yang membuat undian dipercaya bukan alatnya, melainkan aturan yang diumumkan lebih dulu, daftar peserta yang dicetak, dan satu orang yang memegang berkas hasil beku."
+    },
+    {
+      "h": "Uji 10 Menit Sebelum Acara dan Rencana Bila File Terkunci",
+      "p": "Lakukan uji 10 menit di laptop yang sama dengan yang akan dipakai di acara. Menit satu sampai tiga: isi 20 nama contoh, jalankan enam langkah di atas, dan pastikan urutan tidak bergeser saat kamu mengetik di sel lain. Menit empat sampai enam: ulangi dari awal untuk memastikan hasilnya berbeda, tanda bahwa acaknya bekerja. Menit tujuh sampai sembilan: buka berkas dari flashdisk atau penyimpanan daring, karena file terkunci atau tidak bisa disimpan sering muncul di laptop pinjaman. Menit sepuluh: cetak satu lembar hasil dan simpan salinan kedua di tempat lain. Bila laptop mati di tengah acara, buka salinan beku terakhir di unit cadangan dan lanjutkan dari baris terakhir yang sudah dibacakan. Tanpa salinan, satu-satunya jalan adalah mengulang dari awal, dan itu merusak kepercayaan peserta."
+    },
+    {
+      "h": "Hitung Unit: Satu Laptop Undian, Satu Cadangan, Proyektor",
+      "p": "Acara kecil sampai menengah umumnya cukup dengan dua laptop: satu di meja operator untuk undian dan satu cadangan yang sudah berisi berkas beku yang sama. Pada tarif harian resmi Techpora, HP 14s Rp79.000 dan Lenovo ThinkPad Rp100.000, jadi dua unit satu hari berjumlah Rp179.000. Bila hasil undian perlu tampil di layar, tambahkan proyektor ViewSonic SP3 Rp150.000 per hari sehingga totalnya Rp329.000, belum termasuk ongkos antar yang dihitung sesuai jarak. Bila ingin satu unit per hari tanpa paket, lihat paket sewa laptop harian Jakarta; pengaturan unit khusus acara ada di layanan sewa laptop event Jakarta, dan daftar harga sewa laptop resmi memuat semua tarif. Ketersediaan unit dikonfirmasi lewat WhatsApp. Kalau acaramu hanya satu hari dan laptop kantor sudah ada, kamu cukup menyewa satu unit cadangan. Rumus sederhananya: sewa satu unit untuk setiap tugas yang tidak boleh berhenti, dan undian termasuk tugas yang tidak boleh berhenti di tengah panggung."
+    }
+  ],
+  "cta": {
+    "heading": "Siapkan Laptop Undian dan Cadangannya",
+    "body": "Kirim tanggal acara, jumlah peserta, dan apakah hasil undian perlu tampil di proyektor ke WhatsApp 0821-7798-4041. Ketersediaan unit, ongkos antar, dan syarat dikonfirmasi lewat WhatsApp.",
+    "waMessage": "Halo Techpora, saya mau sewa laptop untuk acara dengan undian doorprize. Tanggal acara: ... Jumlah peserta: ... Perlu proyektor: ... Alamat lokasi: ...",
+    "internalPath": "/sewa-laptop-event-jakarta",
+    "internalLabel": "Lihat layanan sewa laptop event Jakarta"
+  },
+  "related": [
+    "meja-registrasi-seminar-hitung-antrean",
+    "lembar-rundown-operator-acara-cue-slide-audio",
+    "rapat-akhir-tahun-kuis-polling-laptop-proyektor"
+  ],
+  "keywords": "undian doorprize di laptop, cara undian doorprize excel, acak nama google sheets, pembagian kelompok acak, sewa laptop acara jakarta",
+  "contextLinks": [
+    {
+      "section": 7,
+      "anchor": "layanan sewa laptop event Jakarta",
+      "to": "/sewa-laptop-event-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "paket sewa laptop harian Jakarta",
+      "to": "/sewa-laptop-harian-jakarta"
+    },
+    {
+      "section": 7,
+      "anchor": "daftar harga sewa laptop resmi",
+      "to": "/harga-sewa-laptop"
+    }
+  ]
+}
