@@ -85,6 +85,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Jakarta untuk Training 20 Peserta: Hitungan"
     },
     {
+      "slug": "sewa-laptop-event-jakarta-booth-pameran-hitung-unit",
+      "title": "Sewa Laptop Event Jakarta: Berapa Unit untuk Satu Booth?"
+    },
+    {
       "slug": "sewa-laptop-event-seminar-pelatihan-jakarta",
       "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
     },
@@ -99,13 +103,13 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "rapat-akhir-tahun-kuis-polling-laptop-proyektor",
       "title": "Rapat Akhir Tahun Pakai Kuis? Sewa Laptop Kantor Cadangan"
-    },
-    {
-      "slug": "resign-pisahkan-data-laptop-kantor-h7",
-      "title": "Mau Resign? Pisahkan Data dari Laptop Kantor Mulai H-7"
     }
   ],
   "sewa-laptop-jakarta-utara": [
+    {
+      "slug": "sewa-laptop-event-jakarta-booth-pameran-hitung-unit",
+      "title": "Sewa Laptop Event Jakarta: Berapa Unit untuk Satu Booth?"
+    },
     {
       "slug": "sewa-laptop-event-seminar-pelatihan-jakarta",
       "title": "Sewa Laptop untuk Event, Seminar & Pelatihan di Jakarta"
@@ -411,6 +415,10 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
       "title": "Sewa Laptop Jakarta untuk Training 20 Peserta: Hitungan"
     },
     {
+      "slug": "sewa-laptop-event-jakarta-booth-pameran-hitung-unit",
+      "title": "Sewa Laptop Event Jakarta: Berapa Unit untuk Satu Booth?"
+    },
+    {
       "slug": "sewa-laptop-proyektor-presentasi-jakarta",
       "title": "Sewa Laptop + Proyektor untuk Presentasi Jakarta"
     },
@@ -421,10 +429,6 @@ export const artikelTerkait: Record<string, ArtikelTerkait[]> = {
     {
       "slug": "meja-registrasi-seminar-hitung-antrean",
       "title": "Berapa Meja Registrasi Agar Seminar Tak Antre Panjang?"
-    },
-    {
-      "slug": "sewa-printer-harian-jakarta-jadwal-cetak-acara",
-      "title": "Sewa Printer Harian Jakarta: Jadwal Cetak H-3 ke Acara"
     }
   ],
   "sewa-laptop-ujian-online": [

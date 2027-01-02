@@ -28,7 +28,7 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 ## Musiman & kalender (verifikasi tanggal)
 - [x] Checklist laptop & printer untuk usaha hampers/PO Lebaran 2027 — sore Minggu (terbit 20 Des 2026: hampers-lebaran-2027-hitung-cetak-label-kartu; jadwal mundur dari 8 Maret + rumus lembar + uji 5 lembar + hitung sewa Epson L3210)
 - [x] Nobar & acara RT pakai proyektor: lumens, layar, dan jarak yang pas — sore Rabu (terbit pagi Rabu 9 Des 2026: jarak-proyektor-ke-layar-sewa-jakarta; fokus jarak & ukuran layar)
-- [ ] Persiapan perangkat untuk pameran di JIExpo/ICE BSD: booth interaktif, laptop, layar — pagi Sabtu
+- [x] Persiapan perangkat untuk pameran di JIExpo/ICE BSD: booth interaktif, laptop, layar — pagi Sabtu (terbit pagi Sabtu 2 Jan 2027: sewa-laptop-event-jakarta-booth-pameran-hitung-unit; rumus unit demo+leads+cadangan + hitung antrean isi data 45 menit/jam + biaya 3 hari Rp774.000 + titik balik mingguan + uji H-3)
 - [x] Awal semester genap: laptop apa yang cukup untuk tiap jurusan (teknik, desain, akuntansi, hukum) — sore Senin (terbit sore Senin 28 Des 2026: laptop-sesuai-jurusan-baca-syarat-aplikasi; lembar 4 kolom syarat aplikasi + contoh AutoCAD 2026 8 GB vs 32 GB + hitung uji seminggu HP 14s Rp553.000 vs Rp450.000)
 - [ ] Laptop lama tidak kuat aplikasi terbaru: tanda-tanda dan kapan lebih hemat sewa sementara — sore Kamis
 
@@ -148,3 +148,5 @@ Setiap run menambah 2 ide baru di bagian paling bawah. Cek fakta & tanggal lewat
 - [ ] Tes psikotes online dua sesi di hari yang sama: jadwal istirahat, baterai, dan charger cadangan dari hitungan jam tes — lembar persiapan 1 halaman dan rencana bila sesi kedua menolak login — sore Jumat
 - [ ] Tes online seleksi kerja dengan kamera dan layar dibagikan (screen share): cara menutup notifikasi, memilih jendela yang dibagikan, dan uji 5 menit agar surel pribadi tidak terlihat — checklist privasi — sore Jumat
 - [ ] Jawaban wawancara tertulis via formulir perusahaan (esai singkat 500 karakter): hitung karakter dan waktu tulis, simpan draf di luar browser agar tidak hilang saat sesi habis — langkah demi langkah — pagi Jumat
+- [ ] Booth bazar UMKM tanpa listrik cukup: hitung daya tahan baterai laptop demo dari uji 1 jam di rumah dan kapan wajib minta titik listrik ke penyelenggara — checklist — pagi Sabtu (giliran event)
+- [ ] Panitia webinar hybrid di Jakarta: pisahkan laptop moderator, laptop presentasi, dan laptop rekam; hitung 3 unit + cadangan dan tes 20 menit sebelum tamu masuk — pagi Sabtu (giliran event)
